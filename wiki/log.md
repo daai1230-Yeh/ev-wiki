@@ -2838,3 +2838,17 @@ Pages 375 → 406，Sources 315 → 346
 ## [2026-11-30] maintenance | SB 雜誌三期來源頁補每篇摘要
 - Pages updated: [[sources/sustainable-bus-magazine-2026-11]]（12 篇）、[[sources/sustainable-bus-magazine-2026-09]]（7 篇）、[[sources/sustainable-bus-magazine-2026-05]]（11 篇，燃料電池比較含總論與五款車）
 - 每篇標題下新增 2–3 句「摘要」，原有重點條列保留；raw 原文檔依規則不修改
+
+## [2026-11-30] ingest | Sustainable Bus 雜誌 2026 年 2 月號（13 篇）
+- Summary page: [[sources/sustainable-bus-magazine-2026-02]]（每篇附摘要）
+- Raw assets: raw/assets/SB雜誌/2026-02/（13 檔，完整一期，macOS Vision OCR；來源 https://www.sustainable-bus.com/magazine/）
+- Pages updated: [[concepts/電動巴士市場]]（2025 全年 ACEA、McKinsey、12 米電動客車）、[[concepts/充電基礎建設]]、[[concepts/電池技術路線]]、[[concepts/氫燃料電池商用車]]、[[entities/宇通]]
+- Countries updated: [[countries/德國]]
+- New pages created: 無
+- Key additions: 歐盟電動巴士 2025 年 9,089 輛（+38.9%、市佔 23.8%），EU+EFTA+UK 12,880 輛（25.9%），六國過半；McKinsey 車廠利潤率 2.5%、亞洲效率可降成本 50%、60% 營運商願改買便宜 10–20% 的中國車；BorgWarner 弗迪刀片電芯、NMC 5 GWh；宇通冬奧 68 輛、卡達 700 輛、布加勒斯特 22 輛無軌電車；Arthur Bus 破產
+- 待核對新增：歐洲零排放巴士中國品牌份額（2024）McKinsey 21% vs 雜誌約 30%
+- 坡道: 2025 年歐盟每賣出四輛新巴士就有將近一輛是電動的——9,089 輛、年增 38.9%，成長速度是整體巴士市場的五倍；但 McKinsey 同時算出歐洲巴士車廠平均利潤率只有 2.5%，六成營運商說只要中國車便宜 10–20% 就願意換牌，電巴市場是「量在衝、錢難賺」。
+- 發現: 電動巴士成為主流：歐盟市佔由約 18.4% 升到 23.8%，羅馬尼亞、荷蘭、丹麥、挪威、立陶宛、比利時六國電動占比過半，德國翻倍到 1,808 輛 → 油電混合年減 24.9%，過渡技術正被直接跳過。
+- 發現: 歐洲車廠在「降本」與「中國競爭」之間被夾擊：McKinsey 估達到亞洲生產效率可降電巴成本最多 50%，德國標案「加值服務」已占評分 40% → 車廠必須從賣車轉為賣充電、軟體與自駕的整合方案；中國份額 McKinsey 稱 21%、雜誌估約 30%（口徑差異）。
+- 發現: 歐洲巴士電池高度依賴中國電芯：美商 BorgWarner 的 LFP 電池組全數採用比亞迪旗下弗迪刀片電芯，12 米電動客車 King Long 與宇通都用寧德時代 LFP → 電池組與系統整合是歐洲供應商的切入點，電芯則仍在中國手上。
+- 甜點: 對台灣而言，歐洲電巴進入「量大利薄」階段，車廠急需降本與整合方案，台灣在電池模組、BMS、充電設備與車載電子的角色可從「零件」升級到「系統」；接下來追 2026 年 ACEA 季度數據、歐盟重型車 CO₂ 標準 2026 年檢討，以及 12 米電動客車是否出現歐洲車廠產品。
