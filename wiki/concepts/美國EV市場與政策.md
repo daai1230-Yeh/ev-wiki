@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [gm-ford-q1-2026-sales, us-ev-battery-demand-mismatch, rivian-r2-range-specs, vw-id4-chattanooga-stop, tesla-25k-ev-us-price-parity, slate-auto-ev-pickup, ford-ev-restructure-doug-field, vw-id4-us-writedown, tesla-q1-2026-earnings, gm-ev-delay-detroit-three, nissan-mississippi-ev-abandonment, honda-canada-ev-freeze-2026, tesla-model-s-final-production, mazda-ev-delay-2029, ford-catl-michigan-factory-2026, honda-9b-loss-hybrid-pivot-2026, tesla-model-y-price-bump-2026, congress-ev-annual-fee-2026, rivian-r2-deliveries-2026, chevy-bolt-2027-review, 駐外新聞-美國-2025, ev-news-2026-09-18-digest, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-digitimes, ev-news-2026-11-11-insideevs, ev-news-2026-11-11b-insideevs, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19-digitimes, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-25-insideevs, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark]
+sources: [gm-ford-q1-2026-sales, us-ev-battery-demand-mismatch, rivian-r2-range-specs, vw-id4-chattanooga-stop, tesla-25k-ev-us-price-parity, slate-auto-ev-pickup, ford-ev-restructure-doug-field, vw-id4-us-writedown, tesla-q1-2026-earnings, gm-ev-delay-detroit-three, nissan-mississippi-ev-abandonment, honda-canada-ev-freeze-2026, tesla-model-s-final-production, mazda-ev-delay-2029, ford-catl-michigan-factory-2026, honda-9b-loss-hybrid-pivot-2026, tesla-model-y-price-bump-2026, congress-ev-annual-fee-2026, rivian-r2-deliveries-2026, chevy-bolt-2027-review, 駐外新聞-美國-2025, ev-news-2026-09-18-digest, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-digitimes, ev-news-2026-11-11-insideevs, ev-news-2026-11-11b-insideevs, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19-digitimes, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-25-insideevs, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, cier-2026-05-14-netzero-policy]
 updated: 2026-11-30
 ---
 
@@ -672,6 +672,19 @@ Q3美國BEV銷量年減39.5%（Cox／KBB）；德系車8月BEV榜名次落後；
 **觀察**：11–12 月 BEV 能否回到年增（注意與「北美 10 月年增 24%」的口徑差異，已列待核對）；Bolt 2027 交車後的平價段銷量。
 
 - 參見：[[sources/ev-news-2026-11-29-cn-misc]] | [[sources/ev-news-2026-11-26-benchmark]] | [[concepts/平價電動車市場]]
+
+### 聯邦撤銷危害認定、177 州守住四成市場：一國兩套標準成形（2026-11 補錄中經院 5 月研析）
+
+> **結論**：EPA 2026-02-18 撤銷溫室氣體危害認定、《大而美法案》把 CAFE 罰款歸零，聯邦端「法規＋補貼」同步退場；但 Section 177 州仍佔全美輕型新車 39.7%，車廠被迫油電、純電兩手準備，研發與供應鏈成本不降反升。
+
+**主因**：
+- **聯邦法源被抽走**：2009 年危害認定是車輛 GHG 標準的法律基礎 → EPA 以 CAA 授權限制、重大問題原則、減碳徒勞（美國新舊車全零排放至 2050 年僅降溫約 0.013°C）三理由撤銷 → 聯邦層級已無強制 EV 化工具，24 州 2026-03-19 起訴成為唯一煞車。
+- **補貼與罰則雙歸零**：新車 7,500／二手 4,000／商用 40,000 美元稅抵 2025-09-30 終止，CAFE 民事罰款降為 0 元 → 車廠多賣油車不再有成本 → 加州 ZEV 市佔由前 10 月 22.2% 跌至 11–12 月 12.8%，混動註冊反而年增 36%。
+- **州端反向加碼**：加州 ACC II 要求 ZEV 比例 2026 年 35% → 2030 年 68% → 2035 年 100%，每 1 個未補足赤字罰 201,152 美元；18 州＋DC 跟隨，重型車也佔 25.4% → 車廠難以放棄這「第二套標準」。
+
+**觀察**：24 州訴訟判決；2027 年 1 月新國會（民主黨多數）是否提案恢復稅抵與 CAFE 罰款（川普有否決權）；2026 年加州 ZEV 市佔能否回到兩成。
+
+- 參見：[[sources/cier-2026-05-14-netzero-policy]]
 
 ## Related
 - [[entities/豐田]]

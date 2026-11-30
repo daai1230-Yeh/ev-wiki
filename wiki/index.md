@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-30 | Pages: 559 | Sources: 657
+Last updated: 2026-11-30 | Pages: 561 | Sources: 658
 
 ---
 
@@ -97,6 +97,7 @@ Last updated: 2026-11-30 | Pages: 559 | Sources: 657
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/cier-2026-05-14-netzero-policy]] — 中經院〈全球淨零政策調整與經貿變局〉(2026-05-14 ARTC會議簡報36頁)＋車輛中心單題快報〈美歐中淨零政策同步轉彎〉：EPA撤銷危害認定、加州ZEV/ACT細則、歐盟套案90%+7%+3%、企業車隊、HDV、CBAM、價格承諾、十五五vs十四五。(2026-11-30)
 - [[sources/ev-news-2026-11-30-digitimes]] — Digitimes 7篇：三星SDI StarPlus 4線已3線轉ESS、ESS訂單逾60 GWh；豐田福岡電池廠傳三度延期；賓士純電GLC中國限時25.49萬元低於Model Y；中日合資EMT 2027春季日本開賣輕型EV；比亞迪Hambach年產能12萬輛、SpaceX–Tesla市值1.8兆／1.6兆美元。(2026-11-30)
 - [[sources/ev-news-2026-11-29-cn-misc]] — 中文綜合14篇：美國10月BEV 82,780輛年減0.6%、HEV年增20.3%、二手BEV年增73.2%；歐盟PHEV續航≥80 km沿用2025 UF至2030；泰國BOI 2027本地料40–45%換加碼免稅；本田中國10月年減52.2%；現代汽車成本差30%；創意為Tesla AI5 ASIC夥伴；香港首座EV電池處理廠。(2026-11-29)
 - [[sources/ev-news-2026-11-27-sustainablebus]] — Sustainable Bus 4篇：Arriva荷蘭北荷蘭省約20億歐元、逾200輛純電公車特許合約；MAN 21輛712 kWh自製電池鉸接電巴交紐倫堡VAG；Prevost H3-45 Electric純電長途客車；Tata入主後Iveco Bus改組。(2026-11-27)
@@ -795,6 +796,7 @@ Last updated: 2026-11-30 | Pages: 559 | Sources: 657
 - [[concepts/電池與技術/自動駕駛安全監管]] — NHTSA 事後調查機制，Tesla ASS 結案為重要里程碑。
 - [[concepts/電池與技術/自動召喚功能]] — Tesla ASS 功能，1% 事故率，已通過 NHTSA 審查。
 - [[concepts/電池與技術/電池交換技術]] — 本田/鈴木/山葉共同推動 Gachaco；河內 1,000 站全市計畫；Hanoi BSS 是越南 E2W 發展關鍵。
+- [[concepts/CBAM碳邊境調整機制]] — 歐盟碳邊境調整機制：2026年上路，列管鋼鋁等六類；汽車相關73/76章已列管、8708未列管，2028年擬擴下游180項；台灣零組件出口歐盟114年年減11.3%。
 - [[concepts/電池回收]] — Redwood Materials（北美市場領袖）裁員並轉向 BESS；廢舊電池回收量不足規模化，商業化節奏落後預期。
 - [[concepts/人形機器人]] — BYD 秘密研發 4 年後宣布進軍；A-PRO Hot-Swap 換電設計；中國車廠（小鵬/理想/BYD）全面進軍；GM×Fanuc 工廠自動化。
 
