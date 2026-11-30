@@ -2878,3 +2878,20 @@ Pages 375 → 406，Sources 315 → 346
 ## [2026-11-30] maintenance | 東元供應鏈狀態降級 ✅→⚪
 - Pages updated: [[concepts/台灣電動車供應鏈廠商]]（商用車表東元列、2026-11 動態彙整章節）、[[concepts/台灣EV市場]]、[[countries/台灣]]（同句改為「待確認」）
 - 理由: 唯一來源為天下雜誌剪輯摘要（https://www.cw.com.tw/article/5143914），「已用於電動巴士動力系統」主詞不明、無具名客戶；經濟日報 11-17 波蘭展出 OD180 扁線馬達僅為「可應用於」電巴。不符 ✅「報導寫明供貨＋具體對象」標準，經使用者同意降為 ⚪；取得全文或具名客戶後再升級。
+
+## [2026-11-30] ingest | EV News 2026-11-24~30 第二批 Digitimes＋中文綜合＋Sustainable Bus＋Benchmark（28篇原文，4個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-11-30-digitimes]]、[[sources/ev-news-2026-11-29-cn-misc]]、[[sources/ev-news-2026-11-27-sustainablebus]]、[[sources/ev-news-2026-11-26-benchmark]]
+- Raw assets: raw/assets/2026-11-24-*～2026-11-30-*（Digitimes 7篇、中文媒體 14篇、Sustainable Bus 4篇、Benchmark 3篇），清單見 tools/ingest/out/new.json
+- Pages updated (concepts): [[concepts/電動巴士市場]]、[[concepts/美國EV市場與政策]]、[[concepts/北美EV關稅與政策]]、[[concepts/儲能市場]]、[[concepts/電池技術路線]]、[[concepts/中國EV市場競爭格局]]、[[concepts/中國EV出海策略]]、[[concepts/歐洲EV市場]]、[[concepts/電池回收]]、[[concepts/車用半導體供應鏈]]、[[concepts/東南亞EV市場]]、[[concepts/台灣電動車供應鏈廠商]]
+- Pages updated (entities): [[entities/賓士]]、[[entities/本田]]、[[entities/現代汽車]]、[[entities/比亞迪]]、[[entities/Tesla]]、[[entities/三星SDI]]、[[entities/豐田]]、[[entities/寧德時代]]、[[entities/Iveco]]
+- Countries updated: [[countries/美國]]、[[countries/日本]]、[[countries/中國]]、[[countries/歐洲]]、[[countries/德國]]、[[countries/韓國]]、[[countries/東南亞]]
+- New pages created: [[entities/MAN]]（27個來源頁）、[[entities/Arriva]]（9個來源頁）
+- Key additions: 美國10月BEV 82,780輛（年減0.6%）、HEV年增20.3%、二手BEV年增73.2%；三星SDI StarPlus 3/4線轉ESS、訂單逾60 GWh；歐盟PHEV ≥80 km沿用2025 UF至2030；泰國BOI 2027本地料40–45%；賓士GLC 25.49萬元＜Model Y；本田中國年減52.2%；現代成本差30%；Arriva 20億歐元荷蘭長約；MAN 712 kWh自製電池鉸接電巴。
+- 台灣供應鏈: 乘用車表新增 ⚪ 創意（上市3443，Tesla AI5 ASIC 設計服務，車用預期2028放量）。
+- 待核對: 新增「美國／北美10月BEV年增率」（口徑差異）、「Benchmark Great EV Recalibration 數字」（改寫摘要）、「豐田福岡電池廠第三度延期」（待官方確認）。
+- 備註: 比亞迪 Hambach、SpaceX–Tesla（Digitimes＋格隆匯）、歐盟TAD 12-15、鈴木 ELIIY LFP 為同一事件，只補新資訊；CMoney 北美稿、Benchmark 評論、基爾研究所建議為觀點稿；Benchmark 3篇為付費牆改寫摘要，不作 concept 數字（僅負極關稅首段引用）。Ineos Automotive 出現於4個來源頁但僅以 Hambach 賣方身分出現，暫不建實體頁。dedupe「D」36篇重複未ingest；被覆寫的舊 raw 檔不 stage。
+- 坡道: 美國 10 月新的純電車只賣了 82,780 輛、年減 0.6%，同一個月二手純電卻年增 73%——新舊車價差約 2 萬美元，補助一退場，消費者用腳投票，這是理解 2027 年美國 EV 市場的第一個數字。
+- 發現: 美國新 BEV 被混動與二手車夾擊：10 月 HEV 210,057 輛、年增 20.3%，新 BEV 1–10 月年減 26.6%；BEV 新車均價 56,221 美元、二手掛牌 36,582 美元，Tesla 一家市佔 57.5%、福特 BEV 年減 71.2%——傳統車廠退守，美國純電市場短期要靠平價新車型才可能翻轉。
+- 發現: 北美電池廠的成長引擎換成儲能：三星SDI 與 Stellantis 的印第安納 StarPlus 廠 4 條線已 3 條轉 ESS，2026 年 ESS 訂單逾 60 GWh、美國廠滿載到 2028 年；豐田福岡 EV 電池廠則傳第三度延期——電池產能正從 EV 流向資料中心與電網儲能。
+- 發現: 外資品牌在中國全面降價：賓士純電 GLC 限時 25.49 萬元、低於 Model Y 的 26.35 萬元，賓士 3Q 中國年減 31%；本田 10 月年減 52.2%、連續 33 個月下滑；現代汽車自承成本落後中國約 30%——中國市場的定價權已轉到本土品牌。
+- 甜點: 對台灣而言，泰國 BOI 2027 起以本地料 40–45% 換加碼免稅，台灣零組件廠到泰國落地的誘因與門檻同步提高；創意卡位 Tesla AI5，但車用放量要等 2028 年 3 奈米產能。接下來追蹤 12-03 Tesla 股東會與 SpaceX 合併條件、12-15 歐盟 TAD 表決，以及 11–12 月美國 BEV 能否回到年增。

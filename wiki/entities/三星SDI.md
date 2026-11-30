@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes]
-updated: 2026-11-23
+sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes]
+updated: 2026-11-30
 ---
 
 # 三星 SDI（Samsung SDI）
@@ -203,6 +203,14 @@ Mercedes今年4月與三星SDI簽首份長期電池供應合約，並同步引�
 **觀察**：2Q27 LFP 量產（見前述）與稼動率走勢。
 
 - 參見：[[sources/ev-news-2026-11-23-digitimes]] | [[entities/LGES]] | [[concepts/儲能市場]]
+
+### StarPlus 3 條線轉 ESS（2026-11）
+
+> **結論**：Kokomo 廠 4 條線已 3 條轉 ESS、2026 年 ESS 訂單逾 60 GWh、美國廠滿載至 2028；最後一條 EV 線去留兩難。
+
+**觀察**：4Q26 法說說明產線配置。
+
+- 參見：[[sources/ev-news-2026-11-30-digitimes]]
 
 ## Related
 - [[entities/LGES]]

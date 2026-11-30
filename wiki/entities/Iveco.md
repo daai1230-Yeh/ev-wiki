@@ -1,6 +1,6 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11]
+sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11, ev-news-2026-11-27-sustainablebus]
 updated: 2026-11-30
 ---
 
@@ -43,6 +43,14 @@ updated: 2026-11-30
 **觀察**：Tata 完成收購後 Iveco Bus 電池與平台策略；寧德時代是否擴及大型電巴。
 
 - 參見：[[sources/sustainable-bus-magazine-2026-11]] | [[entities/寧德時代]] | [[concepts/電動巴士市場]]
+
+### Tata 入主後 Iveco Bus 改組（2026-11）
+
+> **結論**：Tata 10-30 取得控制權（約 38 億歐元），11-27 Iveco Bus 由前 Solaris 副執行長 Petros Spinaris 接歐洲商務、Giorgio Zino 管國際市場。
+
+**觀察**：Tata 是否整合印度電巴產能供應歐洲。
+
+- 參見：[[sources/ev-news-2026-11-27-sustainablebus]]
 
 ## Related
 - [[concepts/電動巴士市場]]

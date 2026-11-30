@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [gm-ford-q1-2026-sales, us-ev-battery-demand-mismatch, rivian-r2-range-specs, vw-id4-chattanooga-stop, tesla-25k-ev-us-price-parity, slate-auto-ev-pickup, ford-ev-restructure-doug-field, vw-id4-us-writedown, tesla-q1-2026-earnings, gm-ev-delay-detroit-three, nissan-mississippi-ev-abandonment, honda-canada-ev-freeze-2026, tesla-model-s-final-production, mazda-ev-delay-2029, ford-catl-michigan-factory-2026, honda-9b-loss-hybrid-pivot-2026, tesla-model-y-price-bump-2026, congress-ev-annual-fee-2026, rivian-r2-deliveries-2026, chevy-bolt-2027-review, 駐外新聞-美國-2025, ev-news-2026-09-18-digest, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-digitimes, ev-news-2026-11-11-insideevs, ev-news-2026-11-11b-insideevs, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19-digitimes, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-25-insideevs]
-updated: 2026-11-25
+sources: [gm-ford-q1-2026-sales, us-ev-battery-demand-mismatch, rivian-r2-range-specs, vw-id4-chattanooga-stop, tesla-25k-ev-us-price-parity, slate-auto-ev-pickup, ford-ev-restructure-doug-field, vw-id4-us-writedown, tesla-q1-2026-earnings, gm-ev-delay-detroit-three, nissan-mississippi-ev-abandonment, honda-canada-ev-freeze-2026, tesla-model-s-final-production, mazda-ev-delay-2029, ford-catl-michigan-factory-2026, honda-9b-loss-hybrid-pivot-2026, tesla-model-y-price-bump-2026, congress-ev-annual-fee-2026, rivian-r2-deliveries-2026, chevy-bolt-2027-review, 駐外新聞-美國-2025, ev-news-2026-09-18-digest, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-digitimes, ev-news-2026-11-11-insideevs, ev-news-2026-11-11b-insideevs, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19-digitimes, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-25-insideevs, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark]
+updated: 2026-11-30
 ---
 
 # 美國 EV 市場與政策
@@ -659,6 +659,19 @@ Q3美國BEV銷量年減39.5%（Cox／KBB）；德系車8月BEV榜名次落後；
 **觀察**：4Q26 美國 EV 交車量與平均成交價（Cox／KBB 12 月數據）；其他州是否跟進紐約法案。
 
 - 參見：[[sources/ev-news-2026-11-25-insideevs]] | [[countries/美國]] | [[entities/Polestar]] | [[entities/Lucid]]
+
+### 10 月純電持平、混動與二手 BEV 搶量（2026-11）
+
+> **結論**：美國 10 月 BEV 82,780 輛、年減 0.6%、滲透率 6.2%，HEV 卻年增 20.3% 達 21 萬輛、二手 BEV 年增 73.2%——補助取消後，價差約 2 萬美元的二手車與混動正在分流新 BEV 需求。
+
+**主因**：
+- 新舊價差：BEV 新車均價 56,221 美元（高燃油車 5,306 美元）、單車激勵 6,375 美元，二手 BEV 掛牌均價 36,582 美元；2023 年租約到期車源釋出使二手 BEV 成交 48,678 輛——價格敏感客群轉向二手，新車 BEV 1–10 月年減 26.6%。
+- 混動吃下轉換需求：HEV 1–10 月 208.2 萬輛、年增 22.1%，豐田市佔 33%；PHEV 10 月年增 47.5% 但 1–10 月仍年減 36%——車廠用混動補位，純電新車擴產誘因下降。
+- 市場高度集中：Tesla 10 月 47,850 輛、市佔 57.5%，福特 BEV 年減 71.2%——傳統車廠退守，平價新車型成為翻轉關鍵。
+
+**觀察**：11–12 月 BEV 能否回到年增（注意與「北美 10 月年增 24%」的口徑差異，已列待核對）；Bolt 2027 交車後的平價段銷量。
+
+- 參見：[[sources/ev-news-2026-11-29-cn-misc]] | [[sources/ev-news-2026-11-26-benchmark]] | [[concepts/平價電動車市場]]
 
 ## Related
 - [[entities/豐田]]

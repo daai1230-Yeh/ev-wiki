@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en]
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc]
 updated: 2026-11-30
 ---
 
@@ -482,6 +482,19 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12 月初蔚來 3Q 財報與 11 月交車；小米全年交車是否下修。
 
 - 參見：[[sources/ev-news-2026-11-26-cn-misc]] | [[sources/ev-news-2026-11-26-electrive-en]] | [[entities/蔚來]] | [[entities/小米汽車]] | [[entities/極氪]]
+
+### 廣州車展：外資品牌降價與「成本差 30%」（2026-11）
+
+> **結論**：賓士把純電 GLC 限時價壓到 25.49 萬元、低於 Model Y 的 26.35 萬元，本田中國 10 月年減 52.2%、連續 33 個月下滑，現代汽車自承成本落後中國約 30%——外資品牌在中國已從守溢價轉為拚價格與在地化。
+
+**主因**：
+- 豪華品牌溢價瓦解：賓士 3Q26 中國銷量 8.68 萬輛、年減 31%（前三季年減 29%），純電 GLC 降 1.5 萬元並導入 Momenta 智駕、豆包 AI——德系以價格與中國軟體換市佔。
+- 日系失速：本田 1–10 月 311,835 輛、年減 40.9%，2027–2028 年押 11 款新車（至少 2 款 EV／PHEV）、新 EV 開發延後——日系在中國的 EV 產品空窗至少再延一年。
+- 成本鴻溝：現代汽車稱成本差約 30%、目標三年內縮小，推中國專屬換電 SUV Ioniq M（2027 量產）；日經亞洲稱中國車企 2025 年全球銷量約 2,700 萬輛、超越日本車企 2,500 萬輛。
+
+**觀察**：12 月年底衝量期 GLC 限時價是否延長；本田 2027 年首批 EV 上市時程；現代 Ioniq V／M 在 20–25 萬元段的銷量。
+
+- 參見：[[sources/ev-news-2026-11-30-digitimes]] | [[sources/ev-news-2026-11-29-cn-misc]] | [[entities/賓士]] | [[entities/本田]] | [[entities/現代汽車]]
 
 ## Related
 - [[entities/比亞迪]]

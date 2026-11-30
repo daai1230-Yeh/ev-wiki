@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc]
+sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark]
 updated: 2026-11-30
 ---
 
@@ -325,6 +325,18 @@ Polestar自6月遭商務部聯網車規定禁售（申請豁免遭拒，Volvo獲
 **觀察**：2027-01-05 意見截止與 01-25 起聽證；參院 12 月表決結果。
 
 - 參見：[[sources/ev-news-2026-11-26-cn-misc]]
+
+### USMCA 卡關與負極關稅再升（2026-11）
+
+> **結論**：USMCA 7-01 聯合檢討未就延長達成共識，墨、加改走雙邊談判；同時對中國負極材料關稅可能由 37.5% 經 301 升至 45%——北美供應鏈在「區域協定不確定＋對中關稅加碼」兩頭承壓。
+
+**主因**：
+- 協定不確定：墨西哥 10 月出口 860 億美元、年增 30.2%，但汽車對美出口僅年增 7.2%、中間財進口年增 38.1%；前豐田墨西哥執行長稱關稅幾乎抹去大型車廠北美獲利——出口數字好看，長期投資卻因 USMCA 前景不明而觀望。
+- 材料關稅：Benchmark 稱現行對中國石墨負極 37.5% 短期難降，USTR 301 新案（2027 年聽證）可能把活性負極累計關稅推到 45%——美國本土與非中負極的價格競爭力改善，對日韓台材料廠是切入機會。
+
+**觀察**：2027-01 USTR 301 意見截止與聽證結果；USMCA 雙邊談判是否在 2027 上半年有框架。
+
+- 參見：[[sources/ev-news-2026-11-29-cn-misc]] | [[sources/ev-news-2026-11-26-benchmark]]
 
 ## Related
 - [[concepts/美國EV市場與政策]]

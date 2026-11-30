@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-30 | Pages: 553 | Sources: 653
+Last updated: 2026-11-30 | Pages: 559 | Sources: 657
 
 ---
 
@@ -97,6 +97,10 @@ Last updated: 2026-11-30 | Pages: 553 | Sources: 653
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-11-30-digitimes]] — Digitimes 7篇：三星SDI StarPlus 4線已3線轉ESS、ESS訂單逾60 GWh；豐田福岡電池廠傳三度延期；賓士純電GLC中國限時25.49萬元低於Model Y；中日合資EMT 2027春季日本開賣輕型EV；比亞迪Hambach年產能12萬輛、SpaceX–Tesla市值1.8兆／1.6兆美元。(2026-11-30)
+- [[sources/ev-news-2026-11-29-cn-misc]] — 中文綜合14篇：美國10月BEV 82,780輛年減0.6%、HEV年增20.3%、二手BEV年增73.2%；歐盟PHEV續航≥80 km沿用2025 UF至2030；泰國BOI 2027本地料40–45%換加碼免稅；本田中國10月年減52.2%；現代汽車成本差30%；創意為Tesla AI5 ASIC夥伴；香港首座EV電池處理廠。(2026-11-29)
+- [[sources/ev-news-2026-11-27-sustainablebus]] — Sustainable Bus 4篇：Arriva荷蘭北荷蘭省約20億歐元、逾200輛純電公車特許合約；MAN 21輛712 kWh自製電池鉸接電巴交紐倫堡VAG；Prevost H3-45 Electric純電長途客車；Tata入主後Iveco Bus改組。(2026-11-27)
+- [[sources/ev-news-2026-11-26-benchmark]] — Benchmark 3篇（付費牆改寫摘要，數字待核對）：〈The Great EV Recalibration〉中國電芯83%、西方車廠EV減損逾500億美元；美國對中負極關稅37.5%恐升至45%；寧德時代枧下窩礦部分復工。(2026-11-26)
 - [[sources/ev-news-2026-11-26-electrive-en]] — electrive 27篇：英國可望納入歐盟「歐洲製造」、英歐2027原產地55%／65%／70%；西班牙Auto+ 3.5億歐元補助用罄；歐盟TAD表決延至12-15；小米2027進歐、3Q毛利率19.2%；比亞迪馬來西亞1,500 kW閃充；Agratas英國電芯廠延至2028；歐洲重卡2030 BEV預期24.2%（原48.2%）vs ICCT 3.9萬輛；英國189輛電巴補助、Karsan波隆那無軌電車、越南Kim Long臥鋪電巴。(2026-11-26)
 - [[sources/ev-news-2026-11-25b-insideevs]] — InsideEVs 4篇：Recurrent冬季續航排名（0°C平均78%、Polestar 88%居冠）、鈴木Ignis、保時捷Boxster原型評價、ChargePoint滑雪場充電。(2026-11-25)
 - [[sources/ev-news-2026-11-26-cn-misc]] — CnEVPost 7篇＋中文媒體21篇：華為星馳L2品牌、乾崑逾200萬輛；蔚來ES8 17萬輛、樂道10月年減51.66%；極氪8X純電、小米SU7 Ultra改款；比亞迪馬來西亞CKD選Shark 6；車輛中心OmniDrive獲R&D 100；台灣Cybertruck取消；USTR 301提案台灣15%、泰國18%；《聯網汽車安全法案》；鈴木上半年度182萬輛。(2026-11-30)
@@ -683,6 +687,8 @@ Last updated: 2026-11-30 | Pages: 553 | Sources: 653
 
 ## Entities（實體）
 - [[entities/Iveco]] — 義大利商用車集團，Iveco Bus／Heuliez 歐洲電巴第二大；2026-10 塔塔取得約89.42%；2026-11 電池單包升至80 kWh。
+- [[entities/MAN]] — 福斯集團Traton旗下德國商用車廠，紐倫堡電池廠年產10萬組、2026-11首批自製電池鉸接電巴交VAG。
+- [[entities/Arriva]] — 歐洲公共運輸營運商，2026-11奪荷蘭北荷蘭省約20億歐元、逾200輛純電公車特許合約。
 - [[entities/Solaris]] — 波蘭巴士廠（CAF 集團），歐洲電巴前三，純電／氫巴／無軌電車三路線，歐洲逾 900 輛氫巴。
 - [[entities/Cylib]] — 德國亞琛電池回收新創，水基製程回收約 90%，2026-11 收購 BASF 歐美回收業務。
 

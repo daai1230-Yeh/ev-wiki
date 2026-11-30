@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en]
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc]
 updated: 2026-11-30
 ---
 
@@ -445,6 +445,18 @@ updated: 2026-11-30
 **觀察**：Shark 6 投產日與產能；2027-01 USTR 301 聽證後泰馬越最終稅率。
 
 - 參見：[[sources/ev-news-2026-11-26-cn-misc]] | [[sources/ev-news-2026-11-26-electrive-en]]
+
+### 泰國 BOI 2027 新制：以本地料換加碼免稅（2026-11）
+
+> **結論**：泰國 BOI 2027 年起縮減 EV 與零組件基本獎勵，改以本地原料 40–45%（e-Parts 15%）＋MiT 認證換多 1 年所得稅免稅——泰國 EV 政策由「補貼招商」轉向「在地化換獎勵」。
+
+**主因**：
+- 在地化門檻：條件須在首次營收後三年內達成，泰籍員工薪資占比 ≥70% 可再多 1 年——中國 EV 廠 CKD 組裝模式須提高本地採購，對零組件廠是落地誘因。
+- 門檻上調：大型製造案最低投資由 100 萬泰銖升至 2,000 萬泰銖（過去 10 年低於此線者僅占投資額 0.38%）；加速投資獎勵延至 2027 年（一年內投入 ≥40%、≥20 億泰銖加 3 年稅減半）。
+
+**觀察**：2027-01 起 EV 零組件申請件數與本地料認證案量；日系 6 家車廠 1,340 億泰銖投資的落地節奏。
+
+- 參見：[[sources/ev-news-2026-11-29-cn-misc]] | [[countries/東南亞]]
 
 ## Related
 - [[entities/比亞迪]]
