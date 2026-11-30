@@ -38,7 +38,13 @@ def url_of(text):
     # drop tracking params like utm_*.
     ident = re.search(r'(?:^|&)id=([^&]+)', q, re.I)
     u = base.rstrip('/') + (f'?id={ident.group(1)}' if ident else '')
+    # Generic landing pages (e.g. a magazine's archive page shared by every
+    # issue's articles) don't identify a single article; skip URL matching.
+    if u.lower() in GENERIC_URLS:
+        return None
     return u.lower()
+
+GENERIC_URLS = {'https://www.sustainable-bus.com/magazine'}
 
 ENT = None
 def entities():

@@ -2806,3 +2806,17 @@ Pages 375 → 406，Sources 315 → 346
 - 發現: 純電開始走出城市：非城市（城際等）純電巴士 H1 2026 達 661 輛、年增 26%，四年前只有 24 輛；BYD B12.b HF 拿下 SBY 2027 城際獎、Volvo 推出首款 720 kWh 純電客車 → 下一波需求在長續航、大電池的城際與客車。
 - 發現: 美國公車市場是「雙寡占＋汰換潮」：Gillig 與 New Flyer 占在役車隊近七成，約 54% 的 65,300 輛車已近 12 年使用年限，但純電只占新交車約 20%；Buy America 門檻讓 Solaris 先接不用聯邦資金的 10 輛訂單、VinFast 改賣民間客戶 → 新進者的突破口在在地組裝。
 - 甜點: 對台灣來說，歐洲集中化代表要盯緊宇通、Iveco、Solaris 三家的供應鏈開放度（Iveco 迷你巴已改用寧德時代電池），美國則是 Buy America 在地組裝帶來的零組件合作機會；接下來追 2027 年初 DVV 全年數據與 Solaris Elmira 廠首台美國製車。
+
+## [2026-11-30] ingest | Sustainable Bus 雜誌 2026 年 9 月號（7 篇）
+- Summary page: [[sources/sustainable-bus-magazine-2026-09]]
+- Raw assets: raw/assets/SB雜誌/2026-09/（7 檔，PDF 跨頁掃描以 macOS Vision OCR 轉文字；來源 https://www.sustainable-bus.com/magazine/）
+- Pages updated: [[concepts/電動巴士市場]]、[[concepts/氫燃料電池商用車]]、[[concepts/Robotaxi自動計程車]]
+- Countries updated: [[countries/美國]]、[[countries/德國]]
+- New pages created: 無
+- Key additions: HEAG 電池壽命 10 年以上（原估 8 年）但售價需再降 30%；德國聯邦電巴補助 5 億 vs 申請 50 億歐元；SASA 2 MW 電解槽、360 kg/日、Merano 電力不足改用氫；美國 ZEB 8,116 輛（+16%，加州 BEB 1,933＋FCEB 690）；movingfutures 估歐洲 99.5–210 萬輛自駕接駁車、成本 7→0.70 歐元/km；DB Regio 競爭情境社會成本 +500 億歐元；Irizar NMC/LTO/LFP 三選一、Menarini Faam LFP 自製
+- 備註：掃描檔缺雜誌 p.4–15（POST-IT、TECHNO、AUTONOMOUS、INFRASTRUCTURE）與 HEAG 專訪前半頁；dedupe.py 修正：雜誌官網通用網址不納入網址去重（兩期雜誌共用同一 source 網址被誤判重複）；無新增待核對
+- 坡道: 一台電巴的電池原本預估 8 年就得換，德國營運商現在發現撐 10 年以上都沒問題——電動化最難的「營運成本」那一關已經過了，但購車價還要再降三成才划算，德國今年補助申請更是預算的 10 倍；電巴的瓶頸已經從技術變成錢。
+- 發現: 電巴帳本的新事實：HEAG mobilo 電池壽命逾 10 年、可能免換，燃料與維修成本都降，但售價仍需降約 30% 才能抵銷；德國聯邦補助約 5 億歐元、申請需求約 50 億歐元 → 購車補助方式（樂透式 vs 普發）將決定 2027 年後的採購節奏。
+- 發現: 氫能的定位被營運商講清楚了：Bolzano 的 SASA 自建 2 MW 電解槽、每日產 360 kg 綠氫，選氫不是因為比較便宜，而是 Merano 場站沒有空間、沒有足夠電力建充電站 → 氫能是「電網受限時的互補」，城際燃料電池車款至今仍缺。
+- 發現: 歐洲大眾運輸自駕的規模被量化：movingfutures 估歐洲最終需 99.5 萬～210 萬輛自駕接駁車、每公里營運成本可由 7 歐元降到 0.70 歐元；DB Regio 則算出若讓私營 Robotaxi 與公車競爭，德國社會總成本最多多出 500 億歐元 → 歐洲走的是「自駕強化公共運輸」，與美國私營車隊路線不同。
+- 甜點: 對台灣而言，歐洲車廠電池策略正在分化（Irizar 三種化學可選、Menarini 母集團自建 LFP 電芯線），代表電池與模組供應商有多元切入點；自駕則可參考歐洲「隨需服務＋鄉村」的應用場景。接下來追：德國 2027 年電巴補助分配、Irizar ie tram Efficient 2027 下半年量產、德國取消自駕安全員要求的時程。
