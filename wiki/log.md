@@ -2834,3 +2834,7 @@ Pages 375 → 406，Sources 315 → 346
 - 發現: 價格與交期成新戰場：VinFast 喊出 12 米市區電巴低於 40 萬歐元、下單 10 個月交車，靠自產電芯與自製電子板的垂直整合 → 歐洲電巴標案的競爭者已不只中國與歐洲本地廠。
 - 發現: 氫能巴士分成兩派：賓士 eCitaro Fuel Cell 配 294 kWh 電池＋60 kW 燃料電池（自稱「氫增程純電車」），Solaris、Wrightbus 則是 30 kWh 小電池＋70 kW 燃料電池、載客多 → 寧德時代電池也已進入 MCV 與 Wisdom 的氫能車。
 - 甜點: 對台灣來說，Busworld Turkey 2026 已有台灣新參展商，土耳其業者為擺脫中國電池依賴正自建組包（Otokar 規劃 8–10 年保固），是電池模組、BMS 與零組件切入歐洲巴士供應鏈的跳板；接下來追 Conecto 2026-09 開工後的德國銷量與 VinFast EB12 首張歐洲訂單。
+
+## [2026-11-30] maintenance | SB 雜誌三期來源頁補每篇摘要
+- Pages updated: [[sources/sustainable-bus-magazine-2026-11]]（12 篇）、[[sources/sustainable-bus-magazine-2026-09]]（7 篇）、[[sources/sustainable-bus-magazine-2026-05]]（11 篇，燃料電池比較含總論與五款車）
+- 每篇標題下新增 2–3 句「摘要」，原有重點條列保留；raw 原文檔依規則不修改
