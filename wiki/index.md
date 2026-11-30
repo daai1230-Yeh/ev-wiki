@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-30 | Pages: 552 | Sources: 653
+Last updated: 2026-11-30 | Pages: 553 | Sources: 653
 
 ---
 
@@ -711,6 +711,7 @@ Last updated: 2026-11-30 | Pages: 552 | Sources: 653
 - [[entities/宇通]] — 中國客車廠，歐洲最大純電巴士供應商（2026上半年1,636輛），挪威設歐洲服務中心、瑞士VMCV 47輛框架。
 - [[entities/零跑汽車]] — 中國 EV 新創，Stellantis 持股 20%，嘗試借道進入北美。
 - [[entities/Polestar]] — 瑞典吉利旗下電動車品牌，2027年式起美國禁售（Connected Vehicle Rule），業務重心轉歐洲。
+- [[entities/Porsche]] — 保時捷，福斯集團豪華品牌；2026上半年營益率7.8%、中國Q1年減21%，裁約9,000人並延後EV專案；純電718 Boxster 2027Q1首發。
 - [[entities/現代汽車]] — 韓國最大整車廠，Pleos SDV OS、Atria AI 自駕；2026 H1 南韓 EV 市場跌至第三（被 Tesla/起亞超越）。
 - [[entities/起亞]] — 現代集團旗下品牌，南韓 EV 本土龍頭（H1 2026 市佔 36.2%），中國產能 68% 出口 89 國。
 - [[entities/Waymo]] — Alphabet 旗下 Robotaxi 領先者：美國 15 城、每週逾 50 萬趟、2027 年底 2 萬輛規劃；2026-11 暫停高速公路、2028 退出 Uber。
