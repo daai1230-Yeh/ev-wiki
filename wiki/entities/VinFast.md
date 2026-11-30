@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en]
-updated: 2026-11-19
+sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05]
+updated: 2026-11-30
 ---
 
 # VinFast
@@ -105,6 +105,20 @@ Transerco導入28輛Green Bus與25輛EB8；VinFast巴士年產能3,000輛，APTA
 **觀察**：VF 6 歐盟出口實際時程與定價。
 
 - 參見：[[sources/ev-news-2026-11-19b-electrive-en]] | [[concepts/平價電動車市場]]
+
+### 歐洲電巴三支柱：垂直整合、12 米車低於 40 萬歐元、10 個月交車（2026-11 雜誌）
+
+> **結論**：VinFast 以越南 VinBus（約 600 輛、累計 7,300 萬 km）為驗證場，Hai Phong 巴士廠年產約 3,000 輛，EB12 已在德國投標、EB8 歐規版夏季後推出，主打價格與交期切入比荷盧與德國。
+
+**主因**：
+- 產品：EB12（12 m 低入口、ZF AxTrax 2 輪轂電橋、寧德時代電池最高 422 kWh）專為歐洲開發；EB8 加大到 8.9 m、國軒高科 LFP 最高 350 kWh。
+- 成本與交期：12 米市區車低於 40 萬歐元、下單後 10 個月內交車 → 直接挑戰中國與歐洲車廠。
+- 垂直整合：自產電芯與組包、自製電子板並掌握軟體堆疊；新電氣架構減少零件與組裝工時。
+- 團隊：歐洲業務由前 BYD、VDL、Ebusco 人員領軍；另規劃印度與東南亞出口。
+
+**觀察**：EB12 首張歐洲訂單；EB8 歐規版認證。
+
+- 參見：[[sources/sustainable-bus-magazine-2026-05]] | [[concepts/電動巴士市場]] | [[countries/東南亞]]
 
 ## Related
 - [[concepts/地理市場/印度EV市場]]

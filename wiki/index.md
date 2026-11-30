@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-30 | Pages: 544 | Sources: 647
+Last updated: 2026-11-30 | Pages: 545 | Sources: 648
 
 ---
 
@@ -98,6 +98,7 @@ Last updated: 2026-11-30 | Pages: 544 | Sources: 647
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
 - [[sources/ev-news-2026-11-25-cn-misc]] — CnEVPost 10篇：乘聯會11/1–22 NEV零售70.2萬輛（年減13%）、滲透率71.3%；理想3Q26營收288億元優於指引、預期4Q轉盈、改款週期拉長至2年；蔚來NWM 3.0與2030萬座換電站；小鵬VLA 3.0、Iron 2027-01量產、2Q27智駕訂閱；比亞迪第三代唐18.79萬元起、方程豹鈦12-02上市；吉利銀河M8預售；歐盟混動配額日本170,889輛。(2026-11-25)
+- [[sources/sustainable-bus-magazine-2026-05]] — Sustainable Bus 雜誌 5 月號 11 篇（PDF OCR，缺前段短訊）：Holon 整合式 L4 接駁車 TCO −60%；vhh.mobility 補貼 1.2 億歐元、保留 10% 柴油韌性疑慮；土耳其巴士 2025 年 12,425 輛（+25%）、稼動率 73.3%、賓士 Conecto 外包 Otokar；VinFast 歐洲電巴 12 米 <40 萬歐元、10 個月交車；Bonn Ebus Test 五款燃料電池巴士比較（FC 60–110 kW、電池 30–294 kWh）。(2026-11-30)
 - [[sources/sustainable-bus-magazine-2026-09]] — Sustainable Bus 雜誌 9 月號 7 篇（PDF OCR，缺前段短訊）：SASA Bolzano 自產綠氫 360 kg/日、HEAG 電巴售價需再降 30%／德國補助申請 10 倍超額／電池壽命逾 10 年；美國 ZEB 8,116 輛（+16%）；三研究估歐洲需 100–200 萬輛自駕接駁車；Irizar ie tram Efficient（NMC/LTO/LFP 可選、2027H2 量產）、Menarini 自建 LFP、Temsa Avenue Neo 9e。(2026-11-30)
 - [[sources/sustainable-bus-magazine-2026-11]] — Sustainable Bus 雜誌 11 月號 12 篇（PDF OCR）：歐洲 H1 電巴前三大集中度 46.8%、非城市車年增 26%、燃料電池巴士年增 46%（Solaris 占 64.5%）；美國公車 Gillig＋New Flyer 近七成、54% 車隊近汰換；Solaris Urbino 40／宇通 U18 BRT＋挪威服務中心／Volvo BZR NCA 電池／Iveco eFlexy 改用寧德時代；Otokar L4 試行與德鐵 3 個月核准目標。(2026-11-30)
 - [[sources/ev-news-2026-11-26-sustainablebus]] — Sustainable Bus 2篇：Iveco Bus新一代NMC電池單包69→80 kWh、續航+100 km、2Q27交車；Solaris城際零排放平台定名Internova、延至2027秋Busworld首發。(2026-11-26)

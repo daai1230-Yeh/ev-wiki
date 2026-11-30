@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [daimler-buses-2029-diesel-phaseout, daimler-buses-vbsg-switzerland, ev-news-2026-10-01-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-11b-electrive-en, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-sustainablebus]
-updated: 2026-11-19
+sources: [daimler-buses-2029-diesel-phaseout, daimler-buses-vbsg-switzerland, ev-news-2026-10-01-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-11b-electrive-en, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-sustainablebus, sustainable-bus-magazine-2026-05]
+updated: 2026-11-30
 ---
 
 # Daimler Buses
@@ -23,6 +23,22 @@ updated: 2026-11-19
 - 義大利 TUA Abruzzo：40 輛低地板電巴（另有 8 輛選購權）及 Pescara 場站充電，合約 2,804 萬歐元（與 STI 聯合得標）。
 - 瑞士 St. Gallen VBSG：Ebusco 合約撤銷後，改由 Daimler Buses 得標 26 輛電巴。
 - 漢堡巴士總站公共充電擴建；與 Flix 測試續航目標 500 km 以上的純電長途客車。
+
+## 2026-11 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### Conecto 外包 Otokar、eCitaro Fuel Cell 走「氫增程」路線（2026-11 雜誌）
+
+> **結論**：Daimler Buses 將 Conecto 市區公車生產外包給土耳其 Otokar（2026-09 開工、2027 年進德國市場）；燃料電池版 eCitaro 則以 294 kWh 電池＋60 kW Toyota 燃料電池定位為「帶氫增程器的純電巴士」。
+
+**主因**：
+- 產能外移：Otokar Sakarya 廠同線生產 Conecto、Iveco Crossway 與 Otokar 自家車款 → 賓士以外包壓低入門車款成本；賓士土耳其 2025 年仍產 4,460 輛巴士，居土耳其第一。
+- 氫能設計：eCitaro Fuel Cell 三組 NMC3 電池（各 98.3 kWh）、儲氫約 25 kg，免午間回場充電但需夜間充電；NMC4 電池（能量密度更高、保證壽命最長 10 年）即將推出；18 米版可裝 4 組電池與 7 個氫瓶。
+
+**觀察**：Conecto 德國上市後的價格定位；NMC4 電池導入時程。
+
+- 參見：[[sources/sustainable-bus-magazine-2026-05]] | [[concepts/電動巴士市場]] | [[concepts/氫燃料電池商用車]]
 
 ## Related
 - [[concepts/電動巴士市場]]

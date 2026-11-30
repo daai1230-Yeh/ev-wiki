@@ -2820,3 +2820,17 @@ Pages 375 → 406，Sources 315 → 346
 - 發現: 氫能的定位被營運商講清楚了：Bolzano 的 SASA 自建 2 MW 電解槽、每日產 360 kg 綠氫，選氫不是因為比較便宜，而是 Merano 場站沒有空間、沒有足夠電力建充電站 → 氫能是「電網受限時的互補」，城際燃料電池車款至今仍缺。
 - 發現: 歐洲大眾運輸自駕的規模被量化：movingfutures 估歐洲最終需 99.5 萬～210 萬輛自駕接駁車、每公里營運成本可由 7 歐元降到 0.70 歐元；DB Regio 則算出若讓私營 Robotaxi 與公車競爭，德國社會總成本最多多出 500 億歐元 → 歐洲走的是「自駕強化公共運輸」，與美國私營車隊路線不同。
 - 甜點: 對台灣而言，歐洲車廠電池策略正在分化（Irizar 三種化學可選、Menarini 母集團自建 LFP 電芯線），代表電池與模組供應商有多元切入點；自駕則可參考歐洲「隨需服務＋鄉村」的應用場景。接下來追：德國 2027 年電巴補助分配、Irizar ie tram Efficient 2027 下半年量產、德國取消自駕安全員要求的時程。
+
+## [2026-11-30] ingest | Sustainable Bus 雜誌 2026 年 5 月號（11 篇）
+- Summary page: [[sources/sustainable-bus-magazine-2026-05]]
+- Raw assets: raw/assets/SB雜誌/2026-05/（11 檔，PDF 跨頁掃描以 macOS Vision OCR 轉文字；來源 https://www.sustainable-bus.com/magazine/）
+- Pages updated: [[concepts/電動巴士市場]]、[[concepts/氫燃料電池商用車]]、[[concepts/Robotaxi自動計程車]]、[[entities/VinFast]]、[[entities/Daimler-Buses]]、[[entities/Wrightbus]]
+- Countries updated: [[countries/德國]]
+- New pages created: 無
+- Key additions: 土耳其巴士 2025 年 12,425 輛（+25%）、賓士＋MAN 逾 68%、稼動率 73.3%、Conecto 外包 Otokar（2026-09）；Otokar 交期 8 個月、電動占接單 10–15%、計畫自組電池；VinFast EB12 <40 萬歐元、10 個月交車；Holon TCO −60%；vhh 補貼 1.2 億歐元、電巴 300 輛；Ebus Test 燃料電池 60–110 kW／電池 30–294 kWh
+- 備註：掃描檔缺雜誌 p.4–13（POST-IT、TECHNO、INFRASTRUCTURE）；Busworld Turkey 2026 國際新參展商含台灣；無新增待核對
+- 坡道: 歐洲街上跑的賓士市區公車，2027 年起可能是在土耳其 Otokar 工廠、跟 Iveco 和 Otokar 自家車同一條產線組出來的——土耳其巴士產量五年翻倍到 12,425 輛、稼動率 73.3% 冠居各車種，已經是名副其實的「歐洲巴士工廠」。
+- 發現: 產能外移土耳其：賓士土耳其 4,460 輛、MAN 土耳其 4,025 輛合計逾 68%，MAN 2026-04 在安卡拉投產電巴，賓士把 Conecto 交 Otokar 代工 → 歐洲車廠用土耳其壓成本，土耳其業者則以 8 個月交期（業界約 12 個月）與自組電池對抗中國車。
+- 發現: 價格與交期成新戰場：VinFast 喊出 12 米市區電巴低於 40 萬歐元、下單 10 個月交車，靠自產電芯與自製電子板的垂直整合 → 歐洲電巴標案的競爭者已不只中國與歐洲本地廠。
+- 發現: 氫能巴士分成兩派：賓士 eCitaro Fuel Cell 配 294 kWh 電池＋60 kW 燃料電池（自稱「氫增程純電車」），Solaris、Wrightbus 則是 30 kWh 小電池＋70 kW 燃料電池、載客多 → 寧德時代電池也已進入 MCV 與 Wisdom 的氫能車。
+- 甜點: 對台灣來說，Busworld Turkey 2026 已有台灣新參展商，土耳其業者為擺脫中國電池依賴正自建組包（Otokar 規劃 8–10 年保固），是電池模組、BMS 與零組件切入歐洲巴士供應鏈的跳板；接下來追 Conecto 2026-09 開工後的德國銷量與 VinFast EB12 首張歐洲訂單。
