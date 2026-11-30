@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc]
-updated: 2026-11-24
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en]
+updated: 2026-11-30
 ---
 
 # 東南亞 EV 市場
@@ -432,6 +432,19 @@ updated: 2026-11-24
 **觀察**：2027-01 泰國 35% 進口 BEV 貨物稅生效後日系 BEV 在地生產時程；歐盟–印尼 FTA 2027 年初暫行適用。
 
 - 參見：[[sources/ev-news-2026-11-24-electrive-en]] | [[sources/ev-news-2026-11-24-cn-misc]] | [[countries/東南亞]] | [[豐田]] | [[小鵬汽車]]
+
+### 在地組裝加速：比亞迪馬來西亞 CKD、現代汽車印尼 80% 在地化（2026-11）
+
+> **結論**：東南亞從「進口中國車」轉向「在地組裝」，但美國 301 提案對泰馬印尼最高 18% 關稅，提醒在地化同時也拉高輸美風險。
+
+**主因**：
+- 馬來西亞：比亞迪放棄自建廠，改委託 Inokom 以 CKD 組裝 Shark 6 PHEV 皮卡，並部署 1,500 kW 閃充（2027 年底 130 槍）→ 以輕資產先站穩當地生產資格。
+- 印尼：現代汽車 Neira 在地化率 80%（2027 年法定 60%），電芯由 HLI Green Power 供應，前 1,000 名售價約 1.7–2.26 萬歐元 → 韓系以在地電芯＋高在地化率對抗中國品牌價格。
+- 越南：Kim Long 以比亞迪技術自建電池廠，交付 100 輛臥鋪電巴、在地化率 60% → 越南商用車在地化走「中國技術、本土品牌」路線。
+
+**觀察**：Shark 6 投產日與產能；2027-01 USTR 301 聽證後泰馬越最終稅率。
+
+- 參見：[[sources/ev-news-2026-11-26-cn-misc]] | [[sources/ev-news-2026-11-26-electrive-en]]
 
 ## Related
 - [[entities/比亞迪]]

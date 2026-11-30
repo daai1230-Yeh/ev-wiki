@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc]
-updated: 2026-11-27
+sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc]
+updated: 2026-11-30
 ---
 
 # ADAS 智駕系統（Advanced Driver Assistance System）
@@ -642,6 +642,19 @@ Tesla計畫與FSD v15同步上線自研AI地圖；NVIDIA Hyperion／Alpamayo夥�
 **觀察**：NWM 3.0 與 NOMI 4.0 送審通過時點；小鵬 NGP 1H27 歐洲首交的法規進度；訂閱制實施後的付費率。
 
 - 參見：[[sources/ev-news-2026-11-25-cn-misc]] | [[蔚來]] | [[小鵬汽車]] | [[concepts/Robotaxi自動計程車]]
+
+### 華為拆分品牌：星馳主攻大眾 L2、乾崑轉向自動駕駛（2026-11）
+
+> **結論**：華為引望以「星馳」承接大眾市場 L2，乾崑 ADS 往 L3／L4 走；在中國 L3／L4 強制國標 2027-07-01 生效前，智駕供應商開始依等級分品牌、分價位卡位。
+
+**主因**：
+- 規模：乾崑 ADS 搭載車輛逾 200 萬輛、累計輔助駕駛 183 億公里，1–3Q26 搭載新車逾 50 萬輛（中汽協），合作 26 品牌 62 款 → 華為已是中國第三方智駕最大平台，下一步是往下滲透平價車。
+- 投入：引望 2026 年智駕研發近 200 億元、雲端算力擴至 60 EFLOPS，星馳與乾崑共用 WEWA 架構與資料 → 以同一套資料與算力攤提兩個品牌，壓低 L2 的單車成本。
+- 客戶：星馳首批含長安深藍、上汽通用五菱、廣汽傳祺、北汽極狐、東風奕派，2027 年逾 10 款車量產 → 國營與合資品牌是主要受惠者，與 Momenta、地平線在 10–15 萬元級的競爭將白熱化。
+
+**觀察**：2027 年星馳首批車型售價帶與搭載率；2027-07-01 L3／L4 國標生效後乾崑首款 L3 車型。
+
+- 參見：[[sources/ev-news-2026-11-26-cn-misc]] | [[entities/華為]]
 
 ## Related
 - [[entities/Tesla]]

@@ -2852,3 +2852,20 @@ Pages 375 → 406，Sources 315 → 346
 - 發現: 歐洲車廠在「降本」與「中國競爭」之間被夾擊：McKinsey 估達到亞洲生產效率可降電巴成本最多 50%，德國標案「加值服務」已占評分 40% → 車廠必須從賣車轉為賣充電、軟體與自駕的整合方案；中國份額 McKinsey 稱 21%、雜誌估約 30%（口徑差異）。
 - 發現: 歐洲巴士電池高度依賴中國電芯：美商 BorgWarner 的 LFP 電池組全數採用比亞迪旗下弗迪刀片電芯，12 米電動客車 King Long 與宇通都用寧德時代 LFP → 電池組與系統整合是歐洲供應商的切入點，電芯則仍在中國手上。
 - 甜點: 對台灣而言，歐洲電巴進入「量大利薄」階段，車廠急需降本與整合方案，台灣在電池模組、BMS、充電設備與車載電子的角色可從「零件」升級到「系統」；接下來追 2026 年 ACEA 季度數據、歐盟重型車 CO₂ 標準 2026 年檢討，以及 12 米電動客車是否出現歐洲車廠產品。
+
+## [2026-11-30] ingest | EV News 2026-11-25~30 electrive＋InsideEVs＋CnEVPost＋中文綜合＋Digitimes 批次（64篇原文，4個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-11-26-electrive-en]]、[[sources/ev-news-2026-11-25b-insideevs]]、[[sources/ev-news-2026-11-26-cn-misc]]、[[sources/ev-news-2026-11-27-digitimes]]
+- Raw assets: raw/assets/2026-11-25-*～2026-11-30-*（electrive 27篇、InsideEVs 4篇、CnEVPost 7篇、中文媒體 21篇、Digitimes 5篇），清單見 tools/ingest/out/new.json
+- Pages updated (concepts): [[concepts/歐洲EV市場]]、[[concepts/電動卡車市場]]、[[concepts/ADAS智駕系統]]、[[concepts/自動駕駛安全監管]]、[[concepts/電池技術路線]]、[[concepts/電動巴士市場]]、[[concepts/充電基礎建設]]、[[concepts/中國EV市場競爭格局]]、[[concepts/北美EV關稅與政策]]、[[concepts/東南亞EV市場]]、[[concepts/台灣EV市場]]、[[concepts/台灣電動車供應鏈廠商]]
+- Pages updated (entities): [[entities/比亞迪]]、[[entities/蔚來]]、[[entities/小米汽車]]、[[entities/極氪]]、[[entities/LGES]]、[[entities/Tesla]]、[[entities/通用汽車]]、[[entities/現代汽車]]
+- Countries updated: [[countries/日本]]、[[countries/英國]]、[[countries/東南亞]]、[[countries/台灣]]、[[countries/中國]]、[[countries/歐洲]]、[[countries/韓國]]、[[countries/德國]]、[[countries/美國]]
+- New pages created: [[entities/鈴木]]（19個來源頁）、[[entities/華為]]（17個來源頁）
+- Key additions: 英歐2027原產地門檻55%／65%／70%與「歐洲製造」擴至英國；西班牙Auto+ 3.5億歐元用罄；NOW車廠預期2030德國重卡BEV 24.2%（原48.2%）、ICCT估全歐3.9萬輛即達標；華為星馳與乾崑200萬輛；小米3Q毛利率19.2%；樂道10月年減51.66%；日本CEV補助11-20停收、10月EV 14,644輛（+150%）；鈴木2029日本LFP、LGES 2028 LMR；USTR 301提案台日15%、泰18%、越35%；比亞迪馬來西亞閃充與CKD。
+- 台灣供應鏈: 商用車表新增 ✅ 東元（上市1504，輕稀土馬達已用於電巴）、⚪ 閎泰科技／優車智能／先進智能（OmniDrive 合作，非上市櫃）。
+- 待核對: 新增「Shark vs 方程豹鈦 1–10 月海外 38,367 輛」。歐盟混動配額 35 萬輛（年）與 191,780 輛（200 天）為口徑差異，已於來源頁註明、不列待核對。
+- 備註: 比亞迪 Hambach（11-25 Digitimes）、Iveco 新電池與 Solaris Internova（11-26 Sustainable Bus）、歐盟混動配額（11-24b electrive）、Tesla–SpaceX（11-25 Digitimes）為同一事件，只補新資訊；華為泊車競賽、868次停車、速成車、飛天汽車、Tesla–SpaceX 懶人包為評論／趣聞，未作 concept 數據。dedupe「D」36 篇重複未 ingest；SB雜誌 13 檔已由同日另一批次 ingest 並 commit，自本批清單排除；被覆寫的舊 raw 檔不 stage。本次排程 11-29 中斷，11-30 續跑完成。
+- 坡道: 歐洲車廠把 2030 年德國重卡純電占比的預期從 48.2% 砍到 24.2%，幾乎腰斬；但同一場會議上 ICCT 說，法規放寬後全歐只要約 3.9 萬輛電動卡車就能達標——這代表放慢的是車廠的意願，不是技術，而法規一鬆，市場就跟著慢下來。
+- 發現: 歐洲重卡電動化延後五年：NOW 調查車廠預期 2030 年 12 噸以上零排放占比由 68% 降至約 30%、60% 門檻延到 2035 年；ICCT 估 CO2 彈性放寬後達標所需電卡由約 9 萬輛降至約 3.9 萬輛（新車約 14%），而中國 2025 年電動卡車＋巴士約 40 萬輛、滲透率約 26%，歐洲僅 6–7%——歐中電動商用車差距正在擴大。
+- 發現: 補助一停、需求就斷：日本 CEV 補助 1,100 億日圓提前在 11-20 停收，10 月 EV 才剛創 14,644 輛（年增 150%、市佔 4.6%）新高，車商已延後交車觀望；西班牙 Auto+ 3.5 億歐元五個月用罄、選前不追加——兩國都顯示 EV 需求對補助高度敏感，年底到 1Q27 掛牌恐大起大落。
+- 發現: 美國 301 產能過剩提案把亞洲重新排序：越南最高 35%、泰馬印尼 18%、台灣與日本 15%（另扣最惠國稅率），已適用 232 條的汽車與零組件預計排除；同時比亞迪在馬來西亞改走 CKD、現代汽車印尼 Neira 在地化率 80%——東南亞在地化越深，輸美的稅率風險也越高。
+- 甜點: 對台灣而言，301 提案讓台灣本地生產相對泰越更有利，「台灣＋北美」布局價值上升；國內端車輛中心 OmniDrive 獲 R&D 100、東元輕稀土馬達已用於電巴，電動商用車是台廠最容易落地的場景。接下來追蹤 2027-01-05 USTR 意見截止與 01-25 聽證、12-15 歐盟 TAD 表決，以及日本 2027-01 補助是否重啟。

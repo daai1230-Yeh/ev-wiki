@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes]
-updated: 2026-11-18
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc]
+updated: 2026-11-30
 ---
 
 # 台灣 EV 市場
@@ -226,6 +226,19 @@ updated: 2026-11-18
 **觀察**：ASX VR-e 4Q抵達後紐澳銷量；鴻華其他CDMS客戶簽約。
 
 - 參見：[[sources/ev-news-2026-11-17-digitimes]] | [[鴻海]] | [[三菱汽車]] | [[countries/台灣]]
+
+### OmniDrive 獲獎、Cybertruck 取消與無稀土馬達（2026-11）
+
+> **結論**：車輛中心 OmniDrive 獲 R&D 100，為國產電巴提供可技術移轉的安全系統；同時台積電詢問無稀土馬達，讓「去稀土」從車用擴大到半導體設備需求。
+
+**主因**：
+- OmniDrive：整合艙內外 AI 感知、純影像自駕與最小風險操作（MRM），與閎泰科技、優車智能、先進智能合作 → 國產電巴可望以安全功能做差異化，對應交通部電巴補助的安全要求。
+- 無稀土：工研院與傳恆綠能、聯昌鐵氧體 EC 風扇已量產（IE5、省電約四成、體積約大三成）；東元輕稀土方案已用於電動巴士動力系統；中鋼與富田無稀土馬達 2027 年推出 → 台廠在馬達去稀土具備量產案例，電動商用車是首要應用。
+- Tesla：台灣 Cybertruck 預訂單取消，改訂 Model 3／Y 於 2027-03-31 前交車送 8 年連線 → 對台灣進口車市場影響有限，但顯示 Tesla 產線轉向 Cybercab。
+
+**觀察**：OmniDrive 首家實車導入的國產電巴業者；2027 年中鋼／富田無稀土馬達驗證結果。
+
+- 參見：[[sources/ev-news-2026-11-26-cn-misc]]
 
 ## Related
 - [[entities/Tesla]]

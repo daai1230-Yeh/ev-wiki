@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc]
-updated: 2026-11-27
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en]
+updated: 2026-11-30
 ---
 
 # 中國 EV 市場競爭格局
@@ -469,6 +469,19 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12 月初乘聯會 11 月全月實績；理想 4Q 交車能否達 11–11.5 萬輛（11–12 月月均需逾 4 萬輛）並如期轉盈；蔚來 12-01 3Q 財報。
 
 - 參見：[[sources/ev-news-2026-11-25-cn-misc]] | [[比亞迪]] | [[理想汽車]] | [[吉利汽車]] | [[countries/中國]]
+
+### 新勢力 10 月分化：極氪年增五成、樂道腰斬、小米毛利下滑（2026-11）
+
+> **結論**：同為新勢力，10 月表現兩極——極氪年增 51.6%、樂道年減 51.66%、小米 3Q 毛利率跌破兩成；主力車型老化與零組件／AI 成本上升是共同壓力。
+
+**主因**：
+- 樂道：10 月 8,383 輛（年減 51.66%），L90 2,163 輛（年減 81.55%），1–10 月 78,574 輛（年減 9.54%）；蔚來主力 ES8 每萬輛交車間隔由 30 天拉長至 37 天 → 蔚來 10 月結束連續 31 個月年增，新車週期接力不足。
+- 極氪：10 月 32,483 輛（年增 51.6%、但為 2 月以來首度月減），8X PHEV 累計 31,221 輛，再申報 680 kW 純電版 → 以同一車型多動力覆蓋客群。
+- 小米：3Q26 交車 100,975 輛（季減 7.2%）、毛利率 25.5%→19.2%、新業務虧損 34 億元；10 月靠增程 SUV（占國內 54.1%）首破 5 萬 → 1–10 月約 33.6 萬輛，全年 55 萬輛目標須 11–12 月月均約 10.7 萬輛，達標難度高。
+
+**觀察**：12 月初蔚來 3Q 財報與 11 月交車；小米全年交車是否下修。
+
+- 參見：[[sources/ev-news-2026-11-26-cn-misc]] | [[sources/ev-news-2026-11-26-electrive-en]] | [[entities/蔚來]] | [[entities/小米汽車]] | [[entities/極氪]]
 
 ## Related
 - [[entities/比亞迪]]

@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc]
-updated: 2026-11-27
+sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc]
+updated: 2026-11-30
 ---
 
 # 北美 EV 關稅與政策
@@ -313,6 +313,18 @@ Polestar自6月遭商務部聯網車規定禁售（申請豁免遭拒，Volvo獲
 **觀察**：加拿大限制命令正式公告；美國法案對「零件進口＋本地組裝」的定義。
 
 - 參見：[[sources/ev-news-2026-11-23b-cn-misc]] | [[countries/加拿大]] | [[countries/美國]]
+
+### USTR 301 產能過剩提案與《聯網汽車安全法案》（2026-11）
+
+> **結論**：美國對亞洲 14 個經濟體提出 301 產能過剩關稅（台灣與日本 15%、泰國 18%、越南 35%），加上參院擬 12 月通過禁用中俄零組件的聯網汽車法案，美國「去中化」從整車延伸到東南亞轉運與零組件。
+
+**主因**：
+- 301 提案：泰、馬、印尼、柬、孟最高 18%，越南 35%、新加坡 20%、台灣與日本 15%（另扣最惠國稅率），韓國半導體與 EV 最高 15%；已適用 232 條的汽車與零組件預計排除 → 對台廠而言，泰越生產基地輸美的成本差距被重新拉開，原產地認定將是關鍵。
+- 立法：Moreno–Slotkin《聯網汽車安全法案》擬 12 月參院口頭表決，電池未列入（僅 BMS）並有日落條款 → 將商務部聯網車規則法制化，降低政黨輪替變數。
+
+**觀察**：2027-01-05 意見截止與 01-25 起聽證；參院 12 月表決結果。
+
+- 參見：[[sources/ev-news-2026-11-26-cn-misc]]
 
 ## Related
 - [[concepts/美國EV市場與政策]]

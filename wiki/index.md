@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-30 | Pages: 546 | Sources: 649
+Last updated: 2026-11-30 | Pages: 552 | Sources: 653
 
 ---
 
@@ -97,6 +97,10 @@ Last updated: 2026-11-30 | Pages: 546 | Sources: 649
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-11-26-electrive-en]] — electrive 27篇：英國可望納入歐盟「歐洲製造」、英歐2027原產地55%／65%／70%；西班牙Auto+ 3.5億歐元補助用罄；歐盟TAD表決延至12-15；小米2027進歐、3Q毛利率19.2%；比亞迪馬來西亞1,500 kW閃充；Agratas英國電芯廠延至2028；歐洲重卡2030 BEV預期24.2%（原48.2%）vs ICCT 3.9萬輛；英國189輛電巴補助、Karsan波隆那無軌電車、越南Kim Long臥鋪電巴。(2026-11-26)
+- [[sources/ev-news-2026-11-25b-insideevs]] — InsideEVs 4篇：Recurrent冬季續航排名（0°C平均78%、Polestar 88%居冠）、鈴木Ignis、保時捷Boxster原型評價、ChargePoint滑雪場充電。(2026-11-25)
+- [[sources/ev-news-2026-11-26-cn-misc]] — CnEVPost 7篇＋中文媒體21篇：華為星馳L2品牌、乾崑逾200萬輛；蔚來ES8 17萬輛、樂道10月年減51.66%；極氪8X純電、小米SU7 Ultra改款；比亞迪馬來西亞CKD選Shark 6；車輛中心OmniDrive獲R&D 100；台灣Cybertruck取消；USTR 301提案台灣15%、泰國18%；《聯網汽車安全法案》；鈴木上半年度182萬輛。(2026-11-30)
+- [[sources/ev-news-2026-11-27-digitimes]] — Digitimes 5篇：鈴木2029年日本量產LFP（447億日圓、補助四成）；日本CEV補助11-20提前停收；LGES LMR方形電池2028年田納西量產；液流電池；金屬中心燃料電池雙極板。(2026-11-27)
 - [[sources/ev-news-2026-11-25-cn-misc]] — CnEVPost 10篇：乘聯會11/1–22 NEV零售70.2萬輛（年減13%）、滲透率71.3%；理想3Q26營收288億元優於指引、預期4Q轉盈、改款週期拉長至2年；蔚來NWM 3.0與2030萬座換電站；小鵬VLA 3.0、Iron 2027-01量產、2Q27智駕訂閱；比亞迪第三代唐18.79萬元起、方程豹鈦12-02上市；吉利銀河M8預售；歐盟混動配額日本170,889輛。(2026-11-25)
 - [[sources/sustainable-bus-magazine-2026-02]] — Sustainable Bus 雜誌 2 月號 13 篇（PDF OCR，完整一期，每篇附摘要）：2025 年歐盟電動巴士 9,089 輛（+38.9%、23.8%）、六國過半；McKinsey 車廠利潤 2.5%、中國份額 21% vs 30%（待核對）；歐洲無軌電車回顧（宇通打入布加勒斯特）；UITP MENA（卡達 700 輛）、BorgWarner 弗迪刀片電芯；Altas Auto；12 米電動客車 King Long C12E／宇通 T12E。(2026-11-30)
 - [[sources/sustainable-bus-magazine-2026-05]] — Sustainable Bus 雜誌 5 月號 11 篇（PDF OCR，缺前段短訊）：Holon 整合式 L4 接駁車 TCO −60%；vhh.mobility 補貼 1.2 億歐元、保留 10% 柴油韌性疑慮；土耳其巴士 2025 年 12,425 輛（+25%）、稼動率 73.3%、賓士 Conecto 外包 Otokar；VinFast 歐洲電巴 12 米 <40 萬歐元、10 個月交車；Bonn Ebus Test 五款燃料電池巴士比較（FC 60–110 kW、電池 30–294 kWh）。(2026-11-30)
@@ -740,6 +744,8 @@ Last updated: 2026-11-30 | Pages: 546 | Sources: 649
 - [[entities/日産]] — 日本第三大車廠，固態電池 23 層驗證 FY2028 量產，Honda/Nissan SDV ECU 合作 2029。
 
 ### 電動商用車
+- [[entities/鈴木]] — 日本小型車廠，2026年度上半年全球182萬輛居日本第二（印度約六成）；Ignis純電2027夏登歐、2029年日本自製LFP。
+- [[entities/華為]] — 引望（乾崑ADS、星馳L2）智駕平台，搭載車輛逾200萬輛、合作26品牌62款車。
 - [[entities/鴻海]] — 台灣製造巨頭，與三菱FUSO合作電動巴士，目標外銷東南亞；Cavira 乘用車 2026 年上市。
 - [[entities/三菱FUSO]] — 日本商用車廠，與鴻海各 50% 合資開發電動大巴。
 
