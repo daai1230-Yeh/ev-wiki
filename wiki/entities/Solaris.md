@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-24-electrive-en, ev-news-ebus-2026-06-17-30, ev-news-2026-09-01-electrive-en, ev-news-2026-09-02-electrive-en, ebus-global-jun2026, ev-news-2026-10-01-30-sustainablebus, ev-news-2026-11-02-24-sustainablebus, ev-news-2026-11-26-sustainablebus]
-updated: 2026-11-27
+sources: [ev-news-2026-11-24-electrive-en, ev-news-ebus-2026-06-17-30, ev-news-2026-09-01-electrive-en, ev-news-2026-09-02-electrive-en, ebus-global-jun2026, ev-news-2026-10-01-30-sustainablebus, ev-news-2026-11-02-24-sustainablebus, ev-news-2026-11-26-sustainablebus, sustainable-bus-magazine-2026-11]
+updated: 2026-11-30
 ---
 
 # Solaris
@@ -54,6 +54,20 @@ updated: 2026-11-27
 **觀察**：Busworld 2027 公布的電池容量、儲氫量與續航；Środa Wielkopolska 新廠投資金額。
 
 - 參見：[[sources/ev-news-2026-11-26-sustainablebus]] | [[concepts/電動巴士市場]] | [[Iveco]]
+
+### Urbino 40 規格與北美布局細節（2026-11 雜誌）
+
+> **結論**：Urbino 40 是 Solaris 首款北美專用純電巴士：軸距拉長到 7.2 m、可用電池最高 528 kWh，首批 10 輛波蘭製車 2027 初交舊金山與西雅圖，後續移至 CAF 紐約 Elmira 廠在地化以進入聯邦補助標案。
+
+**主因**：
+- 規格：12,649 mm（含保險桿）、寬 2,591 mm、GVW 20,300 kg、最多 65 人；TSA 230／300 kW 或 BAE Systems；NMC 或 LFP，以**可用容量**標示 528 kWh；CCS1、選配 SAE J3105 車頂充電軌。
+- 訂單結構：首批 10 輛未用聯邦資金、不受 Buy America 限制；溫哥華無軌電車 275 輛在交付 → 先以非聯邦案與加拿大市場累積實績。
+- 產品線：Urbino 60（18.85 m、雙 230 kW、704 kWh、123 人）數月內推出；CEO Agata Standa 稱北美只賣零排放車。
+- 歐洲：H1 2026 純電 1,022 輛居第三；燃料電池巴士 256 輛占歐洲 64.5%，Urbino 18 Hydrogen 獲 SBY 2027 市區獎。
+
+**觀察**：Altoona 測試認證時程；Elmira 首台美國製車。
+
+- 參見：[[sources/sustainable-bus-magazine-2026-11]] | [[concepts/電動巴士市場]] | [[countries/美國]]
 
 ## Related
 - [[concepts/電動巴士市場]]

@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-27 | Pages: 542 | Sources: 645
+Last updated: 2026-11-30 | Pages: 543 | Sources: 646
 
 ---
 
@@ -98,6 +98,7 @@ Last updated: 2026-11-27 | Pages: 542 | Sources: 645
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
 - [[sources/ev-news-2026-11-25-cn-misc]] — CnEVPost 10篇：乘聯會11/1–22 NEV零售70.2萬輛（年減13%）、滲透率71.3%；理想3Q26營收288億元優於指引、預期4Q轉盈、改款週期拉長至2年；蔚來NWM 3.0與2030萬座換電站；小鵬VLA 3.0、Iron 2027-01量產、2Q27智駕訂閱；比亞迪第三代唐18.79萬元起、方程豹鈦12-02上市；吉利銀河M8預售；歐盟混動配額日本170,889輛。(2026-11-25)
+- [[sources/sustainable-bus-magazine-2026-11]] — Sustainable Bus 雜誌 11 月號 12 篇（PDF OCR）：歐洲 H1 電巴前三大集中度 46.8%、非城市車年增 26%、燃料電池巴士年增 46%（Solaris 占 64.5%）；美國公車 Gillig＋New Flyer 近七成、54% 車隊近汰換；Solaris Urbino 40／宇通 U18 BRT＋挪威服務中心／Volvo BZR NCA 電池／Iveco eFlexy 改用寧德時代；Otokar L4 試行與德鐵 3 個月核准目標。(2026-11-30)
 - [[sources/ev-news-2026-11-26-sustainablebus]] — Sustainable Bus 2篇：Iveco Bus新一代NMC電池單包69→80 kWh、續航+100 km、2Q27交車；Solaris城際零排放平台定名Internova、延至2027秋Busworld首發。(2026-11-26)
 - [[sources/ev-news-2026-11-25-digitimes]] — Digitimes 6篇：比亞迪洽購英力士法國Hambach廠（近900人）；歐盟IAA修正案擴及英瑞EEA仍排除日製EV；中國ESS規劃產能近2,000 GWh、海外訂單2025年366 GWh（+144%）、電池出口退稅9%→6%→0；SpaceX–Tesla 5名獨立董事談判、Tesla須逾半數票；南韓FKI估2030年EV出口減2.2兆韓元；比亞迪南韓售後（AI協作稿、同一事件）。(2026-11-25)
 - [[sources/ev-news-2026-11-25-insideevs]] — InsideEVs 3篇：紐約州禁止內建硬體訂閱收費（FSD除外）；黑色星期五EV折扣（Polestar 3／4折2.5萬美元）；感恩節充電建議。(2026-11-25)

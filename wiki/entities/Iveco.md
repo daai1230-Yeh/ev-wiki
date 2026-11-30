@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus]
-updated: 2026-11-27
+sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11]
+updated: 2026-11-30
 ---
 
 # Iveco
@@ -25,6 +25,24 @@ updated: 2026-11-27
 ## 觀察
 - 塔塔入主後 Iveco Bus／Heuliez 是否成為塔塔電巴出海平台（塔塔印度 2026 上半年電巴僅 71 輛）。
 - 新電池 2Q27 首批交車與原廠宣稱 15 年 TCO 節省 17% 的實證。
+
+## 2026-11 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### eFlexy 改用寧德時代電池、借 Stellantis 底盤切入迷你巴（2026-11 雜誌）
+
+> **結論**：Iveco Bus 以 eSuperJolly 電動貨車底盤＋Olmedo 車身切入 6 m 以下 M2 迷你巴，電池首度採用寧德時代 NMC（可用 98 kWh），打破集團電巴一向由 FPT 杜林廠以 Microvast 電芯自製的做法。
+
+**主因**：
+- 平台借用：底盤來自 Iveco 與 Stellantis Pro One 合作的 eSuperJolly（取代 Ducato），205 kW、110 kWh → 小型車不必全新開發，2027 Q1 交車。
+- 供應鏈轉向：電池模組 655 kg、由寧德時代製造 → 中國電池進入 Iveco 巴士產品線，與歐洲在地化政策方向形成張力。
+- 市場定位：瞄準需求反應式運輸（DRT）、接駁與機場飯店服務；電池保固 8 年／16 萬 km。
+- 集團：Tata Motors 2026-09-04 啟動公開收購，預計 11 月初完成；H1 2026 Iveco/Heuliez 歐洲純電巴士 1,156 輛居第二。
+
+**觀察**：Tata 完成收購後 Iveco Bus 電池與平台策略；寧德時代是否擴及大型電巴。
+
+- 參見：[[sources/sustainable-bus-magazine-2026-11]] | [[entities/寧德時代]] | [[concepts/電動巴士市場]]
 
 ## Related
 - [[concepts/電動巴士市場]]

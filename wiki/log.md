@@ -2792,3 +2792,17 @@ Pages 375 → 406，Sources 315 → 346
 - [[concepts/北美EV關稅與政策]]：「去中化不因政黨輪替改變」換成「繞道試探：CKD 與換軟體」。
 - [[concepts/印度EV市場]]：「稅制」換成「重卡：大型集團與中國底盤」；新增儲能 VGF 135.8 GWh。
 - 規則：頁首摘要未動；未使用待核對清單未結案數字。
+
+## [2026-11-30] ingest | Sustainable Bus 雜誌 2026 年 11 月號（12 篇）
+- Summary page: [[sources/sustainable-bus-magazine-2026-11]]
+- Raw assets: raw/assets/SB雜誌/2026-11/（12 檔，PDF 掃描本以 macOS Vision OCR 轉文字；來源 https://www.sustainable-bus.com/magazine/）
+- Pages updated: [[concepts/電動巴士市場]]（集中化與城外化、美國市場結構、巴士電池化學分歧）、[[concepts/氫燃料電池商用車]]、[[concepts/自動駕駛安全監管]]、[[entities/Solaris]]、[[entities/宇通]]、[[entities/Iveco]]
+- Countries updated: [[countries/美國]]
+- New pages created: 無
+- Key additions: 前三大廠市佔 31.4%→46.8%（2023→H1 2026）；義波貢獻 78.9% 增量；非城市純電 661 輛（+26%）；燃料電池巴士 397 輛（+46%，Solaris 64.5%）；美國在役 65,300 輛、54% 近汰換、Gillig＋New Flyer 近七成；Volvo BZR 三星 NCA；Iveco eFlexy 寧德時代 NMC；德鐵 L4 營運區核准目標 3 個月
+- 備註：多數篇目網站已有短訊（標「同一事件」），本批只補雜誌獨有的深度數據；未收錄目錄、訂閱廣告與 PORTFOLIO 規格總表；無新增待核對
+- 坡道: 歐洲上半年賣出的 8,141 輛純電巴士裡，將近一半來自同一批三家廠商——宇通、Iveco 與 Solaris 合計市佔 46.8%，四年前只有 31.4%；電巴市場已經從「誰都能分一杯羹」進入大者恆大的規模戰，對想打入歐洲供應鏈的零組件業者來說，客戶名單正在變短。
+- 發現: 歐洲電巴成長高度集中：年增 2,664 輛中，義大利（369→1,559）與波蘭（148→1,060）兩國就貢獻 78.9%，義大利靠的是歐盟 Next Generation EU 復甦基金 → 資金退場後的 2027 年，歐洲電巴成長動能恐明顯放緩。
+- 發現: 純電開始走出城市：非城市（城際等）純電巴士 H1 2026 達 661 輛、年增 26%，四年前只有 24 輛；BYD B12.b HF 拿下 SBY 2027 城際獎、Volvo 推出首款 720 kWh 純電客車 → 下一波需求在長續航、大電池的城際與客車。
+- 發現: 美國公車市場是「雙寡占＋汰換潮」：Gillig 與 New Flyer 占在役車隊近七成，約 54% 的 65,300 輛車已近 12 年使用年限，但純電只占新交車約 20%；Buy America 門檻讓 Solaris 先接不用聯邦資金的 10 輛訂單、VinFast 改賣民間客戶 → 新進者的突破口在在地組裝。
+- 甜點: 對台灣來說，歐洲集中化代表要盯緊宇通、Iveco、Solaris 三家的供應鏈開放度（Iveco 迷你巴已改用寧德時代電池），美國則是 Buy America 在地組裝帶來的零組件合作機會；接下來追 2027 年初 DVV 全年數據與 Solaris Elmira 廠首台美國製車。
