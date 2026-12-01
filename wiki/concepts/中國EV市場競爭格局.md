@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc]
-updated: 2026-11-30
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc]
+updated: 2026-12-01
 ---
 
 # 中國 EV 市場競爭格局
@@ -495,6 +495,23 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12 月年底衝量期 GLC 限時價是否延長；本田 2027 年首批 EV 上市時程；現代 Ioniq V／M 在 20–25 萬元段的銷量。
 
 - 參見：[[sources/ev-news-2026-11-30-digitimes]] | [[sources/ev-news-2026-11-29-cn-misc]] | [[entities/賓士]] | [[entities/本田]] | [[entities/現代汽車]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 新勢力 11 月：小鵬破 6 萬創高、小米靠增程、極氪年增九成（2026-12）
+
+> **結論**：11 月新勢力分化延續但方向改變——小鵬靠 Mona L05 首破 6 萬輛、年增 63.5%，極氪 1–10 月近翻倍；小米、樂道則暴露純電主力老化，小米增程已占過半、魏牌連 5 月年減。
+
+**主因**：
+- 小鵬：11 月 60,041 輛 vs 去年同期 36,728 輛（年增 63.47%）、月增 19.52%，連 4 月月增；1–11 月年增率由 -5.80% 轉正至 +0.69% → 新車接力＋海外（10 月占 26.5%）讓小鵬擺脫上半年衰退，12 月只需 5.9–6.4 萬輛即可達 4Q 指引並創年度新高。
+- 小米：11 月逾 5 萬輛但僅年增 ≥8.11%；10 月增程 Sky Nomad 占 54.11%，YU7 年減 70.18% → 成長來源由純電轉增程，1–11 月僅達 55 萬輛年目標約 70%，全年目標實質落空。
+- 極氪 vs 樂道：極氪 1–10 月 320,887 輛（年增 94.45%，已超 2025 全年 43%），7X 占三成；樂道 L60 1–10 月年減 40.91%、萬輛間隔由 2 個月拉長至 3 個月；魏牌 10 月年減 31.9%、第二代藍山上市即降 2 萬元 → 吉利集團整合後的極氪與「單一爆款」型品牌拉開差距，價格戰向 25–30 萬元 PHEV SUV 擴散。
+
+**觀察**：12 月中乘聯會公布小米 11 月確數與年度排名；小鵬 12 月能否達 58,722 輛下限；2027 年購置稅減半後 1Q27 需求斷層。
+
+- 參見：[[sources/ev-news-2026-12-01-cn-misc]] | [[小鵬汽車]] | [[小米汽車]] | [[極氪]] | [[蔚來]] | [[長城汽車]]
 
 ## Related
 - [[entities/比亞迪]]

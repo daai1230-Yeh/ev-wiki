@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05]
-updated: 2026-11-30
+sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes]
+updated: 2026-12-01
 ---
 
 # VinFast
@@ -119,6 +119,23 @@ Transerco導入28輛Green Bus與25輛EB8；VinFast巴士年產能3,000輛，APTA
 **觀察**：EB12 首張歐洲訂單；EB8 歐規版認證。
 
 - 參見：[[sources/sustainable-bus-magazine-2026-05]] | [[concepts/電動巴士市場]] | [[countries/東南亞]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 3.7 億美元購併墨西哥 Compass 廠（2026-12）
+
+> **結論**：VinFast 以約 3.7 億美元自日產、賓士購入墨西哥 Aguascalientes 年產 20 萬輛工廠，擊敗比亞迪、吉利，取得北美／拉美生產據點；同時美國北卡廠遭州政府提告，北美布局重心南移。
+
+**主因**：
+- 價格：每萬輛年產能約 1,850 萬美元，遠低於新建廠 → 用二手廠快速取得產能，但須先改造升級，投產時程未公布。
+- 地緣：墨西哥以 USMCA 為優先、未放行中企 → 越南籍 VinFast 成為受益者。
+- 美國：北卡州政府 5 月提告違約並要求收回廠址 → 墨西哥廠可能取代美國本土廠成為北美供貨來源。
+
+**觀察**：2027 年第 1 季交割；墨西哥廠首款車型與 USMCA 原產地合規性。
+
+- 參見：[[sources/ev-news-2026-12-01-cn-misc]] | [[sources/ev-news-2026-12-01-digitimes]] | [[日産]] | [[賓士]] | [[concepts/中國EV出海策略]]
 
 ## Related
 - [[concepts/地理市場/印度EV市場]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-06-25, ev-news-2026-07-02, ev-news-2026-07-14-16-insideevs, ev-news-2026-10-27-insideevs, ev-news-2026-10-30-insideevs]
-updated: 2026-10-30
+sources: [ev-news-2026-06-25, ev-news-2026-07-02, ev-news-2026-07-14-16-insideevs, ev-news-2026-10-27-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-12-01-insideevs]
+updated: 2026-12-01
 ---
 
 # Slate Auto
@@ -75,6 +75,22 @@ Slate Auto 確認**無計劃將皮卡在加拿大銷售**，主因加拿大 25% 
 **主因**：單馬達LFP、預估續航205英里、酬載1,550磅；高度客製化。
 
 - 參見：[[sources/ev-news-2026-10-30-insideevs]] | [[concepts/平價電動車市場]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 首試與交車時程（2026-12）
+
+> **結論**：Slate 皮卡含運費 26,400 美元（加後座約 3 萬美元），年底前開始交車；試駕評價產品兌現承諾，但同價位車配備更多，需求仍是最大問號。
+
+**主因**：
+- 規格：65 kWh LFP、181 hp、估 205 英里、最高 120 kW（20–80% 約 30 分鐘）→ 以極簡配備壓低價格。
+- 定價：本庫先前起價 24,950 美元，差額為運費 → 抵減取消後仍是美國最便宜新電動皮卡之一。
+
+**觀察**：首批交車量與 2027 年產能爬坡；REO Runabout 等同級競品。
+
+- 參見：[[sources/ev-news-2026-12-01-insideevs]] | [[concepts/平價電動車市場]]
 
 ## Related
 - [[entities/Rivian]]

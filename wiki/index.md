@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-11-30 | Pages: 561 | Sources: 658
+Last updated: 2026-12-01 | Pages: 566 | Sources: 662
 
 ---
 
@@ -97,6 +97,10 @@ Last updated: 2026-11-30 | Pages: 561 | Sources: 658
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-01-cn-misc]] — 中文綜合＋CnEVPost 20篇：小鵬11月60,041輛年增63.5%連兩月創高；小米逾5萬輛、增程占過半；極氪百萬輛下線、1–10月年增94%；奇瑞越南廠投產（首期12萬輛）、1–10月出口175萬輛占七成；韓國1–10月純電年增74.9%、進口占EV 44.4%、國產EV稅額抵減過小組；德國ZDK估2027純電101萬輛、德系交車11個月；比亞迪德國黑五降近四成；Tesla 3Q美國市佔54%。(2026-12-01)
+- [[sources/ev-news-2026-12-01-digitimes]] — Digitimes 4篇：VinFast約3.7億美元購併日產／賓士墨西哥Compass廠（20萬輛），比亞迪、吉利競購未果；Tesla申報收購EMAG；金聯成1:1換股併名仁跨足鋰電回收；美國301漫圖（AI協作）。(2026-12-01)
+- [[sources/ev-news-2026-12-01-insideevs]] — InsideEVs 4篇：Electrify America 2027試點800 kW；Slate皮卡含運費26,400美元年底交車；Volvo XC60 PHEV電動續航78英里；Model Y保養指南。(2026-12-01)
+- [[sources/ev-news-2026-12-01-sustainablebus]] — Sustainable Bus 1篇：Arriva英國9座電巴場站納入Enel X虛擬電廠、最高12 MW需求面彈性。(2026-12-01)
 - [[sources/cier-2026-05-14-netzero-policy]] — 中經院〈全球淨零政策調整與經貿變局〉(2026-05-14 ARTC會議簡報36頁)＋車輛中心單題快報〈美歐中淨零政策同步轉彎〉：EPA撤銷危害認定、加州ZEV/ACT細則、歐盟套案90%+7%+3%、企業車隊、HDV、CBAM、價格承諾、十五五vs十四五。(2026-11-30)
 - [[sources/ev-news-2026-11-30-digitimes]] — Digitimes 7篇：三星SDI StarPlus 4線已3線轉ESS、ESS訂單逾60 GWh；豐田福岡電池廠傳三度延期；賓士純電GLC中國限時25.49萬元低於Model Y；中日合資EMT 2027春季日本開賣輕型EV；比亞迪Hambach年產能12萬輛、SpaceX–Tesla市值1.8兆／1.6兆美元。(2026-11-30)
 - [[sources/ev-news-2026-11-29-cn-misc]] — 中文綜合14篇：美國10月BEV 82,780輛年減0.6%、HEV年增20.3%、二手BEV年增73.2%；歐盟PHEV續航≥80 km沿用2025 UF至2030；泰國BOI 2027本地料40–45%換加碼免稅；本田中國10月年減52.2%；現代汽車成本差30%；創意為Tesla AI5 ASIC夥伴；香港首座EV電池處理廠。(2026-11-29)
@@ -687,6 +691,7 @@ Last updated: 2026-11-30 | Pages: 561 | Sources: 658
 ---
 
 ## Entities（實體）
+- [[entities/Electrify America]] — 福斯集團旗下美國快充網，自有約1,080站／5,600座＋白標方案；2027年試點800 kW、加裝NACS。
 - [[entities/Iveco]] — 義大利商用車集團，Iveco Bus／Heuliez 歐洲電巴第二大；2026-10 塔塔取得約89.42%；2026-11 電池單包升至80 kWh。
 - [[entities/MAN]] — 福斯集團Traton旗下德國商用車廠，紐倫堡電池廠年產10萬組、2026-11首批自製電池鉸接電巴交VAG。
 - [[entities/Arriva]] — 歐洲公共運輸營運商，2026-11奪荷蘭北荷蘭省約20億歐元、逾200輛純電公車特許合約。

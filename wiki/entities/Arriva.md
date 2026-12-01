@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-27-sustainablebus, ev-news-2026-08-11-12-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-01-30-sustainablebus, aurora-stagecoach-uk-buses]
-updated: 2026-11-30
+sources: [ev-news-2026-11-27-sustainablebus, ev-news-2026-08-11-12-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-01-30-sustainablebus, aurora-stagecoach-uk-buses, ev-news-2026-12-01-sustainablebus]
+updated: 2026-12-01
 ---
 
 # Arriva
@@ -18,6 +18,22 @@ updated: 2026-11-30
 ## 觀察
 - 北荷蘭省新購電巴的得標車廠（2028-07 前分批採購）。
 - 營運商長約模式對歐洲電巴車廠接單節奏的影響。
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 英國電巴場站加入 Enel X 虛擬電廠（2026-12）
+
+> **結論**：Arriva 將 9 座英國電巴場站（約占電動車隊 75%）納入 Enel X 虛擬電廠，最多提供 12 MW 需求面彈性，把場站充電從成本中心轉為電力市場收入來源。
+
+**主因**：
+- 機制：電網吃緊時暫降或暫停充電（demand response，非 V2G）、不影響班次 → 技術門檻低於 V2G、可立即變現。
+- 經濟性：先參與英國 Capacity Market，用以抵銷 3.4 億英鎊脫碳與場站投資。
+
+**觀察**：首年 Capacity Market 收入揭露；其他英國業者（Go-Ahead、Stagecoach）是否跟進。
+
+- 參見：[[sources/ev-news-2026-12-01-sustainablebus]] | [[concepts/電動巴士市場]] | [[countries/英國]]
 
 ## Related
 - [[concepts/電動巴士市場]]

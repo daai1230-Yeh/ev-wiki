@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc]
-updated: 2026-11-30
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc]
+updated: 2026-12-01
 ---
 
 # 東南亞 EV 市場
@@ -457,6 +457,23 @@ updated: 2026-11-30
 **觀察**：2027-01 起 EV 零組件申請件數與本地料認證案量；日系 6 家車廠 1,340 億泰銖投資的落地節奏。
 
 - 參見：[[sources/ev-news-2026-11-29-cn-misc]] | [[countries/東南亞]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 奇瑞越南投產與電網瓶頸（2026-12）
+
+> **結論**：東南亞 EV 銷售滲透已達三成，但煤電占近半、電力僅供不到 0.5% 運輸能源——製造在地化（奇瑞越南廠）跑得比電網快，電網投資成為下一階段瓶頸。
+
+**主因**：
+- 製造：奇瑞與 Geleximco 越南廠 11-29 投產，首期年產 12 萬輛（3.19 億美元），三期擴至 20 萬輛，並配套功率半導體封測與機器人廠 → 越南由進口市場轉為中國車廠東協生產與出口據點，與泰國形成競爭。
+- 需求：1H26 EV 約占區域新車 30%；越南 2025 年近 18 萬輛、約占新車 40%（與本庫先前 Vietnam+ 近四成一致）→ 越南仍是區域最大 EV 市場。
+- 電網：IEA 估區域電力占終端能源 25%、2035 年現行政策下僅 32%；煤電近半（印尼約 70%），東協電網 18 項跨境連接僅 9 項運作、2040 年前需約 270 億美元 → EV 減碳效益受限，充電與電網投資將是政策重點。
+
+**觀察**：奇瑞越南廠 2027 年產量與出口目的地；越南 2026 全年 EV 銷量是否突破 2025 年 18 萬輛。
+
+- 參見：[[sources/ev-news-2026-12-01-cn-misc]] | [[奇瑞]] | [[VinFast]] | [[countries/東南亞]]
 
 ## Related
 - [[entities/比亞迪]]
