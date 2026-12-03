@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-01 | Pages: 566 | Sources: 662
+Last updated: 2026-12-02 | Pages: 568 | Sources: 667
 
 ---
 
@@ -97,6 +97,11 @@ Last updated: 2026-12-01 | Pages: 566 | Sources: 662
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-02-cn-misc]] — CnEVPost 11篇：比亞迪11月500,170輛今年首破50萬、乘用純電占65.4%、PHEV年減28%、1–11月出口年增85%；吉利純電首度過半、全年出口破百萬；零跑111,823輛連8月創高但3Q淨利年減73%；理想45,250輛近2年新高；蔚來3Q經調整淨利8.38億元、螢火蟲首破萬；鴻蒙智行年減53%；小米YU7 GT明年漲價5%。(2026-12-02)
+- [[sources/ev-news-2026-12-02-electrive-en]] — electrive 28篇：歐盟PHEV實用係數凍結至2030、Euro 7上路納入電池耐久80%/72%、Fraunhofer估CO₂鬆綁使2035純電占比最多少30個百分點；Ford科隆2028停產整車裁2,300人；BMW i3首交與i3L中國開訂；Polestar 3Q虧4.03億美元；賓士VLE品質卡關；Tank & Rast憲法訴願拖累德國高速公路充電招標；Designwerk裁員三分之二。(2026-12-02)
+- [[sources/ev-news-2026-12-02-digitimes]] — Digitimes 5篇：三菱ASX VR-e（鴻華平台、裕隆製造）澳紐上市、年度目標1,500輛；Robotaxi 2027年市場17.55億美元、中東增逾12倍；LGES南京設Xensol進軍中國ESS；歐盟中國逆變器禁令波及13 GW儲能。(2026-12-02)
+- [[sources/ev-news-2026-12-02-insideevs]] — InsideEVs 3篇：BMW i3德國首交、歐洲訂單逾10萬；Tesla感恩節週超充估118 GWh年增26%、排隊率0.44%；Ford Explorer／Capri隨科隆停產。(2026-12-02)
+- [[sources/ev-news-2026-12-02-sustainablebus]] — Sustainable Bus 3篇：英國EMCCA £47.55m補助189輛電巴；越南Kim Long交付100輛電動臥鋪客車（國產化60%→90%）；Solaris法國Béziers 13輛氫巴。(2026-12-02)
 - [[sources/ev-news-2026-12-01-cn-misc]] — 中文綜合＋CnEVPost 20篇：小鵬11月60,041輛年增63.5%連兩月創高；小米逾5萬輛、增程占過半；極氪百萬輛下線、1–10月年增94%；奇瑞越南廠投產（首期12萬輛）、1–10月出口175萬輛占七成；韓國1–10月純電年增74.9%、進口占EV 44.4%、國產EV稅額抵減過小組；德國ZDK估2027純電101萬輛、德系交車11個月；比亞迪德國黑五降近四成；Tesla 3Q美國市佔54%。(2026-12-01)
 - [[sources/ev-news-2026-12-01-digitimes]] — Digitimes 4篇：VinFast約3.7億美元購併日產／賓士墨西哥Compass廠（20萬輛），比亞迪、吉利競購未果；Tesla申報收購EMAG；金聯成1:1換股併名仁跨足鋰電回收；美國301漫圖（AI協作）。(2026-12-01)
 - [[sources/ev-news-2026-12-01-insideevs]] — InsideEVs 4篇：Electrify America 2027試點800 kW；Slate皮卡含運費26,400美元年底交車；Volvo XC60 PHEV電動續航78英里；Model Y保養指南。(2026-12-01)
@@ -691,6 +696,8 @@ Last updated: 2026-12-01 | Pages: 566 | Sources: 662
 ---
 
 ## Entities（實體）
+- [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
+- [[entities/Proterra]] — 美國電池系統業者（2023 年破產後巴士停產），2026-11 與 Danfoss Editron 推預驗證電驅＋電池方案。
 - [[entities/Electrify America]] — 福斯集團旗下美國快充網，自有約1,080站／5,600座＋白標方案；2027年試點800 kW、加裝NACS。
 - [[entities/Iveco]] — 義大利商用車集團，Iveco Bus／Heuliez 歐洲電巴第二大；2026-10 塔塔取得約89.42%；2026-11 電池單包升至80 kWh。
 - [[entities/MAN]] — 福斯集團Traton旗下德國商用車廠，紐倫堡電池廠年產10萬組、2026-11首批自製電池鉸接電巴交VAG。

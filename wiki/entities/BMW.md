@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [lges-bmw-46series-order, ev-news-2026-06-30-07-01, ev-news-2026-07-10-electrive-batch, ev-news-2026-07-12-13-electrive, ev-news-2026-07-24-27-electrive-en, ev-news-2026-07-29-31-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-24-electrive-en, ev-news-2026-09-30-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-27-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-cn-misc]
-updated: 2026-11-24
+sources: [lges-bmw-46series-order, ev-news-2026-06-30-07-01, ev-news-2026-07-10-electrive-batch, ev-news-2026-07-12-13-electrive, ev-news-2026-07-24-27-electrive-en, ev-news-2026-07-29-31-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-24-electrive-en, ev-news-2026-09-30-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-27-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-cn-misc, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs]
+updated: 2026-12-02
 ---
 
 # BMW（寶馬）
@@ -264,6 +264,23 @@ BMW美國製造以燃油／混動為主，本土化BEV安排年底或2027年；�
 **觀察**：2027 年 iX5 實際產量與美國交車；電芯轉向 LGES 亞利桑那的時點。
 
 - 參見：[[sources/ev-news-2026-11-24-electrive-en]] | [[sources/ev-news-2026-11-24-insideevs]] | [[sources/ev-news-2026-11-24-cn-misc]] | [[AESC]] | [[LGES]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### i3 首交與中國長軸 i3L 開訂（2026-12）
+
+> **結論**：Neue Klasse 第二款車 i3 於 11-30 在慕尼黑首交、歐洲訂單逾 10 萬張；中國長軸 i3L 同步開訂，電芯由寧德時代與億緯鋰能供應。
+
+**主因**：
+- 慕尼黑總廠改造約 6.5 億歐元（InsideEVs 記約 7.1 億美元），2027 年起只產純電，生產成本再降 10%；電池包來自 Irlbach-Straßkirchen（外購電芯）。
+- i3L：24.99～31.99 萬元，30L 寧德 LFP 77 kWh、40L 寧德三元 86.9 kWh、50L 億緯三元 113.4 kWh（CLTC 逾 1,000 km），2027-01 交車 → 中國版以 LFP 入門壓低價格，並納入第二家中國電芯廠。
+- 美國 1Q27 交車，i3 50 xDrive 含運費 62,850 美元起。
+
+**觀察**：1Q27 i3 歐洲交車量與 i3L 中國首月銷量。
+
+- 參見：[[sources/ev-news-2026-12-02-electrive-en]] | [[sources/ev-news-2026-12-02-insideevs]] | [[寧德時代]] | [[億緯鋰能]]
 
 ## Related
 - [[entities/Volkswagen]]

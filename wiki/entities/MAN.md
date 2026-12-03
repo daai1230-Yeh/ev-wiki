@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus]
-updated: 2026-11-30
+sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en]
+updated: 2026-12-02
 ---
 
 # MAN Truck & Bus
@@ -25,6 +25,21 @@ updated: 2026-11-30
 ## 觀察
 - 自製電池是否擴及 eTGX 電卡，以及對單車成本的影響。
 - 歐洲城市招標 100% 零排放門檻下，MAN 與宇通、比亞迪的價格差距。
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 紐倫堡電池首度上電巴：Lion’s City 18 E 712 kWh（2026-12）
+
+> **結論**：MAN 交付紐倫堡 VAG 21 輛 18 公尺電巴，首配 8 組自產電池（712 kWh、480 km），使 VAG 電巴占比近 75%。
+
+**主因**：
+- 紐倫堡電池廠投資 5 億歐元、年產能最高 10 萬組 → 電池包內製提高電巴毛利與交期掌控。
+
+**觀察**：MAN 電巴 2027 年訂單是否全面改用 8 組電池配置。
+
+- 參見：[[sources/ev-news-2026-12-02-electrive-en]]
 
 ## Related
 - [[concepts/電動巴士市場]]

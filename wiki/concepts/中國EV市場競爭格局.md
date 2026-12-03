@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc]
-updated: 2026-12-01
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc]
+updated: 2026-12-02
 ---
 
 # 中國 EV 市場競爭格局
@@ -512,6 +512,29 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12 月中乘聯會公布小米 11 月確數與年度排名；小鵬 12 月能否達 58,722 輛下限；2027 年購置稅減半後 1Q27 需求斷層。
 
 - 參見：[[sources/ev-news-2026-12-01-cn-misc]] | [[小鵬汽車]] | [[小米汽車]] | [[極氪]] | [[蔚來]] | [[長城汽車]]
+
+### 11 月全景：比亞迪首破 50 萬、純電擠壓 PHEV、鴻蒙智行年減逾五成（2026-12）
+
+> **結論**：11 月中國車市呈「純電升、插混降、出口撐、內銷弱」——比亞迪與吉利純電都創新高、PHEV 雙雙年減近三成，新勢力則由零跑、理想、小鵬領漲，華為鴻蒙智行與樂道明顯掉隊。
+
+**主因**：
+- 純電取代插混：比亞迪乘用純電 322,520 輛（年增 35.78%）占乘用 NEV 65.41%（去年同期 50.02%），PHEV 170,567 輛年減 28.15%；吉利純電 158,090 輛（年增 54.08%）首度占總銷量過半、PHEV 年減 26.17% → 兩大廠 PHEV 同步年減近三成，顯示 PHEV 的「過渡」紅利正快速消退（原因來源未說明，推測與純電新車密集上市有關），對電芯需求是加分、對混動系統供應商是減分。
+- 新勢力分化：零跑 111,823 輛（年增 59.00%）連 8 月創高、1–11 月達百萬年目標 88.45%；理想 45,250 輛（年增 36.37%）靠 i6 改款單月逾 2 萬輛重回成長；鴻蒙智行 38,343 輛年減 53.16%、1–11 月年減 11.99%；蔚來 34,323 輛年減 5.38%，僅螢火蟲年增 71.32% → 平價純電（零跑、螢火蟲）與換代新車是 11 月成長主軸，高價 SUV 陣營承壓。
+- 量增利縮：零跑 3Q 營收年增 63.0%，但歸母淨利年減 73.33%、毛利率 10.9%（去年 14.5%）；蔚來 3Q 毛利率 17.2% 連 2 季季減 → 原材料上漲與價格戰下，規模擴張未轉為獲利，零組件供應商議價空間仍受壓。
+
+**觀察**：12 月零跑能否交 115,511 輛達百萬目標、理想 12 月需 3.6～4.1 萬輛達 4Q 指引；2027-01 購置稅減半後 PHEV 是否再跌。
+
+| 車廠 | 11 月 | 年增 | 備註 |
+|---|---|---|---|
+| 比亞迪 | 500,170 | +4.16% | 純電 322,520（+35.78%） |
+| 吉利 | 312,237 | +0.58% | 出口 107,295（+154.91%） |
+| 零跑 | 111,823 | +59.00% | 連 8 月創高 |
+| 理想 | 45,250 | +36.37% | i6 逾 2 萬 |
+| 鴻蒙智行 | 38,343 | -53.16% | 月增 14.33% |
+| 蔚來集團 | 34,323 | -5.38% | 螢火蟲 10,430 |
+| 極氪 | 32,879 | +13.99% | 累計 996,655 |
+
+- 參見：[[sources/ev-news-2026-12-02-cn-misc]] | [[比亞迪]] | [[吉利汽車]] | [[零跑汽車]] | [[理想汽車]] | [[華為]] | [[蔚來]]
 
 ## Related
 - [[entities/比亞迪]]

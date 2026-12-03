@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-06-29, ev-news-2026-09-04-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-14-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-29-electrive-en]
-updated: 2026-10-29
+sources: [ev-news-2026-06-29, ev-news-2026-09-04-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-14-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-12-02-electrive-en]
+updated: 2026-12-02
 ---
 
 # Polestar
@@ -115,6 +115,22 @@ Q3交付年增1%、扣美國年減8%；美國交付年增124%至2,160輛（遭�
 **觀察**：新一代車型與產地公布；美國業務調整。
 
 - 參見：[[sources/ev-news-2026-10-29-electrive-en]] | [[concepts/歐洲EV市場]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 3Q26 淨損 4.03 億美元、退出美國新車市場（2026-12）
+
+> **結論**：Polestar 3Q 交車年增 1%，但營收年減 14.3% 至 6.42 億美元、毛利率由 -6.1% 惡化至 -18.1%，淨損 4.03 億美元（年增 10.4%）。
+
+**主因**：
+- Polestar 2 停產存貨減損、價格壓力、碳權收入由 3,200 萬降至 1,000 萬美元。
+- 美國 BIS 依聯網車規則拒絕 2027 年式銷售，將出清庫存後退出美國新車業務；姊妹品牌 Volvo 獲豁免，新澤西經銷商提告。
+
+**觀察**：4Q 存貨減損是否延續；吉利集團對 Polestar 的增資。
+
+- 參見：[[sources/ev-news-2026-12-02-electrive-en]] | [[吉利汽車]]
 
 ## Related
 - [[entities/吉利汽車]]
