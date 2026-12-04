@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes]
-updated: 2026-11-30
+sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes]
+updated: 2026-12-04
 ---
 
 # 三星 SDI（Samsung SDI）
@@ -211,6 +211,22 @@ Mercedes今年4月與三星SDI簽首份長期電池供應合約，並同步引�
 **觀察**：4Q26 法說說明產線配置。
 
 - 參見：[[sources/ev-news-2026-11-30-digitimes]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 馬來西亞 2027-06 量產 BBU 用 LFP（2026-12）
+
+> **結論**：三星 SDI 將於 2027-06 在馬來西亞芙蓉第二廠以既有圓筒線量產 BBU 用 LFP 電芯；前 3 季小型電池稼動率 78%，年增約 28 個百分點。
+
+**主因**：
+- AI 伺服器 BBU 需求帶動小型電池回升 → 補位 EV 需求放緩。
+- 產品組合：既有 NCM BBU＋新增 LFP，覆蓋不同價格與安全需求。
+
+**觀察**：LFP BBU 客戶名單；小型電池 4Q 稼動率。
+
+- 參見：[[sources/ev-news-2026-12-03-digitimes]]
 
 ## Related
 - [[entities/LGES]]

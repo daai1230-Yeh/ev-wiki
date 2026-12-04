@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [lges-loss-ess-2026, ira-supply-chain-compliance, us-ev-battery-demand-mismatch, lges-tesla-4680-supplier, lges-bmw-46series-order, ev-news-2026-07-03-08, ev-news-2026-07-10-supplement, ev-news-2026-07-12-13-electrive, ev-news-2026-07-14-16-digitimes, ev-news-2026-07-17-20-digitimes, ev-news-2026-07-25-27-digitimes, ev-news-2026-07-29-31-digitimes, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-19-20-electrive-en, ev-news-2026-08-21-digitimes, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-26-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-09-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-27-digitimes, ev-news-2026-12-02-digitimes]
-updated: 2026-12-02
+sources: [lges-loss-ess-2026, ira-supply-chain-compliance, us-ev-battery-demand-mismatch, lges-tesla-4680-supplier, lges-bmw-46series-order, ev-news-2026-07-03-08, ev-news-2026-07-10-supplement, ev-news-2026-07-12-13-electrive, ev-news-2026-07-14-16-digitimes, ev-news-2026-07-17-20-digitimes, ev-news-2026-07-25-27-digitimes, ev-news-2026-07-29-31-digitimes, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-19-20-electrive-en, ev-news-2026-08-21-digitimes, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-26-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-09-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-27-digitimes, ev-news-2026-12-02-digitimes, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes]
+updated: 2026-12-04
 ---
 
 # 樂金能源解決方案（LG Energy Solution，LGES）
@@ -342,6 +342,18 @@ LGES Q3營收約9.64兆韓元（年增59%）創單季新高，營業利益7,560�
 **觀察**：MOU 轉正式供貨合約與量產時程。
 
 - 參見：[[sources/ev-news-2026-12-02-digitimes]] | [[concepts/儲能市場]]
+
+### 北美用量年減 42%、2170 LFP 轉攻 BBU（2026-12）
+
+> **結論**：SNE 1–10 月 LGES 裝機 89.1 GWh（年增 0.9%）、市佔降至 7.8%，北美年減 42.1%；同時以梧倉廠 2Q27 量產無極耳 2170 LFP 供 BBU，北美 ESS 年產能 2027 年底目標 70 GWh 以上。
+
+**主因**：
+- 北美 EV 需求萎縮 → 產能轉 ESS 與 AI 資料中心。
+- 歐洲回升：歐洲用量年增 13.2% 至 42.1 GWh。
+
+**觀察**：2Q27 BBU 量產；北美 ESS 訂單。
+
+- 參見：[[sources/ev-news-2026-12-03-cn-misc]] | [[sources/ev-news-2026-12-03-digitimes]]
 
 ## Related
 - [[entities/寧德時代]]

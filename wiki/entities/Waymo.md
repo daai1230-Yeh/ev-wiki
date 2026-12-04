@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [waymo-arizona-expansion-2026, ev-news-2026-06-25, ev-news-2026-08-30-31-cn-misc, ev-news-2026-08-31-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-09-02-electrive-en, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-19b-insideevs]
-updated: 2026-11-24
+sources: [waymo-arizona-expansion-2026, ev-news-2026-06-25, ev-news-2026-08-30-31-cn-misc, ev-news-2026-08-31-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-09-02-electrive-en, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-12-03-digitimes]
+updated: 2026-12-04
 ---
 
 # Waymo
@@ -206,6 +206,21 @@ Waymo與新加坡MOT與LTA合作，2027年起測試、2028年向公眾提供全�
 **觀察**：與加州 DMV 協商結果；倫敦、東京等海外擴張時程是否受影響。
 
 - 參見：[[sources/ev-news-2026-11-19b-insideevs]] | [[concepts/Robotaxi自動計程車]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 採用超微 x86 嵌入式處理器（2026-12）
+
+> **結論**：Waymo 與超微簽多年期協議，以超微處理器支援感知、路徑規劃與即時控制，支撐車隊擴張至現有 15 座美國城市以外。
+
+**主因**：
+- 運算供應多元化 → 規模化後採第二供應商分散風險；超微藉此對抗英特爾／Mobileye。
+
+**觀察**：搭載超微平台的新車隊上線時程。
+
+- 參見：[[sources/ev-news-2026-12-03-digitimes]]
 
 ## Related
 - [[entities/Cybercab]]

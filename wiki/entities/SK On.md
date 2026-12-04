@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [sk-on-hungary-utilization, sk-on-nissan-battery-doubt-2026, ski-q1-2026-results, sk-on-erev-battery-hyundai-2027, ev-news-2026-09-22-digitimes, ev-news-2026-09-29-digitimes, ev-news-2026-10-07-digitimes, ev-news-2026-11-23-digitimes]
-updated: 2026-11-23
+sources: [sk-on-hungary-utilization, sk-on-nissan-battery-doubt-2026, ski-q1-2026-results, sk-on-erev-battery-hyundai-2027, ev-news-2026-09-22-digitimes, ev-news-2026-09-29-digitimes, ev-news-2026-10-07-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-cn-misc]
+updated: 2026-12-04
 ---
 
 # SK On
@@ -95,6 +95,22 @@ SK On已投入鈉電池研發，目標2027年完成原型，並規劃在ESS產�
 **觀察**：ESS 產線轉換時程與首批量產；4Q 稼動率。
 
 - 參見：[[sources/ev-news-2026-11-23-digitimes]] | [[entities/LGES]] | [[concepts/儲能市場]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 傳再獲福斯訂單、匈牙利 Komárom 2 稼動率逾 80%（2026-12）
+
+> **結論**：The Elec 稱 SK On 再獲福斯約 1,000 億韓元訂單（未證實），Komárom 2 稼動率逾 80%；但 SNE 1–10 月 SK On 為前十唯一衰退（年減 16.9%）。
+
+**主因**：
+- 歐洲救援：Škoda Elroq 10 月歐洲銷量第一（9,384 輛），帶動匈牙利廠；全公司前 3 季稼動率僅 36.4% → 北美 ID.4 停產拖累。
+- 產品缺口：福斯 2030 年最多 80% 改用方形 Unified Cell，SK On 僅供軟包 → 須擴展方形電芯才能保住福斯訂單。
+
+**觀察**：福斯 Unified Cell 第二波供應商；SK On 4Q 稼動率。
+
+- 參見：[[sources/ev-news-2026-12-02b-electrive-en]] | [[sources/ev-news-2026-12-03-cn-misc]]
 
 ## Related
 - [[entities/LGES]]

@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-02 | Pages: 568 | Sources: 667
+Last updated: 2026-12-04 | Pages: 576 | Sources: 671
 
 ---
 
@@ -97,6 +97,10 @@ Last updated: 2026-12-02 | Pages: 568 | Sources: 667
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-03-cn-misc]] — CnEVPost＋中文綜合 19篇：乘聯會估11月乘用NEV批發185萬輛年增8%；Tesla中國85,729輛終結連12月年增；奇瑞出口占67%、1–11月出口193.6萬輛；長城海外71,128輛占52%；蔚來4Q財測低於預期港股跌10%；SNE 1–10月寧德時代38.4%、中國7廠73.6%；寧德時代×五菱百萬輛換電；Ember歐盟純電23%首超汽油；法國11月純電47%；韓國補助改革、泰國BOI在地化新制；工研院×車王電電巴V2B。Honda觀點稿、Terafab AI稿、華德聲明僅建檔。(2026-12-03)
+- [[sources/ev-news-2026-12-03-digitimes]] — Digitimes 4篇：比亞迪1–11月412萬輛年目標恐落空、歐盟中國混動進口上限12-01上路；比亞迪德國黑五折扣最高2.1萬歐元、歐洲1–10月登記年增132.7%；Panasonic 3,500億日圓、三星SDI／LGES車用線轉AI資料中心BBU；Waymo採用超微處理器。(2026-12-03)
+- [[sources/ev-news-2026-12-02b-electrive-en]] — electrive第二批14篇：比亞迪漢巴赫2027年2萬輛混動SUV、2028年12–15萬輛；挪威11月純電97.7%；SK On Komárom 2稼動率逾80%傳再獲福斯單；Factorial夥伴增至6家；MAN電動TGE 2027-03開訂；Škoda接手Bluebus；Resato破產；零跑B03、小鵬英國定價。(2026-12-02)
+- [[sources/ev-news-2026-12-02b-sustainablebus]] — Sustainable Bus第二批2篇：德國VGM 43輛電巴€5,260萬；電巴營運SoH約77% vs車廠測試96%與EU Data Act資料權。(2026-12-02)
 - [[sources/ev-news-2026-12-02-cn-misc]] — CnEVPost 11篇：比亞迪11月500,170輛今年首破50萬、乘用純電占65.4%、PHEV年減28%、1–11月出口年增85%；吉利純電首度過半、全年出口破百萬；零跑111,823輛連8月創高但3Q淨利年減73%；理想45,250輛近2年新高；蔚來3Q經調整淨利8.38億元、螢火蟲首破萬；鴻蒙智行年減53%；小米YU7 GT明年漲價5%。(2026-12-02)
 - [[sources/ev-news-2026-12-02-electrive-en]] — electrive 28篇：歐盟PHEV實用係數凍結至2030、Euro 7上路納入電池耐久80%/72%、Fraunhofer估CO₂鬆綁使2035純電占比最多少30個百分點；Ford科隆2028停產整車裁2,300人；BMW i3首交與i3L中國開訂；Polestar 3Q虧4.03億美元；賓士VLE品質卡關；Tank & Rast憲法訴願拖累德國高速公路充電招標；Designwerk裁員三分之二。(2026-12-02)
 - [[sources/ev-news-2026-12-02-digitimes]] — Digitimes 5篇：三菱ASX VR-e（鴻華平台、裕隆製造）澳紐上市、年度目標1,500輛；Robotaxi 2027年市場17.55億美元、中東增逾12倍；LGES南京設Xensol進軍中國ESS；歐盟中國逆變器禁令波及13 GW儲能。(2026-12-02)
@@ -698,6 +702,10 @@ Last updated: 2026-12-02 | Pages: 568 | Sources: 667
 ## Entities（實體）
 - [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
 - [[entities/Proterra]] — 美國電池系統業者（2023 年破產後巴士停產），2026-11 與 Danfoss Editron 推預驗證電驅＋電池方案。
+- [[entities/Factorial]] — 美國固態電池業者，FEST 半固態＋Solstice 硫化物全固態（450 Wh/kg），2026-12 策略車廠夥伴增至 6 家。
+- [[entities/Stagecoach]] — 英國巴士營運商，約 1,330 輛電巴，Chargd 開放 13 座場站 652 接頭給商用車隊。
+- [[entities/車王電]] — 台灣車用電子廠（TWSE 1533），轉投資華德動能，與工研院完成電巴 V2B 示範。
+- [[entities/onsemi]] — 美國功率半導體 IDM（安森美），EliteSiC M4、與豐田自動織機合作電動壓縮機 IPM。
 - [[entities/Electrify America]] — 福斯集團旗下美國快充網，自有約1,080站／5,600座＋白標方案；2027年試點800 kW、加裝NACS。
 - [[entities/Iveco]] — 義大利商用車集團，Iveco Bus／Heuliez 歐洲電巴第二大；2026-10 塔塔取得約89.42%；2026-11 電池單包升至80 kWh。
 - [[entities/MAN]] — 福斯集團Traton旗下德國商用車廠，紐倫堡電池廠年產10萬組、2026-11首批自製電池鉸接電巴交VAG。
