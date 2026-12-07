@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc]
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc]
 updated: 2026-12-07
 ---
 
@@ -498,6 +498,18 @@ updated: 2026-12-07
 **觀察**：COMPAS 交割（1Q27）與墨西哥反壟斷許可；VinFast 4Q 毛利率；理想泰國組裝夥伴。
 
 - 參見：[[sources/ev-news-2026-12-07-cn-misc]]
+
+### 泰國擬補助電動機車 40 萬輛、每輛 1.7 萬泰銖（2026-12）
+
+> **結論**：泰國財政部核准 128 億泰銖購車補助（待 12-08 內閣核定、2027-01-01 實施），其中 68 億泰銖補助 40 萬輛電動機車，政策重心由電動汽車延伸至兩輪；同時 60 億泰銖舊車換皮卡不限動力，顯示泰國仍在保護燃油皮卡產業。
+
+**主因**：
+- 電動機車：每輛補頭期款 17,000 泰銖、須在陸路運輸廳登記，一般小型電動機車不適用 → 40 萬輛目標相當於泰國年機車市場的可觀比重，有利具登記車款的品牌放量。
+- 皮卡換新：政府 4 萬＋車廠 4 萬、目標 15 萬輛、舊車須 2012 年前製造 → 皮卡為泰國燃油車生產主力，補助不限動力，電動皮卡僅能分到一部分。
+
+**觀察**：12-08 內閣是否核定；補助適用車款清單（台灣電動機車品牌與零組件能否受惠）。
+
+- 參見：[[sources/ev-news-2026-12-07b-cn-misc]]
 
 ## Related
 - [[entities/比亞迪]]

@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-07 | Pages: 582 | Sources: 676
+Last updated: 2026-12-07 | Pages: 584 | Sources: 678
 
 ---
 
@@ -97,6 +97,8 @@ Last updated: 2026-12-07 | Pages: 582 | Sources: 676
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-07b-digitimes]] — Digitimes 6篇：LGES遭網攻全球產線暫停（涉及業務占合併營收32.4%）；Tesla輔助駕駛獲中國部分核准（約人民幣6.4萬元）；Cybercab在台亮相、Robotaxi在台仍遠；比亞迪×匈牙利總理、新環保罰則50億福林；德系三路突圍vs.Tesla柏林30億歐元；Waymo×超微漫圖（AI協作）。(2026-12-07)
+- [[sources/ev-news-2026-12-07b-cn-misc]] — CnEVPost＋索引新聞3篇：比亞迪漠河-30°C閃充20%→97%約12分鐘、閃充站11,586座；SNE中國以外電池1–10月488.3 GWh，中國廠57.1%、韓系25.5%；泰國128億泰銖補助電動機車40萬輛＋皮卡換新。(2026-12-07)
 - [[sources/ev-news-2026-12-07-cn-misc]] — CnEVPost＋中文綜合25篇：乘聯會11月NEV零售118.9萬輛年減10%、滲透率70.2%首破七成；蔚來2Q27新產品週期；比亞迪1–11月海外占40.9%；韓國11月進口車Tesla市佔38.5%、電動車占57.1%；理想泰國4Q27組裝；VinFast 3Q毛利率−51.3%；歐盟IAA「歐洲製造」分歧；車輛中心T-City到位。(2026-12-07)
 - [[sources/ev-news-2026-12-07-electrive-en]] — electrive 16篇：比亞迪Szeged延至2027、騰勢N9 L3 120km/h路測；寧德時代×五菱換電2027年6,000站；現代汽車蔚山20萬輛EV新廠；本田Alpha規格售價；MG IM5；Miles漢堡純電48%→5%；MAN電動占1.96%、Daimler Truck服務網擴60%。(2026-12-07)
 - [[sources/ev-news-2026-12-07-digitimes]] — Digitimes 4篇：本田Alpha印度唯一產地、印度市佔約1%；福特科隆2028-06停產、德國造車每輛多2,500美元；Kiekert漫圖（AI協作）、巴菲特評析。(2026-12-07)
