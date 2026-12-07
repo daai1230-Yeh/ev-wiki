@@ -2998,3 +2998,19 @@ Pages 375 → 406，Sources 315 → 346
 - [[concepts/電動巴士市場]]：「歐洲普及率 26.4%」→Bluebus 出局與 Škoda 整併；「歐系反擊」→英德越採購案；「台灣與海外」→SoH 資料權與台灣電巴安全／V2B
 - [[concepts/電池技術路線]]：「LFP 近九成」→中國 7 廠 73.6%；「LFP 進美國」→韓系北美失速、歐洲撐場；「寡占微鬆」→Factorial 固態聯盟
 - [[countries/中國]]：市場改為 11 月批發 185 萬輛；政策改為海外壁壘升高；產業改為電池與換電外溢
+
+## [2026-12-07] ingest | EV News 2026-12-03~04 electrive＋CnEVPost＋中文綜合＋Digitimes＋InsideEVs＋Sustainable Bus（51篇原文，5個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-12-07-electrive-en]], [[sources/ev-news-2026-12-07-cn-misc]], [[sources/ev-news-2026-12-07-digitimes]], [[sources/ev-news-2026-12-07-insideevs]], [[sources/ev-news-2026-12-07-sustainablebus]]
+- Raw assets: raw/assets/2026-12-03-*（28 篇）、raw/assets/2026-12-04-*（23 篇），清單見 tools/ingest/out/new.json
+- Pages updated: [[concepts/中國EV市場競爭格局]], [[concepts/ADAS智駕系統]], [[concepts/自動駕駛安全監管]], [[concepts/Robotaxi自動計程車]], [[concepts/中國EV出海策略]], [[concepts/歐洲EV市場]], [[concepts/印度EV市場]], [[concepts/東南亞EV市場]], [[concepts/電動卡車市場]], [[concepts/充電基礎建設]], [[concepts/電動巴士市場]], [[entities/比亞迪]], [[entities/寧德時代]], [[entities/蔚來]], [[entities/本田]], [[entities/現代汽車]], [[entities/VinFast]], [[entities/Tesla]], [[entities/福特]], [[entities/MAN]], [[entities/小馬智行]], [[entities/理想汽車]]
+- Countries updated: [[countries/中國]], [[countries/歐洲]], [[countries/德國]], [[countries/韓國]], [[countries/印度]], [[countries/台灣]]
+- New pages created: [[entities/Milence]]（8 個來源頁）
+- Key additions: 乘聯會 11 月 NEV 零售 118.9 萬輛（年減 10%）、滲透率 70.2% 首破七成，整體乘用車零售年減 24%；比亞迪 Szeged 延至 2027、1–11 月海外 168.6 萬輛占 40.9%；騰勢 N9 120 km/h L3 路測；FSD 170 萬訂戶、歐盟 12-15 表決；蔚來 2Q27 產品週期；韓國 11 月進口電動車占 57.1%、Tesla 市佔 38.5%；現代蔚山 20 萬輛 EV 新廠；本田 Alpha 189.9 萬盧比；福特德國市佔 7.8%→3.1%、每輛多 2,500 美元；Miles 漢堡純電 48%→5%；MAN 電動占 1.96%；寧德時代換電 2027 年 6,000 站；歐盟 IAA「歐洲製造」範圍分歧；車輛中心 T-City 全數到位
+- 台灣電動車供應鏈廠商：本批無新增／升級（T-City、工研院 V2B 為驗證／示範；鴻海 Model K 未交車）
+- 待核對：新增 Tesla FSD 安全倍數（7 倍 vs 9 倍）、Tesla 放棄 AI4.5（單一來源）；結案「比亞迪 Szeged 量產時點」（2027）、「中國前 10 月內需 -22% 口徑」（乘用車含燃油零售）
+- 備註：本批為 12-05 排程啟動、12-07 完成；與 12-03 批同一事件者（本田印度、福特科隆、寧德時代×五菱、理想泰國、工研院 V2B）只補新資訊；Kiekert 漫圖（AI 協作）、巴菲特評析（觀點稿）、MAN 專訪僅建來源或標公司說法；加州歧視案、GM 專利、Slate、BMW Apple Music 僅建索引。48 篇重複檔未 ingest；Kempower（7 個來源頁）、Daimler Truck（6 個）達建頁門檻，留待下批補建。本月非第一次 ingest；11 月月底合併仍未執行
+- 坡道: 中國 11 月新能源車零售滲透率首度衝破七成、達 70.2%，乍看是電動化里程碑，其實是燃油車跌得更快——新能源車零售年減 10%、整個乘用車零售年減 24%；同一週，比亞迪海外銷量占比升到四成，但它在歐洲的第一座完整工廠又延到 2027 年。中國車廠「內需縮、海外撐、設廠卡關」的三角關係，是理解明年市場的關鍵。
+- 發現: 中國內需萎縮中的「假性高滲透」：11 月 NEV 零售 118.9 萬輛（年減 10%、連 11 月年減），1–11 月 NEV 零售 1,006 萬輛年減 13%、批發 1,508 萬輛卻年增 9%，差額靠出口吸收；經銷商資金緊、庫存高——價格戰壓力正從國內轉往海外通路。
+- 發現: 出口強、在地化慢：比亞迪 1–11 月海外 1,685,988 輛（年增 84.68%）占 40.9%，但匈牙利 Szeged 廠由 2025 年底一路延到 2027 年，主管機關仍在審環保與勞動合規、並要求整合逾 200 家在地供應商——東道國正把「在地雇用＋供應鏈」當作准入條件。
+- 發現: 歐洲電動化供需兩端同時退潮：福特以「德國造車每輛多 2,500 美元」結束科隆整車生產，德國市佔由 2019 年 7.8% 跌至約 3.1%，中系品牌升至逾 6%；漢堡最大共享車業者 Miles 車隊純電比由 48% 降到約 5%——成本與使用便利性仍是歐洲普及的兩道坎。
+- 甜點: 對台灣的意涵是：歐盟產業加速法案正在決定「歐洲製造」要不要納入日韓零組件，結果會牽動台廠經日韓或在歐設點的供貨路徑；國內則有車輛中心 T-City 三大場域到位，提供電巴耐久與 C-V2X 驗證。接下來追蹤 12-09 歐盟理事會 IAA 立場、12-15 歐盟 FSD 表決，以及 12 月中旬乘聯會 11 月確數。

@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc]
-updated: 2026-11-27
+sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc]
+updated: 2026-12-07
 ---
 
 # 印度 EV 市場
@@ -488,6 +488,23 @@ JSW集團子公司發表電動商用車新品牌Ampstar，馬哈拉施特拉邦9
 **觀察**：Adani 410 輛 2027-03 到位；印度是否對中國電動重卡設在地化門檻。
 
 - 參見：[[sources/ev-news-2026-11-24-electrive-en]] | [[sources/ev-news-2026-11-24-cn-misc]] | [[countries/印度]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 本田 Alpha 以 189.9 萬盧比切入、印度成出口基地（2026-12）
+
+> **結論**：本田以 Alpha（189.9 萬盧比起、續航 502 km）切入印度中型電動休旅，並把印度定為全球唯一產地；但本田印度市佔已跌至約 1%，Alpha 需同時扛起內需復甦與出口獲利兩項任務。
+
+**主因**：
+- 價格帶：Alpha 三車型 189.9–209.9 萬盧比（約 1.88–2.08 萬歐元），BaaS 方案車價降至 108.9 萬盧比、電池每公里 3.89 盧比；51.3 kWh LFP、DC 90 kW → 對手為塔塔 Sierra.ev、Maruti e Vitara、現代 Creta Electric、Mahindra BE 6、VinFast VF 6。
+- 市場位置：2025 年度印度電動車市場塔塔 39% 居首；本田印度市佔由 10 年前約 7% 降至 2025 年度約 1% → 缺天窗、HUD 等熱門配備可能限制內需。
+- 出口與成本：Alpha 僅在 Tapukara 廠生產，外銷日本（2027 上半年）、亞洲與歐洲；與塔塔科技合作開發成本降約 20%，2030 年前推 10 款新車 → 印度成日系車廠以低人力與在地零組件對抗中國車的出口平台。
+
+**觀察**：2027-01 交車後月銷；Alpha 日本與歐洲售價；印度 LFP 電芯與稀土磁鐵在地化進度。
+
+- 參見：[[sources/ev-news-2026-12-07-electrive-en]] | [[sources/ev-news-2026-12-07-digitimes]] | [[sources/ev-news-2026-12-07-cn-misc]]
 
 ## Related
 - [[entities/VinFast]]

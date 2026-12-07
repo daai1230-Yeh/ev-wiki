@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc]
-updated: 2026-12-04
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc]
+updated: 2026-12-07
 ---
 
 # 東南亞 EV 市場
@@ -485,6 +485,19 @@ updated: 2026-12-04
 **觀察**：2027 上半年 BOI 新制下首批電動車投資案；理想泰國生產夥伴。
 
 - 參見：[[sources/ev-news-2026-12-03-cn-misc]] | [[countries/東南亞]] | [[entities/理想汽車]]
+
+### 理想泰國組裝、VinFast 高虧損下擴產（2026-12）
+
+> **結論**：中國新勢力開始以泰國作為右駕市場組裝據點（理想 4Q27），而越南 VinFast 在毛利率 −51.3% 下仍規劃 2028 年 45 萬輛海外產能，東南亞車廠的擴張與獲利落差擴大。
+
+**主因**：
+- 理想：右駕 Li MEGA 1Q27 泰國交車、力拚 4Q27 在泰組裝，目標 20 個銷售服務據點；後續導入 Li 6 → 配合泰國 2027 年起 CBU 電動車消費稅升至 35%，在地組裝成取得價格力的前提。
+- VinFast：3Q 交車 82,580 輛（年增 116.2%），但約 31% 交給關係人、毛利率 −51.3%（2Q −62.8%）、營業虧損約 9.2 億美元、9 月底現金約 1.52 億美元；以約 3.7 億美元收購墨西哥 COMPAS 廠（年產 20 萬輛）→ 擴產高度依賴聯貸與集團支持。
+- 產能藍圖：VinFast 2028 年國際產能目標 45 萬輛（墨西哥 20 萬、印度 10 萬、印尼 10 萬、菲律賓 5 萬）→ 印尼、菲律賓 CKD 據點將與中國品牌正面競爭。
+
+**觀察**：COMPAS 交割（1Q27）與墨西哥反壟斷許可；VinFast 4Q 毛利率；理想泰國組裝夥伴。
+
+- 參見：[[sources/ev-news-2026-12-07-cn-misc]]
 
 ## Related
 - [[entities/比亞迪]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02b-electrive-en]
-updated: 2026-12-04
+sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-07-electrive-en]
+updated: 2026-12-07
 ---
 
 # MAN Truck & Bus
@@ -51,6 +51,19 @@ updated: 2026-12-04
 **觀察**：2027 年接單量與正式車名。
 
 - 參見：[[sources/ev-news-2026-12-02b-electrive-en]]
+
+### 電動占 1.96%、服務網投資約 10 億歐元（2026-12）
+
+> **結論**：MAN 前三季電動商用車 1,480 輛（年增 36%）僅占 1.96%，仍與經銷夥伴合計投入約 10 億歐元強化歐洲服務網，把售後密度當作對抗中國卡車的武器。
+
+**主因**：
+- 銷量：全球 75,400 輛（年增 5%）；電卡 805、電巴 675；累計電巴約 3,300、電卡約 1,500 輛。
+- 投資：原廠約 3 億＋夥伴約 7 億歐元至 2030 年（德國 1.6 億）；新一代 eTGX 續航 720 km。
+- 障礙：德國重型商用車 2025 年年減 14%、場站充電補助多數落空、電網容量。
+
+**觀察**：eTGX 新世代交車與德國補助新輪次。
+
+- 參見：[[sources/ev-news-2026-12-07-electrive-en]]
 
 ## Related
 - [[concepts/電動巴士市場]]

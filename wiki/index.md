@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-04 | Pages: 576 | Sources: 671
+Last updated: 2026-12-07 | Pages: 582 | Sources: 676
 
 ---
 
@@ -97,6 +97,11 @@ Last updated: 2026-12-04 | Pages: 576 | Sources: 671
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-07-cn-misc]] — CnEVPost＋中文綜合25篇：乘聯會11月NEV零售118.9萬輛年減10%、滲透率70.2%首破七成；蔚來2Q27新產品週期；比亞迪1–11月海外占40.9%；韓國11月進口車Tesla市佔38.5%、電動車占57.1%；理想泰國4Q27組裝；VinFast 3Q毛利率−51.3%；歐盟IAA「歐洲製造」分歧；車輛中心T-City到位。(2026-12-07)
+- [[sources/ev-news-2026-12-07-electrive-en]] — electrive 16篇：比亞迪Szeged延至2027、騰勢N9 L3 120km/h路測；寧德時代×五菱換電2027年6,000站；現代汽車蔚山20萬輛EV新廠；本田Alpha規格售價；MG IM5；Miles漢堡純電48%→5%；MAN電動占1.96%、Daimler Truck服務網擴60%。(2026-12-07)
+- [[sources/ev-news-2026-12-07-digitimes]] — Digitimes 4篇：本田Alpha印度唯一產地、印度市佔約1%；福特科隆2028-06停產、德國造車每輛多2,500美元；Kiekert漫圖（AI協作）、巴菲特評析。(2026-12-07)
+- [[sources/ev-news-2026-12-07-insideevs]] — InsideEVs 4篇：福特第二代BlueCruise隨$28,350 Fathom標配硬體；現代蔚山新廠；Slate太陽能貨斗蓋；BMW Apple Music。(2026-12-07)
+- [[sources/ev-news-2026-12-07-sustainablebus]] — Sustainable Bus 2篇：BMZ等要求IAA電池包歐盟組裝；Stagecoach 13座場站652接頭開放商用車隊。(2026-12-07)
 - [[sources/ev-news-2026-12-03-cn-misc]] — CnEVPost＋中文綜合 19篇：乘聯會估11月乘用NEV批發185萬輛年增8%；Tesla中國85,729輛終結連12月年增；奇瑞出口占67%、1–11月出口193.6萬輛；長城海外71,128輛占52%；蔚來4Q財測低於預期港股跌10%；SNE 1–10月寧德時代38.4%、中國7廠73.6%；寧德時代×五菱百萬輛換電；Ember歐盟純電23%首超汽油；法國11月純電47%；韓國補助改革、泰國BOI在地化新制；工研院×車王電電巴V2B。Honda觀點稿、Terafab AI稿、華德聲明僅建檔。(2026-12-03)
 - [[sources/ev-news-2026-12-03-digitimes]] — Digitimes 4篇：比亞迪1–11月412萬輛年目標恐落空、歐盟中國混動進口上限12-01上路；比亞迪德國黑五折扣最高2.1萬歐元、歐洲1–10月登記年增132.7%；Panasonic 3,500億日圓、三星SDI／LGES車用線轉AI資料中心BBU；Waymo採用超微處理器。(2026-12-03)
 - [[sources/ev-news-2026-12-02b-electrive-en]] — electrive第二批14篇：比亞迪漢巴赫2027年2萬輛混動SUV、2028年12–15萬輛；挪威11月純電97.7%；SK On Komárom 2稼動率逾80%傳再獲福斯單；Factorial夥伴增至6家；MAN電動TGE 2027-03開訂；Škoda接手Bluebus；Resato破產；零跑B03、小鵬英國定價。(2026-12-02)
@@ -700,6 +705,7 @@ Last updated: 2026-12-04 | Pages: 576 | Sources: 671
 ---
 
 ## Entities（實體）
+- [[entities/Milence]] — Daimler Truck／Traton／Volvo合資歐洲卡車充電營運商，逾40座、8國，2027年底目標70座。
 - [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
 - [[entities/Proterra]] — 美國電池系統業者（2023 年破產後巴士停產），2026-11 與 Danfoss Editron 推預驗證電驅＋電池方案。
 - [[entities/Factorial]] — 美國固態電池業者，FEST 半固態＋Solstice 硫化物全固態（450 Wh/kg），2026-12 策略車廠夥伴增至 6 家。

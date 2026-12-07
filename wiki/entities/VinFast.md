@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes]
-updated: 2026-12-01
+sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc]
+updated: 2026-12-07
 ---
 
 # VinFast
@@ -136,6 +136,19 @@ Transerco導入28輛Green Bus與25輛EB8；VinFast巴士年產能3,000輛，APTA
 **觀察**：2027 年第 1 季交割；墨西哥廠首款車型與 USMCA 原產地合規性。
 
 - 參見：[[sources/ev-news-2026-12-01-cn-misc]] | [[sources/ev-news-2026-12-01-digitimes]] | [[日産]] | [[賓士]] | [[concepts/中國EV出海策略]]
+
+### 3.7 億美元收購墨西哥 COMPAS 廠（2026-12）
+
+> **結論**：VinFast 以約 3.7 億美元（其中 3.45 億美元聯貸）收購賓士／日產墨西哥 COMPAS 廠（年產 20 萬輛），在毛利率 −51.3% 下仍推進 2028 年 45 萬輛國際產能目標。
+
+**主因**：
+- 交易：1Q27 交割、須墨西哥反壟斷許可；產品供應墨西哥與拉美、不出口美國；北卡廠延至 2028 年並遭州政府提告。
+- 財務：3Q 交車 82,580 輛（年增 116.2%、約 31% 交關係人），營業虧損約 9.2 億美元，9 月底現金約 1.52 億美元。
+- 產能：2028 年墨西哥 20 萬、印度 10 萬、印尼 10 萬、菲律賓 5 萬。
+
+**觀察**：交割與改裝後投產時程；4Q 毛利率。
+
+- 參見：[[sources/ev-news-2026-12-07-electrive-en]] | [[sources/ev-news-2026-12-07-cn-misc]]
 
 ## Related
 - [[concepts/地理市場/印度EV市場]]
