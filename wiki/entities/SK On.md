@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [sk-on-hungary-utilization, sk-on-nissan-battery-doubt-2026, ski-q1-2026-results, sk-on-erev-battery-hyundai-2027, ev-news-2026-09-22-digitimes, ev-news-2026-09-29-digitimes, ev-news-2026-10-07-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-cn-misc]
-updated: 2026-12-04
+sources: [sk-on-hungary-utilization, sk-on-nissan-battery-doubt-2026, ski-q1-2026-results, sk-on-erev-battery-hyundai-2027, ev-news-2026-09-22-digitimes, ev-news-2026-09-29-digitimes, ev-news-2026-10-07-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-cn-misc, ev-news-2026-12-08-digitimes]
+updated: 2026-12-08
 ---
 
 # SK On
@@ -111,6 +111,18 @@ SK On已投入鈉電池研發，目標2027年完成原型，並規劃在ESS產�
 **觀察**：福斯 Unified Cell 第二波供應商；SK On 4Q 稼動率。
 
 - 參見：[[sources/ev-news-2026-12-02b-electrive-en]] | [[sources/ev-news-2026-12-03-cn-misc]]
+
+### 瑞山第 2 廠半數產能轉 ESS 用 LFP（2026-12）
+
+> **結論**：SK On 將瑞山第 2 廠一半產能（3 GWh）由電動車電池改產 ESS 用 LFP 袋型電芯、2027 年量產，並在南韓第 3 次 ESS 招標拿下 443 MW（37.1%），以產能轉用消化電動車需求放緩下的低稼動率。
+
+**主因**：
+- 產能轉用：3 GWh 由 EV 轉 ESS → 在稼動率持續低於 LGES、三星SDI 的情況下，轉產是最快提高產能利用率的路徑。
+- 招標取得：443 MW、市佔 37.1%，僅次三星SDI 的 62.9% → 本土 ESS 成為 SK On 的新出海口。
+
+**觀察**：2027 年瑞山 LFP 線量產與毛利率；SK On 是否再擴大轉產比例。
+
+- 參見：[[sources/ev-news-2026-12-08-digitimes]] | [[concepts/儲能市場]] | [[entities/LGES]]
 
 ## Related
 - [[entities/LGES]]

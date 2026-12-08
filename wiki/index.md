@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-07 | Pages: 584 | Sources: 678
+Last updated: 2026-12-08 | Pages: 587 | Sources: 681
 
 ---
 
@@ -97,6 +97,9 @@ Last updated: 2026-12-07 | Pages: 584 | Sources: 678
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-08-digitimes]] — Digitimes 8篇：LGES網攻後15廠13廠復工；LGES梧倉1 GWh、SK On瑞山3 GWh 2027年量產ESS用LFP，南韓ESS招標三星SDI 62.9%；PNT鈉電傳送樣通用；Tesla 4680主管離職（德州逾40 GWh）；南韓1–7月EV進口占42.5%、中國製35.3%；美國連網車輛安全法擬擋中國車至2042年、福特×CATL受檢視；現代汽車承認自駕落後；Tesla×SpaceX破局。(2026-12-08)
+- [[sources/ev-news-2026-12-08-cn-misc]] — CnEVPost＋中文綜合19篇：泰國2027年進口EV消費稅35%、10月EV近翻倍、BOI本地採購加碼免稅；比亞迪在泰累計15萬輛、吉利／廣汽泰國布局；越南EV市占逾30%；Tesla上海第500萬輛、1–11月批發年增18.83%；Audi E7X上海L3牌照；歐盟理事會2035年90%妥協案；鴻海×三菱FUSO電巴最快2027年公開；本田換帥。(2026-12-08)
+- [[sources/ev-news-2026-12-08-insideevs]] — InsideEVs 4篇：Tesla×SpaceX合併告吹（估值1.62 vs 1.79兆美元）；Lucid Gravity GT-S評測；BMW iX全球停產；Bolt保養指南（贊助）。(2026-12-08)
 - [[sources/ev-news-2026-12-07b-digitimes]] — Digitimes 6篇：LGES遭網攻全球產線暫停（涉及業務占合併營收32.4%）；Tesla輔助駕駛獲中國部分核准（約人民幣6.4萬元）；Cybercab在台亮相、Robotaxi在台仍遠；比亞迪×匈牙利總理、新環保罰則50億福林；德系三路突圍vs.Tesla柏林30億歐元；Waymo×超微漫圖（AI協作）。(2026-12-07)
 - [[sources/ev-news-2026-12-07b-cn-misc]] — CnEVPost＋索引新聞3篇：比亞迪漠河-30°C閃充20%→97%約12分鐘、閃充站11,586座；SNE中國以外電池1–10月488.3 GWh，中國廠57.1%、韓系25.5%；泰國128億泰銖補助電動機車40萬輛＋皮卡換新。(2026-12-07)
 - [[sources/ev-news-2026-12-07-cn-misc]] — CnEVPost＋中文綜合25篇：乘聯會11月NEV零售118.9萬輛年減10%、滲透率70.2%首破七成；蔚來2Q27新產品週期；比亞迪1–11月海外占40.9%；韓國11月進口車Tesla市佔38.5%、電動車占57.1%；理想泰國4Q27組裝；VinFast 3Q毛利率−51.3%；歐盟IAA「歐洲製造」分歧；車輛中心T-City到位。(2026-12-07)

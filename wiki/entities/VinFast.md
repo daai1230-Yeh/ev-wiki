@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc]
-updated: 2026-12-07
+sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-08-cn-misc]
+updated: 2026-12-08
 ---
 
 # VinFast
@@ -149,6 +149,18 @@ Transerco導入28輛Green Bus與25輛EB8；VinFast巴士年產能3,000輛，APTA
 **觀察**：交割與改裝後投產時程；4Q 毛利率。
 
 - 參見：[[sources/ev-news-2026-12-07-electrive-en]] | [[sources/ev-news-2026-12-07-cn-misc]]
+
+### 1–9 月越南內銷逾 20 萬輛，已超過 2025 全年（2026-12）
+
+> **結論**：VinFast 2026 年 1–9 月越南內銷逾 20 萬輛，已超過去年全年；越南電動車市占 5 年由約 10% 升至逾 30%，VinFast 是主要推手，但本土量能尚未轉為獲利（3Q 毛利率 −51.3%，見本月前批）。
+
+**主因**：
+- 內銷放量：20 萬輛以上、超越 2025 全年 → 越南內需是 VinFast 唯一規模化市場。
+- 供應鏈：供應商 VPIC 集團分散原料來源（越、日、韓、台、印，少量中國），並呼籲台商以自動化、ODM 升級參與 → 台廠切入越南 EV 鏈的窗口。
+
+**觀察**：VinFast 4Q 交車與毛利率；越南電動機車 1–10 月 107 萬輛後的全年數。
+
+- 參見：[[sources/ev-news-2026-12-08-cn-misc]] | [[concepts/東南亞EV市場]]
 
 ## Related
 - [[concepts/地理市場/印度EV市場]]

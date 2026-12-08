@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark]
-updated: 2026-11-30
+sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, ev-news-2026-12-08-digitimes]
+updated: 2026-12-08
 ---
 
 # 北美 EV 關稅與政策
@@ -337,6 +337,23 @@ Polestar自6月遭商務部聯網車規定禁售（申請豁免遭拒，Volvo獲
 **觀察**：2027-01 USTR 301 意見截止與聽證結果；USMCA 雙邊談判是否在 2027 上半年有框架。
 
 - 參見：[[sources/ev-news-2026-11-29-cn-misc]] | [[sources/ev-news-2026-11-26-benchmark]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 《2026 年連網車輛安全法》：擋中國車至 2042 年、福特 × CATL 技轉受檢視（2026-12）
+
+> **結論**：美國眾議院將審《2026 年連網車輛安全法》，目標把中國車擋在美國市場外至少到 2042 年；福特密西根 LFP 廠雖 100% 自有，仍因採 CATL 技術授權被納入國安調查——「美國工廠＋中國技術」的授權模式首度被立法點名。
+
+**主因**：
+- 授權模式受檢視：福特 LFP 廠 100% 自有、技術來自 CATL → 若法案通過，技術授權也可能被視為受控關係，影響其他考慮向中國電池廠取得授權的車廠。
+- 歐系緩衝：賓士中資持股上限過渡至 2030 年、Volvo 保留既有銷售授權 → 法案對有中資股東的歐系車廠採漸進處理，但期限明確。
+- 混合模式空間縮小：同批國會要角追查 NVIDIA 晶片經第三地流向中國 → 第三地轉手與「美國外殼」策略的監管風險同步升高（記者評析）。
+
+**觀察**：眾議院審議與表決時程；福特 BlueOval Battery Park Michigan 國安調查結果。
+
+- 參見：[[sources/ev-news-2026-12-08-digitimes]] | [[entities/福特]] | [[entities/寧德時代]] | [[countries/美國]]
 
 ## Related
 - [[concepts/美國EV市場與政策]]
