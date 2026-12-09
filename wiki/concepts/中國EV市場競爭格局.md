@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc]
-updated: 2026-12-07
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc]
+updated: 2026-12-09
 ---
 
 # 中國 EV 市場競爭格局
@@ -569,6 +569,19 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12 月中旬乘聯會 11 月確數；12-19 蔚來日 ET5T 定價；2027-01 購置稅減半後首月零售。
 
 - 參見：[[sources/ev-news-2026-12-07-cn-misc]]
+
+### 11 月車廠分化：小米、小鵬、極氪創高，蔚來、嵐圖、Tesla 承壓（2026-12）
+
+> **結論**：中國 NEV 零售 11 月年減 5.8% 的大盤下，車廠表現兩極——小米 51,254 輛、小鵬 60,041 輛、極氪 1–11 月年增 82% 創新高，蔚來主品牌、嵐圖、Tesla 中國零售則年減 12–35%；勝負關鍵是「有沒有新增程／插混產品承接需求轉移」。
+
+**主因**：
+- 增程救量：小米 YU7 增程版 N90 11 月 20,038 輛、占 39.1%，帶動小米年增 10.8%；極氪靠 9X／8X 插混（累計約 12.8 萬輛）使 1–11 月年增 82.48% → 在純電滲透接近飽和的品牌，增程是新品牌拉量最快路徑。
+- 舊主力退潮：蔚來「5566」四車合計 2,163 輛、年減 71.16%，主品牌依賴 ES8／ES9（占 86%）且兩者連續月減；嵐圖年減 34.78% 連 4 個月 → 產品週期空窗直接反映在月銷，蔚來新 ET5T 要到 2027-04 交車。
+- 外資退守：Tesla 中國零售年減 25.37%、NEV 市佔 4.38%（去年 5.54%）→ Tesla 中國由內銷轉為出口基地。
+
+**觀察**：小米全年 55 萬輛目標（1–11 月僅達 70.5%）最終達成率；NIO Day（12-19）新 ET5T 訂單；12 月衝量期價格戰強度。
+
+- 參見：[[sources/ev-news-2026-12-09-cn-misc]] | [[entities/小米汽車]] | [[entities/蔚來]] | [[entities/極氪]] | [[entities/小鵬汽車]] | [[entities/Tesla]]
 
 ## Related
 - [[entities/比亞迪]]

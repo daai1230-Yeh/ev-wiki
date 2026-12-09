@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-08 | Pages: 587 | Sources: 681
+Last updated: 2026-12-09 | Pages: 593 | Sources: 686
 
 ---
 
@@ -97,6 +97,11 @@ Last updated: 2026-12-08 | Pages: 587 | Sources: 681
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-09-cn-misc]] — CnEVPost 10篇：乘聯會11月NEV零售滲透率72.6%首破七成（零售124.6萬輛、年減5.8%；純電89.9萬創高、插混年減41%；出口55萬輛、年增93.5%，1–11月502萬輛）；Tesla中國零售年減25%、上海出口年增130%；台積電／三星傳暫停中國車用晶片專案；小米51,254輛創高、極氪累計破百萬、小鵬6萬輛、蔚來主品牌2月來新低、嵐圖年減35%。(2026-12-09)
+- [[sources/ev-news-2026-12-09-digitimes]] — Digitimes 3篇：SNE 1–10月中國以外韓系電池市佔25.5%、北美年減47.7%、LFP占比29.6%；三星傳向現代汽車提議ADAS晶片改2奈米；Tesla／SpaceX破局後FSD訂閱174萬、Terafab 1,190億美元。(2026-12-09)
+- [[sources/ev-news-2026-12-09-electrive-en]] — electrive 14篇：加拿大EVAP 2027年不降（中國製排除）；密西根NEVI剩餘5,100萬美元；Audi德國再裁至多1.25萬人提案、通過美國廠；豐田純電Hilux擴產阿根廷；福斯ID. Era 9X進越南；比亞迪傳巴西20億美元電池價值鏈；Lithium de France 2028年投產；歐盟LMFP計畫；H2Haul結案；Milence降價；Einride×PostNord；Polektra接手Designwerk充電。(2026-12-09)
+- [[sources/ev-news-2026-12-09-insideevs]] — InsideEVs 2篇：ICCT估美國300英里EV 2027–2029年購置價平價、電池包2035年78美元/kWh；BMW i3比同級燃油M350便宜4,400美元。(2026-12-09)
+- [[sources/ev-news-2026-12-09-sustainablebus]] — Sustainable Bus 2篇：Skoda 14Tr退役、維爾紐斯164輛電池無軌電車汰換；宇通植樹計畫（贊助）。(2026-12-09)
 - [[sources/ev-news-2026-12-08-digitimes]] — Digitimes 8篇：LGES網攻後15廠13廠復工；LGES梧倉1 GWh、SK On瑞山3 GWh 2027年量產ESS用LFP，南韓ESS招標三星SDI 62.9%；PNT鈉電傳送樣通用；Tesla 4680主管離職（德州逾40 GWh）；南韓1–7月EV進口占42.5%、中國製35.3%；美國連網車輛安全法擬擋中國車至2042年、福特×CATL受檢視；現代汽車承認自駕落後；Tesla×SpaceX破局。(2026-12-08)
 - [[sources/ev-news-2026-12-08-cn-misc]] — CnEVPost＋中文綜合19篇：泰國2027年進口EV消費稅35%、10月EV近翻倍、BOI本地採購加碼免稅；比亞迪在泰累計15萬輛、吉利／廣汽泰國布局；越南EV市占逾30%；Tesla上海第500萬輛、1–11月批發年增18.83%；Audi E7X上海L3牌照；歐盟理事會2035年90%妥協案；鴻海×三菱FUSO電巴最快2027年公開；本田換帥。(2026-12-08)
 - [[sources/ev-news-2026-12-08-insideevs]] — InsideEVs 4篇：Tesla×SpaceX合併告吹（估值1.62 vs 1.79兆美元）；Lucid Gravity GT-S評測；BMW iX全球停產；Bolt保養指南（贊助）。(2026-12-08)
@@ -758,6 +763,7 @@ Last updated: 2026-12-08 | Pages: 587 | Sources: 681
 - [[entities/Zoox]] — Amazon 旗下 Purpose-built Robotaxi，已在拉斯維加斯/舊金山商業運營，Hayward 工廠進入系列生產。
 - [[entities/極氪]] — 吉利高端純電品牌，900V＋兆瓦快充，7X 占銷量三成，為 Waymo 代工 Ojai 車體。
 - [[entities/Momenta]] — 中國智駕軟體商，城市 NOA 市佔約 64.5%、上車逾 140 萬輛，與 Uber 在慕尼黑開跑 Robotaxi。
+- [[entities/地平線]] — 中國最大第三方智駕晶片商（征程系列、7奈米），與福斯合資Carizon；美國11-19管制收緊後逐款送審，庫存可撐4–6個月。
 - [[entities/禾賽]] — 中國最大車用 LiDAR 廠，3Q26 出貨 73 萬顆、連 6 季獲利，港股近歷史低點。
 
 ### 電池廠

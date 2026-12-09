@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [milence-electric-truck-tco, milence-paris-berlin-corridor, ev-news-2026-07-22-23-electrive-en, ev-news-2026-09-17-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-07-electrive-en]
-updated: 2026-12-07
+sources: [milence-electric-truck-tco, milence-paris-berlin-corridor, ev-news-2026-07-22-23-electrive-en, ev-news-2026-09-17-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-07-electrive-en, ev-news-2026-12-09-electrive-en]
+updated: 2026-12-09
 ---
 
 # Milence
@@ -26,6 +26,22 @@ Daimler Truck、Traton 與 Volvo 集團合資的歐洲重型卡車公共充電�
 ## 觀察
 - MCS 站點利用率與電價（€/kWh）能否支撐電卡 TCO 優於柴油。
 - 2027 年底 70 座目標達成率。
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 2027 年德、法降價（2026-12）
+
+> **結論**：Milence 2027-01-01 起德國費率 39.9→37.9 歐分/kWh、法國 33.9→31.9 歐分，荷蘭維持 39.9 歐分，共 9 國費率；目標 2027 年底 70 座充電園區。
+
+**主因**：
+- 德國電力稅調降直接反映到費率 → 改善電動卡車 TCO。
+- 量販折扣與個別合約 → 鎖定大型車隊。
+
+**觀察**：2027 年底 70 座目標進度。
+
+- 參見：[[sources/ev-news-2026-12-09-electrive-en]] | [[concepts/充電基礎建設]]
 
 ## Related
 - [[concepts/電動卡車市場]]
