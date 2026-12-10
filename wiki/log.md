@@ -3062,3 +3062,19 @@ Pages 375 → 406，Sources 315 → 346
 - 發現: 純電打敗插混：11 月純電零售 89.9 萬輛創新高、年增 8.2%，占 NEV 72.2%（2022-11 以來最高）；插混 21.9 萬輛、年減 41.1%——車廠勝負看有沒有新產品承接，小米靠增程 N90（2.0 萬輛）創 51,254 輛新高、極氪靠 9X／8X 插混 1–11 月年增 82%，蔚來主品牌則跌到 2 月以來最低。
 - 發現: 韓系電池在海外失守：SNE 1–10 月中國以外韓系三廠市佔跌至 25.5%（年減 11.8 個百分點）、北美裝機年減 47.7%，寧德時代 160.5 GWh 已超過韓系三廠總和；中國以外 LFP 占比由 16.6% 升至 29.6%——押高鎳三元的韓系只能轉向儲能 LFP 求生。
 - 甜點: 對台灣的意涵：美國 BIS 11-19 收緊出口管制後，中國車用晶片設計商的先進製程晶片須逐款送審，供貨時程出現不確定；若中國車廠改用 NVIDIA、高通平台，台系域控制器與模組廠有機會承接轉換需求，但中國也會加速本土代工。接下來追蹤台積電是否正式回應、BIS 審查放行速度，以及 12 月乘聯會確數與 NIO Day（12-19）。
+
+## [2026-12-10] ingest | EV News 2026-12-01~10 electrive＋CnEVPost＋中文綜合＋Digitimes＋InsideEVs＋Sustainable Bus＋ICCT／T&E／Benchmark（90篇原文，6個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-12-10-electrive-en]], [[sources/ev-news-2026-12-10-cn-misc]], [[sources/ev-news-2026-12-10-digitimes]], [[sources/ev-news-2026-12-10-insideevs]], [[sources/ev-news-2026-12-10-sustainablebus]], [[sources/ev-news-2026-12-10-research]]
+- Raw assets: raw/assets/2026-12-01~10-*（ICCT／T&E／Benchmark 9 篇、CnEVPost 7 篇、中文綜合 18 篇、Digitimes 6 篇、InsideEVs 4 篇、Sustainable Bus 5 篇）、electrive 41 篇，清單見 tools/ingest/out/new.json
+- Pages updated: [[concepts/電池技術路線]], [[concepts/中國EV市場競爭格局]], [[concepts/中國EV出海策略]], [[concepts/北美EV關稅與政策]], [[concepts/歐洲EV市場]], [[concepts/車用半導體供應鏈]], [[concepts/電動卡車市場]], [[concepts/電動巴士市場]], [[concepts/Robotaxi自動計程車]], [[concepts/印度EV市場]], [[concepts/東南亞EV市場]], [[concepts/台灣電動車供應鏈廠商]], [[entities/Tesla]], [[entities/LGES]], [[entities/Rivian]], [[entities/蔚來]], [[entities/Volkswagen]], [[entities/本田]], [[entities/賓士]], [[entities/比亞迪]], [[entities/零跑汽車]], [[entities/Lucid]], [[entities/Stellantis]]
+- Countries updated: [[countries/中國]], [[countries/美國]], [[countries/英國]], [[countries/歐洲]], [[countries/印度]], [[countries/挪威]], [[countries/韓國]]
+- New pages created: [[entities/Einride]]
+- Key additions: BNEF 2026 年電池組價格 +5%（ESS +23%、北美 +16% 首超歐洲）；美國眾院通過禁售中國車至 2042 年（中資持股 20%→15%）；乘聯會 11 月車企排名（比亞迪 22.0% 年減 10.7%、零跑 +36.1%）與 NEV 出口（比亞迪 30.7%、吉利 +403.8%、Tesla 5.7%）；英國 11 月 BEV 34.3% 創高；歐洲議會擬排除日本組裝車、歐英原產地過渡至 2028 年底；CRMA 再列 19 計畫；賓士 70 億歐元保德國廠；福斯 CEA 爭議；Stellantis 洽廣汽共用 Eisenach；蔚來 Q3 近損平；蔚小理晶片取得 CCATS；Rivian D2；ICCT 印度 CAFE 3 純電僅 8%；挪威 30 億克朗電卡補助；Solaris LA Metro；Skoda 接手 Bluebus；香港 600 輛電巴 2027 年底前訂購；KAMA 韓國 1–10 月 EV 年增 74.9%
+- 台灣電動車供應鏈廠商：華德動能列（✅）補 19.5 億元聯貸、整套輸出日本、拓北美與中美洲，狀態不變；無新增／升級
+- 待核對：新增「LGES 網攻停工廠數與復工進度」（13 座電芯廠 vs 15 據點）、「2026 年電池組價格水準」（BNEF 調查 vs ICCT 模型）、「日本 11 月 BEV 市佔首破 5%」（AI 輔助稿）、「歐盟 12 個月 BEV 首超汽油車」（觀點稿轉述 Ember）
+- 備註：本日 17:00 排程批次；剪輯器於 ingest 期間為 14 篇 electrive 檔加上日期前綴，已以新檔名登錄。LGES 網攻、Tesla×SpaceX、SNE 韓系電池、Tesla 4680 主管離職、BMW iX、ICCT 美國 BEV 成本、Cybercab 與前批同一事件，只補新資訊；TNL 歐洲純電觀點稿、CMoney 兩篇（AI 輔助／論壇摘錄）、Huawei 業配、Lamando L（燃油車）僅建來源；香港立法會答覆經查為政府公報（dedupe 誤標贊助），採用其政策數據。逾 70 篇重複檔（含剪輯器加日期前綴的舊檔副本）未 ingest。本月非第一次 ingest；11 月月底合併仍未執行。新實體候選：Skoda Group（巴士事業，需與 Škoda Auto 區分）、問界、ICCT、嵐圖
+- 坡道: 美國眾議院 12-09 無異議通過法案，禁止中國汽車在美進口、銷售甚至製造至少到 2042 年，連外國車廠的中資持股都設了 20%、2030 年降到 15% 的上限——這不只是擋比亞迪，而是把「中國資本＋中國技術」一起擋在門外，對整個全球汽車供應鏈的選邊壓力是 15 年起跳。
+- 發現: 中國出口版圖重排：11 月 NEV 出口比亞迪 16.8 萬輛、市佔 30.7%（月增 2.4 個百分點），吉利年增 403.8% 超越奇瑞升第二，Tesla 上海出口月減 47.2%、市佔由 10.1% 掉到 5.7%；同期比亞迪內銷年減 10.7%——自主品牌把內需縮掉的量全數轉往海外，零跑 T03 前 10 月在義大利賣了約 2.36 萬輛、是 Model Y 的四倍。
+- 發現: 電池不再只會變便宜：BNEF 調查 2026 年電池組價格上漲 5%，是 2010 年以來第二次上漲，儲能電池櫃大漲 23%、北美年增 16% 首度比歐洲貴——AI 資料中心儲能搶料加上關稅，讓美國電動車平價時程有延後風險，而中國鈉離子電芯已逼近 LFP 價格帶。
+- 發現: 英國純電車 11 月市佔 34.3% 創新高、只差汽油車 0.3 個百分點，但 1–11 月累計 27.2% 仍低於 ZEV 法規 33%，平均每台折扣 9,300 英鎊；同時歐洲議會主要黨團同意歐洲製造 EV 優待排除日本組裝車——歐洲的題目已從「賣多少電動車」變成「在哪裡造」。
+- 甜點: 對台灣的意涵：美歐都在拉高產地與資本門檻，非中系的整車與三電供應更有議價空間——華德動能剛完成 19.5 億元聯貸，三電、整車、充電到營運系統整套輸出日本並拓北美與中美洲；香港 600 輛資助電巴須在 2027 年底前完成訂購，是另一個近在眼前的窗口。接下來追蹤美國參院本月休會前是否表決、歐洲議會全會排除名單，以及 12-19 NIO Day。

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [stellantis-leapmotor-canada-rejected, us-ev-battery-demand-mismatch, europe-battery-capacity-cuts, stellantis-opel-leapmotor-suv, opel-peugeot-long-range-delay, ev-news-2026-10-02-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-24b-electrive-en]
-updated: 2026-11-25
+sources: [stellantis-leapmotor-canada-rejected, us-ev-battery-demand-mismatch, europe-battery-capacity-cuts, stellantis-opel-leapmotor-suv, opel-peugeot-long-range-delay, ev-news-2026-10-02-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc]
+updated: 2026-12-10
 ---
 
 # 斯特蘭蒂斯（Stellantis）
@@ -115,6 +115,20 @@ Bolt與Pony.ai及Stellantis合作；CAM創新排名第10。
 **觀察**：Formula E 違約金協商結果；Fastlane 2030 成本節省進度。
 
 - 參見：[[sources/ev-news-2026-11-24b-electrive-en]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 法國三廠停工、洽中國車廠共用德國廠（2026-12）
+
+> **結論**：Stellantis 法國 Sochaux、Rennes、Mulhouse 三座電動車廠 12 月中至 1 月中停工數週；同時傳洽廣汽共用 Opel Eisenach（約 1,100 人、集團歐洲產量最低據點之一），延續零跑 Zaragoza、嵐圖 Rennes 的「借廠給中國夥伴」模式。
+
+**主因**：福斯、Stellantis、雷諾三大集團在歐洲合計市佔一年少約 6 個百分點（觀點稿引 ACEA，待核對）；Stellantis 今年減記逾 220 億歐元 → 以共用產線分攤固定成本。
+
+**觀察**：廣汽是否正式簽約；1 月法國三廠復工後產量。
+
+- 參見：[[sources/ev-news-2026-12-10-research]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[sources/ev-news-2026-12-10-cn-misc]] | [[entities/零跑汽車]]
 
 ## Related
 - [[entities/零跑汽車]]

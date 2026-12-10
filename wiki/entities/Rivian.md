@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [rivian-r2-range-specs, rivian-service-network-2026, rivian-lidar-china-partner-2026, ev-news-2026-07-03-08, ev-news-2026-07-24-28-electrive-en, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes]
-updated: 2026-11-02
+sources: [rivian-r2-range-specs, rivian-service-network-2026, rivian-lidar-china-partner-2026, ev-news-2026-07-03-08, ev-news-2026-07-24-28-electrive-en, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-12-10-insideevs]
+updated: 2026-12-10
 ---
 
 # Rivian
@@ -205,6 +205,23 @@ Rivian取消R2座椅椅背通風（僅保留座墊），稱因噪音；社群出
 **觀察**：4Q交車是否落在預測區間；R2第二班產能；福斯股權款項條件（2028-01前）。
 
 - 參見：[[sources/ev-news-2026-11-02-electrive-en]] | [[sources/ev-news-2026-11-02-digitimes]] | [[entities/Volkswagen]] | [[concepts/美國EV市場與政策]] | [[concepts/平價電動車市場]] | [[countries/美國]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### Autonomy & AI Day：D2、Point to Point、RAP1（2026-12）
+
+> **結論**：Rivian 12-09 發表 Uber 專用 Robotaxi D2（2028 年舊金山、邁阿密上線；Uber 合作最多 5 萬輛），Point to Point 輔助駕駛下週推早期用戶，R2 光達與自研 RAP1 延至 2027 上半年交車；測試里程碑解鎖 Uber 額外 2.5 億美元。
+
+**主因**：
+- 自駕變現：Autonomy+ 買斷 2,500 美元、訂閱約 Tesla FSD 一半 → 以價格搶 L2+ 用戶。
+- 硬體延後：光達原訂 2026 年底，已延至 2027 上半年，Launch Package 不回溯 → 早期 R2 車主與新車硬體分層。
+- 軟體生態：Rivian Assistant 整合 Claude 與 GPT-Live（model-agnostic）；福斯集團內對 Rivian 合作（每小時約 280 美元）與小鵬 CEA（55–77 美元）的成本爭論，影響 Rivian 剩餘 5 億美元資金撥付。
+
+**觀察**：Point to Point 推送後實測表現；福斯是否擴大 CEA 在歐洲的採用。
+
+- 參見：[[sources/ev-news-2026-12-10-insideevs]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[concepts/Robotaxi自動計程車]]
 
 ## Related
 - [[entities/Tesla]]

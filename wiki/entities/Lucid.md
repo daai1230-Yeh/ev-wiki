@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [lucid-cosmos-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-07-14-16-electrive, ev-news-2026-07-17-20-digitimes, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-04-06-cn-misc, ev-news-2026-08-06-07-electrive-en, ev-news-2026-08-07-digitimes, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-19-electrive-en, ev-news-2026-10-07-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-11-11b-insideevs, ev-news-2026-11-16-electrive-en, ev-news-2026-11-17-electrive-en]
-updated: 2026-11-17
+sources: [lucid-cosmos-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-07-14-16-electrive, ev-news-2026-07-17-20-digitimes, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-04-06-cn-misc, ev-news-2026-08-06-07-electrive-en, ev-news-2026-08-07-digitimes, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-19-electrive-en, ev-news-2026-10-07-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-11-11b-insideevs, ev-news-2026-11-16-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-12-10-electrive-en]
+updated: 2026-12-10
 ---
 
 # Lucid Motors
@@ -184,6 +184,18 @@ Lucid Q3交付3,806輛（年減6.7%）、生產2,954輛（季減38%），6月砍
 **觀察**：中型車量產前現金消耗。
 
 - 參見：[[sources/ev-news-2026-11-17-electrive-en]] | [[concepts/美國EV市場與政策]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 中型車架構與 Atlas 電驅（2026-12）
+
+> **結論**：Lucid 公布 Cosmos／Earth 中型車用「Midsize」架構與 Atlas 電驅：重約 68 kg、較 Zeus 輕 23%、零件少逾 30%、材料成本降約 37%，系統電壓逾 800 V、LFP 與 NMC 並用，目標售價 5 萬美元以下；Cosmos 2027 下半年量產。
+
+**觀察**：2027 Q1 正式發表的售價與電池供應商。
+
+- 參見：[[sources/ev-news-2026-12-10-electrive-en]]
 
 ## Related
 - [[entities/Rivian]]

@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc]
-updated: 2026-12-09
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en]
+updated: 2026-12-10
 ---
 
 # 中國 EV 市場競爭格局
@@ -582,6 +582,19 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：小米全年 55 萬輛目標（1–11 月僅達 70.5%）最終達成率；NIO Day（12-19）新 ET5T 訂單；12 月衝量期價格戰強度。
 
 - 參見：[[sources/ev-news-2026-12-09-cn-misc]] | [[entities/小米汽車]] | [[entities/蔚來]] | [[entities/極氪]] | [[entities/小鵬汽車]] | [[entities/Tesla]]
+
+### 11 月車企排名：比亞迪年減、零跑逆勢、MG 告別燃油（2026-12）
+
+> **結論**：11 月 NEV 零售 124.6 萬輛（年減 5.8%）中，龍頭比亞迪 27.4 萬輛年減 10.7%，零跑 8.3 萬輛年增 36.1% 升第三；內需縮小下市佔向有新品的二線集中，而上汽 MG 宣布 2027 年起中國市場停產純燃油車，燃油車退場從市場自然淘汰走向車廠主動宣告。
+
+**主因**：
+- 龍頭失速：比亞迪市佔 22.0% 仍居首，但年減 10.7%；吉利 13.6 萬輛（10.9%）次之 → 比亞迪把增量轉向出口（11 月出口 16.8 萬輛、年增 31.5%）→ 內銷龍頭與出口龍頭的角色正在重疊。
+- 零跑是唯一逆勢者：1–11 月零跑在整體乘用車前十中唯一年增（+39.3%），同期 NEV 零售累計 1,012 萬輛、年減 12% → 低價＋Stellantis 海外通路的雙引擎模式在內需寒冬中最抗跌。
+- 新勢力損益改善：蔚來 Q3 交車 109,178 輛（年增 25.4%）、淨虧損收斂至 3,280 萬元，但 Q4 指引年減 17%–19%、毛利率由 18.4% 降至 17.2% → 原物料成本上升開始侵蝕剛轉好的損益。
+
+**觀察**：12 月乘聯會確數（年底購置稅減半退坡前搶購）；NIO Day（12-19）與蔚來 Q4 實際交車。
+
+- 參見：[[sources/ev-news-2026-12-10-cn-misc]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[entities/比亞迪]] | [[entities/零跑汽車]] | [[entities/蔚來]]
 
 ## Related
 - [[entities/比亞迪]]

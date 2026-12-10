@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-09 | Pages: 593 | Sources: 686
+Last updated: 2026-12-10 | Pages: 600 | Sources: 692
 
 ---
 
@@ -97,6 +97,12 @@ Last updated: 2026-12-09 | Pages: 593 | Sources: 686
 - [[sources/ev-news-2026-10-12-digest]] — 中文財經批次8篇：陸混動車輸歐恐砍半、豐田泰國殘值貸款、現代印度1,000萬輛、華德電巴、桃園A21、雙層客運補助縮水、Starlink印度。(2026-10-12)
 - [[sources/ev-news-2026-10-12-digitimes-2]] — Digitimes CarTech補充2篇：豐田、廣汽、一汽三方協議正式簽署、麗升跨足充電樁（註：剪輯檔無單篇網址）。(2026-10-12)
 - [[sources/ev-news-2026-10-12-14-digitimes]] — Digitimes CarTech 9篇：中國新能源車出口退稅2027-04起由13%降至9%（含評析）、歐盟HEV／PHEV年35萬輛配額、LGES大進機械轉單與L&F LFP長約、台灣能管法帶動儲能、寰聖／桓鼎、裕日車估車市42萬輛（全數附原文網址）。(2026-10-14)
+- [[sources/ev-news-2026-12-10-cn-misc]] — CnEVPost＋中文綜合25篇：11月NEV零售車企排名（比亞迪22.0%年減10.7%、零跑年增36.1%、Tesla重返前十）；NEV出口比亞迪30.7%、吉利年增404%升第二、Tesla降至5.7%；蔚小理晶片取得CCATS；福斯CEA爭議；理想右駕MEGA進港；零跑T03義大利為Model Y四倍；歐洲議會擬排除日本組裝車；中國2028年電池起火考核延至1小時；韓國1–10月EV年增74.9%、進口占44.6%；華德動能19.5億聯貸；香港600輛電巴2027年底前訂購。(2026-12-10)
+- [[sources/ev-news-2026-12-10-digitimes]] — Digitimes 6篇：美國眾院通過禁售中國車至2042年（中資持股上限20%→15%）；本田四竈真人2027-04接任社長；Tesla×SpaceX破局後中國依賴難題；SNE韓系電池、Cybercab（AI協作／節目）。(2026-12-10)
+- [[sources/ev-news-2026-12-10-electrive-en]] — electrive 41篇：BNEF 2026年電池組價格上漲5%（北美145美元首超歐洲）；歐盟再列19個境外戰略原料計畫；英國11月BEV市佔34.3%創高；歐英原產地過渡至2028年底；賓士70億歐元保德國廠；福斯CEA爭議；Stellantis洽廣汽共用Eisenach；MG 2027年中國停產燃油車；蔚來Q3近損平；Lucid Atlas電驅；挪威30億克朗電卡補助；法國Advenir新制；吉利泰國組裝；Huawei業配。(2026-12-10)
+- [[sources/ev-news-2026-12-10-insideevs]] — InsideEVs 4篇：Rivian Autonomy & AI Day——Uber專用D2（2028年）、Point to Point試乘、R2光達2027上半年、Assistant整合Claude／GPT。(2026-12-10)
+- [[sources/ev-news-2026-12-10-research]] — ICCT／T&E／Benchmark 9篇：印度CAFE 3最低成本路徑純電僅8%；美國300英里BEV 2029年平價；Euro 7重型車擬延18個月；T&E評VEEF、投資人挺卡車CO2目標、歐英TCA延後；Stellantis法國三廠停工；中資海外負極；LGES網攻13廠停工。(2026-12-10)
+- [[sources/ev-news-2026-12-10-sustainablebus]] — Sustainable Bus 5篇：Solaris 26輛交LA Metro（Elmira廠）；Skoda Group接手Bluebus研發；MAN Lion's Coach E法國首展（法國電動遊覽車1–8月年增600%）；Mach2自駕接駁載客；Luminator加入Bus Coalition。(2026-12-10)
 - [[sources/ev-news-2026-12-09-cn-misc]] — CnEVPost 10篇：乘聯會11月NEV零售滲透率72.6%首破七成（零售124.6萬輛、年減5.8%；純電89.9萬創高、插混年減41%；出口55萬輛、年增93.5%，1–11月502萬輛）；Tesla中國零售年減25%、上海出口年增130%；台積電／三星傳暫停中國車用晶片專案；小米51,254輛創高、極氪累計破百萬、小鵬6萬輛、蔚來主品牌2月來新低、嵐圖年減35%。(2026-12-09)
 - [[sources/ev-news-2026-12-09-digitimes]] — Digitimes 3篇：SNE 1–10月中國以外韓系電池市佔25.5%、北美年減47.7%、LFP占比29.6%；三星傳向現代汽車提議ADAS晶片改2奈米；Tesla／SpaceX破局後FSD訂閱174萬、Terafab 1,190億美元。(2026-12-09)
 - [[sources/ev-news-2026-12-09-electrive-en]] — electrive 14篇：加拿大EVAP 2027年不降（中國製排除）；密西根NEVI剩餘5,100萬美元；Audi德國再裁至多1.25萬人提案、通過美國廠；豐田純電Hilux擴產阿根廷；福斯ID. Era 9X進越南；比亞迪傳巴西20億美元電池價值鏈；Lithium de France 2028年投產；歐盟LMFP計畫；H2Haul結案；Milence降價；Einride×PostNord；Polektra接手Designwerk充電。(2026-12-09)
@@ -715,6 +721,7 @@ Last updated: 2026-12-09 | Pages: 593 | Sources: 686
 ---
 
 ## Entities（實體）
+- [[entities/Einride]] — 瑞典電動／自駕貨運即服務業者（2026-06 美股上市），500 輛 Tesla Semi、eBot L4 德國測試、PostNord 挪威車隊。
 - [[entities/Milence]] — Daimler Truck／Traton／Volvo合資歐洲卡車充電營運商，逾40座、8國，2027年底目標70座。
 - [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
 - [[entities/Proterra]] — 美國電池系統業者（2023 年破產後巴士停產），2026-11 與 Danfoss Editron 推預驗證電驅＋電池方案。
