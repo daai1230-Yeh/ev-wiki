@@ -1,12 +1,13 @@
 # Wiki Index
 
-Last updated: 2026-12-11 | Pages: 601 | Sources: 692
+Last updated: 2026-12-11 | Pages: 602 | Sources: 693
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-11-technews]] — TechNews（引述日經亞洲）：豐田暫緩採用聯發科×電裝台積電3奈米ADAS＋座艙整合SoC，數億美元專案量產待定；豐田偏好兩顆晶片並以MIRISE內製ADAS晶片。(2026-12-11)
 - [[sources/ev-news-2026-08-31-electrive-en]] — electrive批次12篇：BYD Flash Charger突破1萬座里程碑、匈牙利CATL廠鎳暴露事件衝擊產能爬坡、歐洲電池回收經濟性研究、多項商用車與充電基建動態、VW新車命名ID. Up。(2026-08-31)
 - [[sources/ev-news-2026-08-31-digitimes]] — Digitimes批次2篇：現代汽車揭EV需求斷層已結束2030年推逾100款新車、Waymo自駕AI三大難題毫秒決策成關鍵。(2026-08-31)
 - [[sources/ev-news-2026-08-30-31-cn-misc]] — 中文財經媒體批次15篇：中國人大正式通過自駕修法舉證責任倒置、日產本田攜手打造SDV聯盟、比亞迪輕型車技術X-PACK擬推向歐洲、現代Kia全面退出柴油車、Waymo供應商轉向現代豐田。(2026-08-31)

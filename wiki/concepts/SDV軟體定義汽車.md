@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [hyundai-pleos-sdv-os, ev-news-2026-09-01-electrive-en, ev-news-2026-08-30-31-cn-misc, ev-news-2026-10-12-digitimes, ev-news-2026-10-19-digitimes-2, ev-news-2026-06-30-07-01, ev-news-2026-12-10-insideevs]
+sources: [hyundai-pleos-sdv-os, ev-news-2026-09-01-electrive-en, ev-news-2026-08-30-31-cn-misc, ev-news-2026-10-12-digitimes, ev-news-2026-10-19-digitimes-2, ev-news-2026-06-30-07-01, ev-news-2026-12-10-insideevs, ev-news-2026-12-11-technews]
 updated: 2026-12-11
 ---
 
@@ -60,6 +60,7 @@ updated: 2026-12-11
 **車廠的選擇差異**：
 - 現代 Pleos 以 Android Automotive 為基礎、自建 App 商店，並**保留實體按鈕**（音量、溫控、座椅），刻意與 Tesla 全觸控路線區隔（[[entities/現代汽車]]）。Ford、本田、BMW、Porsche 也採 Android Automotive。
 - GM 的 EV 用自研系統搭 Gemini，燃油皮卡則與 Apple、Google 做分割螢幕，在訂閱收入、資料主導權與使用者習慣之間折衷（[[entities/通用汽車]]）。
+- **艙駕一體的現實阻力**：聯發科與電裝的 ADAS＋座艙整合 SoC（台積電 3 奈米）已完成設計，但豐田偏好兩顆晶片、分散供應商並以 MIRISE 內製 ADAS 晶片，暫緩採用（2026-12，日經單一來源）——技術可行，卡在車廠採購策略。
 - 「AIDV（AI 定義汽車）」是新敘事，但目前落點多在 IVI 與語音助理，付費意願未經證實（[[concepts/ADAS智駕系統]]）。
 
 ## 四、區域 ECU（Zonal Controller）怎麼設計
@@ -145,6 +146,23 @@ updated: 2026-12-11
 - 本田×日產 2029 年首款 SDV 車與三菱加入時程。
 - 區域架構量產時點：多數車廠落在 2028 年以後。
 - 資料缺口：SDV 市場規模、中國車廠架構細節（ECU 數量、晶片配置）尚待補充來源。
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 艙駕一體遇冷：豐田暫緩聯發科×電裝 3 奈米整合晶片（2026-12）
+
+> **結論**：把 ADAS 與智慧座艙整合在一顆晶片的「艙駕一體」設計已可做出來，卻卡在車廠採購策略——豐田偏好兩顆晶片、分散供應商並保留集團內製，使已投入數億美元的聯發科×電裝 3 奈米 SoC 量產生變（日經單一來源）。
+
+**主因**：
+- 技術不是瓶頸：晶片設計已完成，消息人士稱無工程或效能問題 → 艙駕一體在技術上可行，取捨在商業與供應鏈。
+- 車廠的分散邏輯：分開兩顆晶片可各自更換供應商；整合單晶片則把智駕與座艙綁在同一家 → 對年銷千萬輛級車廠是議價權與斷供風險問題。
+- 集團內製：豐田經 MIRISE Technologies（與電裝合資，豐田持股 49%）自研 ADAS 晶片 → 軟體平台（Arene）集中、晶片則保留內製選項。
+
+**觀察**：豐田最終決定；聯發科是否轉向中國或其他日系車廠找首發客戶；MIRISE 自研 ADAS 晶片的量產時程。
+
+- 參見：[[sources/ev-news-2026-12-11-technews]] | [[entities/豐田]]
 
 ## Related
 - [[concepts/ADAS智駕系統]]

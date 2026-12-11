@@ -3087,3 +3087,17 @@ Pages 375 → 406，Sources 315 → 346
 ## [2026-12-11] query | SDV（軟體定義汽車）發展現況
 - Pages consulted: [[concepts/ADAS智駕系統]], [[entities/本田]], [[entities/日産]], [[entities/豐田]], [[entities/現代汽車]], [[entities/起亞]], [[entities/Volkswagen]], [[entities/Rivian]], [[entities/小鵬汽車]], [[entities/通用汽車]], [[entities/鴻海]], [[countries/日本]], [[countries/韓國]], [[countries/台灣]]
 - Filed back: [[concepts/SDV軟體定義汽車]]（使用者要求加入 ADAS/IVI 整合、區域 ECU 設計、節點連結，國家段改白話）
+
+## [2026-12-11] ingest | 日經：豐田暫緩採用聯發科×電裝 3 奈米車用晶片
+- Summary page: [[sources/ev-news-2026-12-11-technews]]
+- Raw asset: raw/assets/2026-12-04-日經：豐田暫緩採用，聯發科與電裝合作3奈米車用晶片恐難量產.md
+- Pages updated: [[concepts/SDV軟體定義汽車]], [[concepts/ADAS智駕系統]], [[concepts/車用半導體供應鏈]], [[concepts/台灣電動車供應鏈廠商]], [[entities/豐田]]
+- Countries updated: 無
+- New pages created: 無
+- Key additions: 聯發科×電裝 ADAS＋座艙整合 SoC（台積電3奈米）設計完成但豐田暫緩；豐田偏好兩顆晶片分散供應商、MIRISE（持股49%）內製ADAS晶片；聯發科列台灣供應鏈 ⚪
+- 待核對：豐田最終是否採用（日經單一來源，另一人士稱未拍板）
+- 坡道: 一顆把智駕和座艙整合在一起的台積電3奈米晶片已經設計完成，前期砸了數億美元，卻可能因為豐田一句「暫不採用」而無法量產——這說明車用晶片的生死，常常不是技術決定的，而是車廠的採購策略。
+- 發現: 聯發科與電裝2025年12月宣布共同開發ADAS＋智慧座艙整合SoC，功能涵蓋多鏡頭、雷達光達融合與OTA，消息人士稱晶片開發已完成、沒有工程或效能問題，但最大潛在客戶豐田表示新車款可能暫不採用。
+- 發現: 豐田的理由反映日系SDV路線：智駕與座艙偏好各用一顆晶片以分散供應商，並透過持股49%的MIRISE自研ADAS晶片——軟體平台Arene集中化，硬體採購卻刻意分散，和中國「艙駕融合」方向相反。
+- 發現: 對聯發科而言，這是首個先進製程車用SoC大案受挫；公司重申車用市占率將持續提升、部分車廠新專案已於2026年量產，但未具名，下一個首發客戶是誰成為關鍵。
+- 甜點: 對台灣而言，IC設計切入車用的門檻不只在車規與製程，而在能否打進車廠的晶片內製與分散採購策略；接下來追蹤豐田最終決定、聯發科是否轉向中國或其他日系車廠找首發客戶，以及MIRISE自研晶片的量產時程。
