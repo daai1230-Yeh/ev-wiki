@@ -1,6 +1,6 @@
 # Wiki Index
 
-Last updated: 2026-12-10 | Pages: 600 | Sources: 692
+Last updated: 2026-12-11 | Pages: 601 | Sources: 692
 
 ---
 
@@ -841,6 +841,7 @@ Last updated: 2026-12-10 | Pages: 600 | Sources: 692
 - [[concepts/電池與技術/自動召喚功能]] — Tesla ASS 功能，1% 事故率，已通過 NHTSA 審查。
 - [[concepts/電池與技術/電池交換技術]] — 本田/鈴木/山葉共同推動 Gachaco；河內 1,000 站全市計畫；Hanoi BSS 是越南 E2W 發展關鍵。
 - [[concepts/CBAM碳邊境調整機制]] — 歐盟碳邊境調整機制：2026年上路，列管鋼鋁等六類；汽車相關73/76章已列管、8708未列管，2028年擬擴下游180項；台灣零組件出口歐盟114年年減11.3%。
+- [[concepts/SDV軟體定義汽車]] — SDV入門：在電動車的五種作用、三代電子架構、ADAS/IVI艙駕融合、區域ECU設計與節點連結、各國車廠白話進度、台灣切入點。
 - [[concepts/電池回收]] — Redwood Materials（北美市場領袖）裁員並轉向 BESS；廢舊電池回收量不足規模化，商業化節奏落後預期。
 - [[concepts/人形機器人]] — BYD 秘密研發 4 年後宣布進軍；A-PRO Hot-Swap 換電設計；中國車廠（小鵬/理想/BYD）全面進軍；GM×Fanuc 工廠自動化。
 

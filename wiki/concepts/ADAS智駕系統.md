@@ -698,6 +698,7 @@ Tesla計畫與FSD v15同步上線自研AI地圖；NVIDIA Hyperion／Alpamayo夥�
 - 參見：[[sources/ev-news-2026-12-08-cn-misc]] | [[sources/ev-news-2026-12-08-digitimes]] | [[entities/Momenta]] | [[entities/Audi]] | [[entities/現代汽車]]
 
 ## Related
+- [[concepts/SDV軟體定義汽車]]
 - [[entities/Tesla]]
 - [[entities/比亞迪]]
 - [[entities/豐田]]
