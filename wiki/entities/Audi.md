@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-10-29-electrive-en, ev-news-2026-12-09-electrive-en]
-updated: 2026-12-09
+sources: [ev-news-2026-10-29-electrive-en, ev-news-2026-12-09-electrive-en, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc]
+updated: 2026-12-11
 ---
 
 # Audi（奧迪）
@@ -41,3 +41,14 @@ updated: 2026-12-09
 **觀察**：首輪勞資談判；福斯監事會對美國廠決議時點。
 
 - 參見：[[sources/ev-news-2026-12-09-electrive-en]] | [[countries/德國]] | [[entities/Volkswagen]]
+
+### Q4 後繼車廠址爭議（2026-12）
+
+> **結論**：Audi 監事會把 Q4 e-tron 後繼車（2031 年起）配給 Neckarsulm，條件是單車生產成本由逾 €6,000 減半至 €3,000 以下；IG Metall 指福斯曾書面承諾 Zwickau，勞資會已委請法律審查。
+
+**主因**：
+- 背景：Audi 同步通過喬治亞州 40 億美元建廠；福斯＋Audi 德國約裁 15,000 職位。
+
+**觀察**：法律審查結果與 Zwickau 後續車型。
+
+- 參見：[[sources/ev-news-2026-12-11-electrive-en]] | [[sources/ev-news-2026-12-11-cn-misc]] | [[Volkswagen]]

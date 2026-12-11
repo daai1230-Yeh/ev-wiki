@@ -1,57 +1,58 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc]
-updated: 2026-12-10
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en]
+updated: 2026-12-11
 ---
 
 # 東南亞 EV 市場
 
 東南亞是中國電動車廠的重要海外戰場，泰國為最大製造基地，中國品牌已掌握超過三分之二的 EV 銷售份額；同時也是自動駕駛商業化的試驗場（新加坡）。
 
-## 簡報三段式（更新：2026-12-04）
+## 簡報三段式（更新：2026-12-11）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-泰國 2027 年起，電動車想拿加碼免稅，國內原物料要占 40～45%；同時理想汽車宣布 2027 年第四季在泰國在地生產、奇瑞越南廠已經投產。東南亞 EV 銷售已占新車約三成，但電網還跟不上。業界要看的是誰帶供應商落地；新人先記住：東南亞是用稅制和在地比例逼車廠設廠，而不是關稅。
+在泰國，開燃油車每公里大約 2.2 泰銖，開電動車只要 0.5 泰銖，差了四倍多。油價一漲，消費者就自己算出答案。但東南亞真正有意思的不是需求，而是政府怎麼利用這股需求：泰國用稅制逼車廠在地組裝，越南則同時當起車隊市場和代工基地。對業界朋友，這是一個「市場和產地同時成形」的區域；對新人，記住一個字：在地化。
 
-**一句話主題**：東南亞從「中國車的出口市場」轉成「要求在地供應鏈的生產基地」。
+**一句話主題**：東南亞從「中國車的出口市場」，轉成用稅制和車隊需求換在地產能的生產基地。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、泰國 BOI 以在地料換免稅
+#### 一、泰國：用 35% 貨物稅逼出在地組裝
 
-2027-01 起電動車與零組件基本優惠調降，國內原物料 40～45%、e-Parts 15%（須 MiT 認證）可多 1 年所得稅免稅；泰籍薪資 ≥70% 再多 1 年；大型製造案門檻 2,000 萬泰銖。搭配 2027 年進口純電貨物稅升至 35%，政策由補貼招商轉為在地化換獎勵。
+泰國 2027-01-01 起，進口純電與增程車貨物稅由 10%／15% 統一升到 35%；BOI 同時把投資優惠綁上在地原物料比例（試辦門檻 40–45%，口徑與總理估計的泰製比例不同）。效果立刻出現：吉利宣布 2027 下半年委由 Thonburi 在北欖府組裝，理想汽車 4Q27 在泰生產，12 月車展買家趕在增稅前看車。
 
-- 建議圖表：泰國 BOI 新舊制對照｜來源：[[sources/ev-news-2026-12-03-cn-misc]]、[[sources/ev-news-2026-11-29-cn-misc]]
+- 建議圖表：泰國進口 EV 稅率變化與在泰組裝車廠時間軸｜來源：[[sources/ev-news-2026-12-10-electrive-en]]、[[sources/ev-news-2026-12-03-cn-misc]]
 
-#### 二、中國車廠工廠落地
+#### 二、越南：車隊市場與 L4 代工基地
 
-奇瑞與 Geleximco 越南廠 11-29 投產，首期年產 12 萬輛、三期擴至 20 萬輛，並配套功率半導體封測與機器人廠；理想右駕 MEGA 1Q27 泰國交車、4Q27 泰國在地生產、2028 年前 20 個服務中心。越南與泰國開始競爭中國車廠的東協據點。
+越南 TMT 與 Grab 計畫明年底前在平台上投入 5,000 輛五菱電動計程車，每 20 輛車配一座 60 kW 直流快充；同時美國 Tensor 的 L4 自駕私家車 Robocar 已在 VinFast 海防廠量產下線，累計逾 8,000 輛預訂或意向單。VinFast 自己毛利率 −51.3%，卻轉身成了高階自駕車的代工廠。
 
-- 建議圖表：中國車廠東南亞工廠時間軸｜來源：[[sources/ev-news-2026-12-01-cn-misc]]、[[sources/ev-news-2026-12-03-cn-misc]]
+- 建議圖表：越南電動車隊與代工案例表｜來源：[[sources/ev-news-2026-12-11-electrive-en]]、[[sources/ev-news-2026-12-11-cn-misc]]、[[sources/ev-news-2026-12-07-cn-misc]]
 
-#### 三、電網是下一個瓶頸
+#### 三、兩輪與成本：補助延伸到機車
 
-1H26 EV 約占區域新車 30%，越南 2025 年近 18 萬輛、約四成；但 IEA 估電力僅供不到 0.5% 運輸能源、煤電近半，東協跨境電網 18 項僅 9 項運作、2040 年前需約 270 億美元。車賣得比電網建得快，充電與電網投資將成政策重點。
+泰國財政部核准 128 億泰銖購車補助，其中 68 億泰銖補助 40 萬輛電動機車、每輛 1.7 萬泰銖；但另外 60 億泰銖的舊車換皮卡不限動力，等於仍在保護燃油皮卡產業。東南亞的電動化是「汽車與兩輪並進、皮卡守住」的混合路線。
 
-- 建議圖表：東南亞 EV 滲透率 vs 電力結構｜來源：[[sources/ev-news-2026-12-01-cn-misc]]
+- 建議圖表：泰國 2027 年購車補助分配圓餅圖｜來源：[[sources/ev-news-2026-12-07b-cn-misc]]
 
 ### 甜點（結尾：留下什麼）
 
-三個發現收成一句：東南亞的遊戲規則已經改了，賣車要先蓋廠，蓋廠要帶供應商，然後還得等電網。接下來看 2027 上半年首批 BOI 新制投資案、理想泰國生產夥伴，以及越南 2026 全年 EV 銷量能否突破 2025 年。對台灣，非中系電子、線束、熱管理與電池模組供應商在泰國有切入空間。
+把三點收起來：東南亞的電動化動能是真的，但政策的目的不是補貼消費，而是換產能。對台灣，兩個機會：電動機車與零組件可經泰國在地供應鏈切入，車隊快充設備也有需求。要盯的指標是泰國 2027 年第一季掛牌（看增稅後是否回落）、TMT×Grab 首批車隊上線數，以及 VinFast 代工訂單是否擴大。
 
-**金句**：在東南亞，車要賣得進去，先得在那裡蓋得出來。
+**金句**：在東南亞，關稅是一張邀請函：請你來這裡蓋廠。
 
 **Q&A 預備**
-- **問：**泰國的在地化要求會不會嚇跑車廠？ **答：**已設廠的比亞迪等不受影響，新進者成本上升；整體會讓投資集中在少數大廠，零組件商跟著大廠走。
-- **問：**越南為什麼突然熱起來？ **答：**VinFast 帶動內需、奇瑞合資廠投產，越南成為中國車廠繼泰國之後的第二個東協基地，但要留意越南對在地化率的後續要求。
+- **問：**泰國增稅會不會讓電動車銷量掉下來？ **答：**短期會：年底有提前購買潮，2027 年初可能回落；但在泰組裝的車不受 35% 影響，中長期是把進口換成在地生產。
+- **問：**越南 VinFast 虧這麼多，代工能救它嗎？ **答：**代工能提高產能利用率，但單一客戶量不大（意向單逾 8,000 輛），短期仍難扭轉虧損。
 
 **名詞速懂（給新人）**
-- **BOI**：泰國投資促進委員會
-- **CKD**：全散件組裝，零件進口後在當地組裝
-- **MiT 認證**：泰國工業總會的在地製造認證
+- **BOI**：泰國投資促進委員會，負責核發投資獎勵。
+- **貨物稅（消費稅）**：泰國對車輛課徵的稅，稅率依動力與是否在地生產而定。
+- **L4**：在特定區域內車輛可完全自駕、不需駕駛接手的等級。
+- **CKD**：全散件進口，在當地組裝成車。
 
 ## 泰國：東南亞 EV 風向球（2026）
 
@@ -536,6 +537,20 @@ updated: 2026-12-10
 **觀察**：2027-01 進口車搶運結束後泰國 EV 月銷變化；小鵬、零跑在泰組裝合作對象。
 
 - 參見：[[sources/ev-news-2026-12-10-electrive-en]] | [[sources/ev-news-2026-12-10-cn-misc]] | [[countries/東南亞]] | [[entities/吉利汽車]]
+
+### 泰國車展中國品牌約 65%、越南 5,000 輛電動計程車（2026-12）
+
+> **結論**：東南亞電動化由「中國品牌＋營運車隊」雙引擎推動：泰國曼谷車展 13 萬輛訂單中中國品牌約 65%，越南 TMT×Grab 計畫明年底前上線 5,000 輛五菱電動計程車；油價上升讓電動車每公里成本僅燃油車約四分之一。
+
+**主因**：
+- 成本：泰國燃油車每公里 1.7 → 2.2 泰銖、電動車約 0.5 泰銖 → 價格敏感型消費者轉向，中國品牌以多價格帶搶市，日系市占被侵蝕。
+- 政策時點：泰國 2027 年起提高部分進口 EV 貨物稅，12 月 Motor Expo 買家提前看車 → 2026 年底可能出現提前購買潮、2027 年初回落。
+- 營運車隊：越南 TMT 每 20 輛配 1 座 60 kW 快充並整合進 Grab App；Tensor L4 Robocar 在 VinFast 海防廠量產 → 越南兼具車隊市場與代工基地角色。
+- 補能：華潤 EVIVA 在泰首批 3 站 20 槍，並布局電動重卡充電。
+
+**觀察**：泰國 2027-01 增稅後首季掛牌；TMT×Grab 首批車隊上線數。
+
+- 參見：[[sources/ev-news-2026-12-11-cn-misc]] | [[sources/ev-news-2026-12-11-electrive-en]] | [[VinFast]] | [[countries/東南亞]]
 
 ## Related
 - [[entities/比亞迪]]

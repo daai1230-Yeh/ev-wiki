@@ -1,57 +1,58 @@
 ---
 tags: [concept]
-sources: [cupra-raval-launch, vw-id4-id5-battery-update, mgs6-ev-first-drive, opel-peugeot-long-range-delay, europe-battery-capacity-cuts, byd-denza-europe-debut, germany-ev-incentive-2026, vw-id3-neo-premiere, honda-eny1-withdrawal-europe, nissan-chery-sunderland-plant, acea-eu-ev-q1-2026, vw-id-polo-launch, polestar-3-800v-upgrade, audi-q4-etron-facelift-2026, gwm-ora03-uk-exit, netherlands-ev-scrappage-2026, porsche-cayenne-coupe-electric, uk-ev-2million-2026, vw-gamechanger-production, zeekr-x-2026-europe, morrow-batteries-insolvency, citroen-china-ev-strategy-2026, jpmorgan-china-ev-europe-2028, eu-iaa-japan-auto-protest-2026, bmw-ix3-neue-klasse-2026, volvo-ex60-production-2026, audi-a2-etron-testing-2026, kia-ev2-first-drive-2026, stellantis-fastlane-2030, nordic-ev-april-2026, europe-v2g-bidirectional-2026, tesla-fsd-eu-expansion-2026, china-ev-europe-factory-takeover-2026, europe-ev-market-may2026, eu-battery-tariff-2027-delay-2026, citroen-15k-electric-2cv-2026, uk-zev-mandate-relaxation-2026, eu-automotive-package-2035-2026, vwcv-id-buzz-2026-update, opel-formula-e-gse27fe-2026, ev-news-2026-09-20-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-26-electrive-en, ev-news-2026-09-23-electrive-en, ev-news-2026-09-26-digest, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-10-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-10-20-bus-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-04-electrive-en, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-cn-misc, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-11b-electrive-en, ev-news-2026-11-12-electrive-en, ev-news-2026-11-16-electrive-en, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-sustainablebus, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-11-25-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, cier-2026-05-14-netzero-policy, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs, ev-news-2026-12-03-cn-misc, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-research]
-updated: 2026-12-10
+sources: [cupra-raval-launch, vw-id4-id5-battery-update, mgs6-ev-first-drive, opel-peugeot-long-range-delay, europe-battery-capacity-cuts, byd-denza-europe-debut, germany-ev-incentive-2026, vw-id3-neo-premiere, honda-eny1-withdrawal-europe, nissan-chery-sunderland-plant, acea-eu-ev-q1-2026, vw-id-polo-launch, polestar-3-800v-upgrade, audi-q4-etron-facelift-2026, gwm-ora03-uk-exit, netherlands-ev-scrappage-2026, porsche-cayenne-coupe-electric, uk-ev-2million-2026, vw-gamechanger-production, zeekr-x-2026-europe, morrow-batteries-insolvency, citroen-china-ev-strategy-2026, jpmorgan-china-ev-europe-2028, eu-iaa-japan-auto-protest-2026, bmw-ix3-neue-klasse-2026, volvo-ex60-production-2026, audi-a2-etron-testing-2026, kia-ev2-first-drive-2026, stellantis-fastlane-2030, nordic-ev-april-2026, europe-v2g-bidirectional-2026, tesla-fsd-eu-expansion-2026, china-ev-europe-factory-takeover-2026, europe-ev-market-may2026, eu-battery-tariff-2027-delay-2026, citroen-15k-electric-2cv-2026, uk-zev-mandate-relaxation-2026, eu-automotive-package-2035-2026, vwcv-id-buzz-2026-update, opel-formula-e-gse27fe-2026, ev-news-2026-09-20-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-26-electrive-en, ev-news-2026-09-23-electrive-en, ev-news-2026-09-26-digest, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-10-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-10-20-bus-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-04-electrive-en, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-cn-misc, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-11b-electrive-en, ev-news-2026-11-12-electrive-en, ev-news-2026-11-16-electrive-en, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-sustainablebus, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-11-25-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, cier-2026-05-14-netzero-policy, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs, ev-news-2026-12-03-cn-misc, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en]
+updated: 2026-12-11
 ---
 
 # 歐洲 EV 市場
 
 歐洲是中國電動車廠的核心海外戰場，也是歐系傳統車廠轉型的試煉場。2026 年歐洲 EV 市場以平價緊湊車型競爭升溫、中國高端品牌進入、電動巴士市場高速成長為主要主題。
 
-## 簡報三段式（更新：2026-12-04）
+## 簡報三段式（更新：2026-12-11）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-歐盟有一個里程碑剛剛被跨過：智庫 Ember 統計，截至 10 月的 12 個月，純電車占新車 23%，第一次超過汽油車的 22%。法國 11 月更誇張，純電占 47%，首度贏過油電混合車。但同一週，歐盟也把 PHEV 的排放算法凍結到 2030 年。業界要看的是：市場在往前衝、法規在踩煞車；新人先記住，歐洲電動化的節奏同時由消費者和布魯塞爾決定。
+11 月全球電動車銷量年增 11%，其中成長最快的不是中國，而是歐洲：55 萬輛、年增 34%，法國年增 81%、德國年增 51%。歐洲 12 個主要市場的純電份額 36.5%，一年前只有 25.6%。對業界朋友，歐洲訂單的能見度已經高過中國；對新人，記住歐洲的兩條主線：需求在加速，法規在搖擺。
 
-**一句話主題**：歐洲純電跨過拐點，但成長紅利被 Tesla 與中國品牌拿走，法規則在替傳統車廠爭取時間。
+**一句話主題**：歐洲成為全球電動車成長主引擎，但供給、成本與法規三方都還沒跟上。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、純電首超汽油，從北歐擴散到法德
+#### 一、需求：歐洲撐起全球增量
 
-Ember：歐盟 27 國中已有 12 國純電登記超過汽油（前一年只有 3 國），增量逾半來自法、德；法國 11 月純電 47%、1–11 月 34%（去年 20%）；挪威 11 月 97.7%。但義大利、西班牙汽油車仍是純電兩倍以上，波蘭 5 倍，南歐東歐還是空白區。
+Benchmark 統計，全球 11 月電動車 226 萬輛、年增 11%，歐洲 55 萬輛、年增 34%，是今年單月第二高；12 國純電份額 36.5%，法國達 47%。英國 11 月純電市佔 34.3% 創新高，但靠平均 9,300 英鎊折扣撐起。歐洲的成長是真的，但有一部分是價格換來的。
 
-- 建議圖表：歐盟各國純電 vs 汽油占比地圖｜來源：[[sources/ev-news-2026-12-03-cn-misc]]、[[sources/ev-news-2026-12-02b-electrive-en]]
+- 建議圖表：2026 年歐洲月度 EV 銷量與 BEV 份額｜來源：[[sources/ev-news-2026-12-11-cn-misc]]、[[sources/ev-news-2026-12-10-electrive-en]]
 
-#### 二、紅利被 Tesla 與中國品牌拿走
+#### 二、供給：本土產能退潮、降本壓力上升
 
-法國 11 月 Tesla 掛牌約為去年 5.8 倍、中國品牌市佔 11.5%（約 3 倍），比亞迪超越 BMW；傳統車廠 4～11 月市佔掉 6.9 個百分點。比亞迪 1–10 月歐洲登記 32.3 萬輛、年增 132.7%，德國黑五折扣最高 2.1 萬歐元。市場變大了，歐洲本土品牌的份額卻在縮。
+Ford 投入逾 20 億美元的科隆電動車中心量產 4 年就要在 2028 年停產；福斯 2026 年計提約 35 億歐元裁員成本；Audi Q4 後繼車要把單車生產成本由逾 6,000 歐元壓到 3,000 歐元以下才能留在 Neckarsulm。需求在加速，歐洲車廠卻在縮編，空出的位置由中國品牌與接手閒置產線的中國車廠補上。
 
-- 建議圖表：法國 11 月品牌市佔變化｜來源：[[sources/ev-news-2026-12-03-cn-misc]]、[[sources/ev-news-2026-12-03-digitimes]]
+- 建議圖表：歐洲車廠產能調整時間軸｜來源：[[sources/ev-news-2026-12-02-electrive-en]]、[[sources/ev-news-2026-12-11-electrive-en]]、[[sources/ev-news-2026-12-11-cn-misc]]
 
-#### 三、法規一鬆一緊、本土產能退潮
+#### 三、法規：2035 三個版本、「歐洲製造」劃界
 
-PHEV 實用係數凍結至 2030（T&E 估實際排放約官方 6 倍），Euro 7 卻要求電池 5 年保有 80%；Fraunhofer 估 CO₂ 法規鬆綁可能使 2030 年純電占比由 58.5% 降到 41～47%。同時 Ford 宣布 2028 年科隆停產整車、裁 2,300 人。法規放水，救不了成本。
+2035 年新車減碳目標，執委會提 90% 加 10% 抵銷，理事會輪值主席愛爾蘭提 90% 但取消抵銷，歐洲議會環委會通過更寬鬆的 87.5%，12-15、12-16 再表決。另一條線是「歐洲製造」：議會同意排除日本組裝車，但英國車與日韓零件可望納入。結果將決定 2030 年代還能保留多少燃油與插混產能。
 
-- 建議圖表：Fraunhofer 不同法規情境下的 2030／2035 純電占比｜來源：[[sources/ev-news-2026-12-02-electrive-en]]
+- 建議圖表：2035 目標三方版本對照表｜來源：[[sources/ev-news-2026-12-11-electrive-en]]、[[sources/ev-news-2026-12-08-cn-misc]]、[[sources/ev-news-2026-12-10-electrive-en]]
 
 ### 甜點（結尾：留下什麼）
 
-三個發現收成一句：歐洲消費者已經準備好了，歐洲車廠還沒有。接下來看 12 月歐洲議會 CO₂ 修法表決、2027-01 挪威增值稅門檻下修後的新車回落幅度，以及 ACEA 12 月中國品牌市佔。對台灣，打入歐洲供應鏈要同時押歐系車廠與在歐洲設廠的中國車廠。
+三點收成一句：歐洲需求跨過拐點，但誰來供應、在哪裡造、規則怎麼定，三件事都還在變。對台灣，最該盯的是「歐洲製造」會不會像日韓一樣把台灣零件納入。接下來追蹤 12-15 議會全會與 12-16 理事會、ACEA 11 月正式掛牌數據、《工業加速法案》在地含量清單。
 
-**金句**：歐洲不缺買電動車的人，缺的是賺得到錢的歐洲車廠。
+**金句**：歐洲電動車的油門踩下去了，方向盤還在三個人手上。
 
 **Q&A 預備**
-- **問：**挪威 11 月衝高是需求轉強嗎？ **答：**不完全是，2027-01 起免增值稅門檻由 30 萬降至 15 萬克朗，民眾提前購買；前例 2025-12 衝量後 2026-01 只剩 2,218 輛，1 月數字會大幅回落。
-- **問：**CO₂ 法規鬆綁會讓純電停下來嗎？ **答：**不會停，但斜率可能變緩；需求面已過拐點，鬆綁主要影響車廠被迫推純電的力道。
+- **問：**歐洲成長這麼快，是不是補貼推的？ **答：**部分是：德國補助重啟、英國靠折扣；但法國等市場份額持續創高，結構性轉變也在發生。
+- **問：**2035 放寬是不是代表歐洲放棄電動化？ **答：**不是。即使是最寬鬆的 87.5%，新車仍要大幅電動化；放寬的是讓插混與合成燃料保留小量空間。
 
 **名詞速懂（給新人）**
-- **Ember**：英國能源智庫，追蹤各國電力與交通電動化數據
-- **實用係數（UF）**：計算 PHEV 有多少比例用電行駛的係數，影響官方排放值
-- **Euro 7**：歐盟新排放法規，首度規範電動車電池耐久與煞車粉塵
+- **Benchmark Mineral Intelligence**：電池與原物料研究機構，也統計全球電動車銷量。
+- **ACEA**：歐洲汽車製造商協會，發布歐洲新車掛牌數據。
+- **e-fuel**：用再生電力合成的燃料，被視為燃油車減碳的替代方案。
+- **歐洲製造（Made in Europe）**：歐盟補貼與公共採購的在地含量資格認定。
 
 ## 市場概況（2025~2026）
 
@@ -1126,6 +1127,20 @@ IAA草案要求電動車70%歐洲在地動力系統零組件才享補助、電�
 **觀察**：12 月歐洲議會全會表決排除名單；成員國是否核准歐英過渡案（2027-01-01 前）；英國 12 月全年 ZEV 達成率。
 
 - 參見：[[sources/ev-news-2026-12-10-electrive-en]] | [[sources/ev-news-2026-12-10-cn-misc]] | [[sources/ev-news-2026-12-10-research]] | [[countries/英國]] | [[countries/歐洲]]
+
+### 11 月歐洲 EV 年增 34%，2035 放寬案三方仍分歧（2026-12）
+
+> **結論**：Benchmark 統計歐洲 11 月 EV 銷量 55 萬輛、年增 34%（法 +81%、德 +51%），12 個主要市場 BEV 份額 36.5%（去年同期 25.6%），歐洲已成全球 EV 成長主引擎；但 2035 燃油車禁售放寬仍卡在成員國、議會、執委會三方版本（90%／87.5%／抵銷與否）。
+
+**主因**：
+- 需求：全球 11 月 226 萬輛年增 11%，歐洲貢獻增量最大，抵銷中國年減 6% → 對供應鏈而言，歐洲訂單能見度高於中國內需。
+- 供給瓶頸：福斯部分入門 BEV 等車期最長 21 個月 → 平價車產能不足，給中國品牌與 LFP 電池切入空間（現代汽車歐洲電池採購寧德時代占比 18% → 35%）。
+- 政策：執委會案 2035 減量 90%＋10% 抵銷；愛爾蘭妥協案 90% 取消抵銷並納英國、挪威車為「Made in Europe」；議會環委會 48:30 通過 87.5% → 結果決定 2030 年代歐洲車廠可保留多少燃油／PHEV 產能。
+- 成本：福斯 2026 年計提約 35 億歐元裁員成本、Audi Q4 後繼車須把單車生產成本由逾 €6,000 壓到 €3,000 以下。
+
+**觀察**：12-15 歐洲議會全會、12-16 理事會再議 2035 案；ACEA 11 月正式掛牌數據。
+
+- 參見：[[sources/ev-news-2026-12-11-cn-misc]] | [[sources/ev-news-2026-12-11-electrive-en]] | [[Volkswagen]] | [[Audi]]
 
 ## Related
 - [[entities/Tesla]]

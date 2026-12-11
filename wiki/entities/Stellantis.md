@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [stellantis-leapmotor-canada-rejected, us-ev-battery-demand-mismatch, europe-battery-capacity-cuts, stellantis-opel-leapmotor-suv, opel-peugeot-long-range-delay, ev-news-2026-10-02-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc]
-updated: 2026-12-10
+sources: [stellantis-leapmotor-canada-rejected, us-ev-battery-demand-mismatch, europe-battery-capacity-cuts, stellantis-opel-leapmotor-suv, opel-peugeot-long-range-delay, ev-news-2026-10-02-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-11-digitimes]
+updated: 2026-12-11
 ---
 
 # 斯特蘭蒂斯（Stellantis）
@@ -129,6 +129,18 @@ Bolt與Pony.ai及Stellantis合作；CAM創新排名第10。
 **觀察**：廣汽是否正式簽約；1 月法國三廠復工後產量。
 
 - 參見：[[sources/ev-news-2026-12-10-research]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[sources/ev-news-2026-12-10-cn-misc]] | [[entities/零跑汽車]]
+
+### 穆迪展望轉負；瑪莎拉蒂改掛尊界（2026-12）
+
+> **結論**：Stellantis 股價 12-08 跌至 2.97 歐元創 2021 年以來新低、穆迪下調債信展望；同時以瑪莎拉蒂結盟華為系尊界與江淮，預期投資減 50%、成本降 20%。
+
+**主因**：
+- 財務：Q3 淨虧損 5 億歐元；EV 銷售不佳、EREV 延期、美國 PHEV 停產。
+- 品牌：瑪莎拉蒂全球交車 2023 年近 2.7 萬 → 2025 年約 7,900 輛。
+
+**觀察**：2027-02 年報與瑪莎拉蒂首款尊界車型（2028）。
+
+- 參見：[[sources/ev-news-2026-12-11-cn-misc]] | [[sources/ev-news-2026-12-11-insideevs]] | [[sources/ev-news-2026-12-11-digitimes]] | [[Maserati]]
 
 ## Related
 - [[entities/零跑汽車]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [lges-loss-ess-2026, ira-supply-chain-compliance, us-ev-battery-demand-mismatch, lges-tesla-4680-supplier, lges-bmw-46series-order, ev-news-2026-07-03-08, ev-news-2026-07-10-supplement, ev-news-2026-07-12-13-electrive, ev-news-2026-07-14-16-digitimes, ev-news-2026-07-17-20-digitimes, ev-news-2026-07-25-27-digitimes, ev-news-2026-07-29-31-digitimes, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-19-20-electrive-en, ev-news-2026-08-21-digitimes, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-26-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-09-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-27-digitimes, ev-news-2026-12-02-digitimes, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc]
-updated: 2026-12-10
+sources: [lges-loss-ess-2026, ira-supply-chain-compliance, us-ev-battery-demand-mismatch, lges-tesla-4680-supplier, lges-bmw-46series-order, ev-news-2026-07-03-08, ev-news-2026-07-10-supplement, ev-news-2026-07-12-13-electrive, ev-news-2026-07-14-16-digitimes, ev-news-2026-07-17-20-digitimes, ev-news-2026-07-25-27-digitimes, ev-news-2026-07-29-31-digitimes, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-19-20-electrive-en, ev-news-2026-08-21-digitimes, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-26-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-09-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-27-digitimes, ev-news-2026-12-02-digitimes, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-digitimes]
+updated: 2026-12-11
 ---
 
 # 樂金能源解決方案（LG Energy Solution，LGES）
@@ -391,6 +391,18 @@ LGES Q3營收約9.64兆韓元（年增59%）創單季新高，營業利益7,560�
 **觀察**：LGES Q4 財報認列損失；是否全面復工與資料外洩範圍。
 
 - 參見：[[sources/ev-news-2026-12-10-research]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[sources/ev-news-2026-12-10-cn-misc]]
+
+### 網攻後 13/15 廠復產；現代採購占比下滑（2026-12）
+
+> **結論**：LGES 網攻後 15 廠中 13 廠復產（印尼、中國仍檢查），集中式母工廠管控暴露單點風險；同期在現代汽車集團採購占比由 32% 降至 30%（歐洲 47% → 40%）。
+
+**主因**：
+- 資安：梧倉母工廠統管全球網路，入侵後數小時斷網致全面停產 → 需依據點分段。
+- 需求：三星證券預估 2027 年 ASP 85 美元/kWh，韓系三雄轉攻美國 ESS。
+
+**觀察**：全面復產時間與 Q4 財報損失認列。
+
+- 參見：[[sources/ev-news-2026-12-11-electrive-en]] | [[sources/ev-news-2026-12-11-digitimes]]
 
 ## Related
 - [[entities/寧德時代]]

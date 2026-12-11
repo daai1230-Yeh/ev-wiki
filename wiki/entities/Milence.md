@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [milence-electric-truck-tco, milence-paris-berlin-corridor, ev-news-2026-07-22-23-electrive-en, ev-news-2026-09-17-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-07-electrive-en, ev-news-2026-12-09-electrive-en]
-updated: 2026-12-09
+sources: [milence-electric-truck-tco, milence-paris-berlin-corridor, ev-news-2026-07-22-23-electrive-en, ev-news-2026-09-17-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-07-electrive-en, ev-news-2026-12-09-electrive-en, ev-news-2026-12-11-electrive-en]
+updated: 2026-12-11
 ---
 
 # Milence
@@ -42,6 +42,17 @@ Daimler Truck、Traton 與 Volvo 集團合資的歐洲重型卡車公共充電�
 **觀察**：2027 年底 70 座目標進度。
 
 - 參見：[[sources/ev-news-2026-12-09-electrive-en]] | [[concepts/充電基礎建設]]
+
+### 白皮書：以 cable pooling 繞過併網等待（2026-12）
+
+> **結論**：Milence 白皮書估 14 國電動重卡 2040 年約 110 萬輛、公共充電需求 20.5 GW，主張整合式能源樞紐共用併網點、依實際負載核配。
+
+**主因**：
+- 瓶頸：德國 4 MW 併網平均 20 個月、需擴網 1.5–5 年。
+
+**觀察**：政策建議是否被歐盟電網行動計畫採納。
+
+- 參見：[[sources/ev-news-2026-12-11-electrive-en]] | [[concepts/電動卡車市場]]
 
 ## Related
 - [[concepts/電動卡車市場]]

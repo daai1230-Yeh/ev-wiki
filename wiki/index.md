@@ -1,12 +1,16 @@
 # Wiki Index
 
-Last updated: 2026-12-11 | Pages: 602 | Sources: 693
+Last updated: 2026-12-11 | Pages: 608 | Sources: 697
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-11-electrive-en]] — electrive 15篇：美國眾院通過聯網車安全法（持股門檻 2029 年前 >20%、2030 起 >15%，賓士 19.7% 受關注）；歐盟延後 2035 放寬決議（90%／87.5%）；BMW Gen6 46mm 圓柱 765 Wh/l；億緯鋰能 100C；LGES 13/15 廠復產與母工廠集中管控風險；Milence 白皮書（重卡 2040 年 110 萬輛、德國併網 20 個月）；戴姆勒 GenH2 實測 75 萬 km 結案；比亞迪 1,500 kW 閃充進挪威；德國自駕法改革；Audi Q4 後繼車廠址爭議；越南 TMT×Grab 5,000 輛。(2026-12-11)
+- [[sources/ev-news-2026-12-11-cn-misc]] — CnEVPost＋中文綜合27篇：中汽協11月NEV 205萬輛（年增12.5%）首破200萬、NEV出口占27.4%、內銷連12月年減；前11月汽車出口1,030萬輛首破千萬；乘聯會12月首週NEV零售年增10%首轉正；Benchmark全球11月226萬輛（歐洲+34%、中國-6%）；寧德時代鈉電儲能批產；蔚來破萬站、螢火蟲首破萬；小鵬海外占22.3%；吉利E5進加拿大；瑪莎拉蒂掛尊界；泰國車展中國品牌約65%；韓國PHEV全為進口；中鋼電磁鋼供Tesla。(2026-12-11)
+- [[sources/ev-news-2026-12-11-digitimes]] — Digitimes 3篇：現代汽車集團電池採購寧德時代占比13%→29%（歐洲18%→35%）、2027年ASP估85美元/kWh；中鋼0.10mm電磁鋼跨足無人機；瑪莎拉蒂結盟華為與江淮。(2026-12-11)
+- [[sources/ev-news-2026-12-11-insideevs]] — InsideEVs 4篇：本田新社長加快決策（EV重整損失約90億美元）；Stellantis財務警訊（觀點）；吉利E5加規首發；CN首台電池機車2.7 MWh。(2026-12-11)
 - [[sources/ev-news-2026-12-11-technews]] — TechNews（引述日經亞洲）：豐田暫緩採用聯發科×電裝台積電3奈米ADAS＋座艙整合SoC，數億美元專案量產待定；豐田偏好兩顆晶片並以MIRISE內製ADAS晶片。(2026-12-11)
 - [[sources/ev-news-2026-08-31-electrive-en]] — electrive批次12篇：BYD Flash Charger突破1萬座里程碑、匈牙利CATL廠鎳暴露事件衝擊產能爬坡、歐洲電池回收經濟性研究、多項商用車與充電基建動態、VW新車命名ID. Up。(2026-08-31)
 - [[sources/ev-news-2026-08-31-digitimes]] — Digitimes批次2篇：現代汽車揭EV需求斷層已結束2030年推逾100款新車、Waymo自駕AI三大難題毫秒決策成關鍵。(2026-08-31)
@@ -722,6 +726,8 @@ Last updated: 2026-12-11 | Pages: 602 | Sources: 693
 ---
 
 ## Entities（實體）
+- [[entities/Daimler Truck]] — 全球商用車集團，純電（eActros）＋液氫（GenH2）雙軌；Milence 股東；GenH2 實測 75 萬 km 結案（2026-12）。
+- [[entities/Maserati]] — Stellantis 豪華品牌，2025 年交車約 7,900 輛；中國 BEV／EREV 改掛華為系尊界、江淮製造（2026-12）。
 - [[entities/Einride]] — 瑞典電動／自駕貨運即服務業者（2026-06 美股上市），500 輛 Tesla Semi、eBot L4 德國測試、PostNord 挪威車隊。
 - [[entities/Milence]] — Daimler Truck／Traton／Volvo合資歐洲卡車充電營運商，逾40座、8國，2027年底目標70座。
 - [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
