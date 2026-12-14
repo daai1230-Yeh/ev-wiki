@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc]
-updated: 2026-12-10
+sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-14-cn-misc]
+updated: 2026-12-14
 ---
 
 # 印度 EV 市場
@@ -518,6 +518,19 @@ JSW集團子公司發表電動商用車新品牌Ampstar，馬哈拉施特拉邦9
 **觀察**：Bharat Mobility Global Expo 2027（2027-02-04~09）新車與零組件投資；CAFE 3 最終條文是否收緊彈性機制。
 
 - 參見：[[sources/ev-news-2026-12-10-research]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[sources/ev-news-2026-12-10-cn-misc]] | [[countries/印度]]
+
+### 電巴 593 輛、現代起亞破 90 萬、加印 CEPA（2026-12）
+
+> **結論**：印度電動化仍由公共運輸領跑，乘用車市場則被韓系 SUV 主導；加拿大–印度 CEPA 為汽車零組件開出新的出口通道。
+
+**主因**：
+- 電巴：Switch Mobility 獲 593 輛（PM E-Bus Sewa 第三輪），Sai Green 12 年合約共 1,236 輛 → 繼 9 月 650 輛後再拿大單，Switch 上半年市佔 28.2% 的龍頭地位延續。
+- 乘用車：現代＋起亞 1–11 月 900,245 輛（舊紀錄 2023 年 857,111 輛），Creta（含電動版）175,254 輛；集團至 2032 年投資 155 億美元 → 韓系以 SUV＋電動版本卡位。
+- 貿易：加拿大–印度 CEPA 將調降或取消 95% 雙邊關稅，汽車零組件為受惠領域 → 印度零組件廠多一條北美替代出口路線。
+
+**觀察**：PM E-Bus Sewa 第三輪其餘車廠得標結果；CEPA 簽署與生效時程。
+
+- 參見：[[sources/ev-news-2026-12-14-electrive-en]] | [[sources/ev-news-2026-12-14-cn-misc]]
 
 ## Related
 - [[entities/VinFast]]

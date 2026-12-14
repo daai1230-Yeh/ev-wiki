@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11, ev-news-2026-11-27-sustainablebus]
-updated: 2026-11-30
+sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11, ev-news-2026-11-27-sustainablebus, ev-news-2026-12-14-electrive-en]
+updated: 2026-12-14
 ---
 
 # Iveco
@@ -51,6 +51,22 @@ updated: 2026-11-30
 **觀察**：Tata 是否整合印度電巴產能供應歐洲。
 
 - 參見：[[sources/ev-news-2026-11-27-sustainablebus]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### S-eWay 交付西班牙 Ferquiastur 30 輛（2026-12）
+
+> **結論**：Iveco 重型電動曳引車 S-eWay 在西班牙取得 30 輛車隊訂單（已交 10 輛），持續在歐洲多國交付。
+
+**主因**：
+- 規格：603 kWh LFP、續航最高 600 km、350 kW 約 1 小時 20→80%、FPT 電橋 480 kW、電池保固 10 年／120 萬 km → 以 LFP 長保固對標 Daimler eActros 600。
+- 能源：客戶自建太陽能充電 → 場站自發電降低重卡 TCO。
+
+**觀察**：塔塔入主後 S-eWay 2027 年歐洲交車量。
+
+- 參見：[[sources/ev-news-2026-12-14-electrive-en]]
 
 ## Related
 - [[concepts/電動巴士市場]]

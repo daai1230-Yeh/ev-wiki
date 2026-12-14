@@ -1,12 +1,15 @@
 # Wiki Index
 
-Last updated: 2026-12-11 | Pages: 608 | Sources: 697
+Last updated: 2026-12-14 | Pages: 612 | Sources: 700
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-14-digitimes]] — Digitimes 6篇：台灣2027電動車補助24.78億→3.03億元（小客車目標3,610→285輛）；美國電池232調查（2025進口電芯＋ESS 278億美元）；比亞迪歐洲油電缺口最多30萬輛、盈利預期下修逾40%；2027中國EV出口估738萬輛；胡連新品占比13%→20%；鴻海李光曜L4成熟度9成。(2026-12-14)
+- [[sources/ev-news-2026-12-14-electrive-en]] — electrive 12篇：中國11月NEV 205萬（同一事件）；LiveWire第11章破產；福斯Lambda 51°自研SoC；VW英國ID.7降價卡5萬英鎊附加稅；Switch Mobility 593輛電巴；Iveco S-eWay 30輛；固態鋰硫500 Wh/kg；ORNL×BorgWarner無磁EESM；Ionity Plug & Charge Direct；Lidl西班牙2,500充電點。(2026-12-14)
+- [[sources/ev-news-2026-12-14-cn-misc]] — CnEVPost＋中文綜合38篇：商務部約談GM（聯網車法案卡參院）；領克900L、領克前11月年減24%；BBC中國品牌Q3歐洲市占12.7%首超日系；德國前11月純電79.8萬輛+63%；賓士配額售罄；英國擬提高中國EV關稅（傳聞）；USTR對韓301；現代汽車在美260億美元、印度破90萬；Tesla合併破局估值；香港電巴；泰國光陽合資。AI稿7篇僅建檔。(2026-12-14)
 - [[sources/ev-news-2026-12-11-electrive-en]] — electrive 15篇：美國眾院通過聯網車安全法（持股門檻 2029 年前 >20%、2030 起 >15%，賓士 19.7% 受關注）；歐盟延後 2035 放寬決議（90%／87.5%）；BMW Gen6 46mm 圓柱 765 Wh/l；億緯鋰能 100C；LGES 13/15 廠復產與母工廠集中管控風險；Milence 白皮書（重卡 2040 年 110 萬輛、德國併網 20 個月）；戴姆勒 GenH2 實測 75 萬 km 結案；比亞迪 1,500 kW 閃充進挪威；德國自駕法改革；Audi Q4 後繼車廠址爭議；越南 TMT×Grab 5,000 輛。(2026-12-11)
 - [[sources/ev-news-2026-12-11-cn-misc]] — CnEVPost＋中文綜合27篇：中汽協11月NEV 205萬輛（年增12.5%）首破200萬、NEV出口占27.4%、內銷連12月年減；前11月汽車出口1,030萬輛首破千萬；乘聯會12月首週NEV零售年增10%首轉正；Benchmark全球11月226萬輛（歐洲+34%、中國-6%）；寧德時代鈉電儲能批產；蔚來破萬站、螢火蟲首破萬；小鵬海外占22.3%；吉利E5進加拿大；瑪莎拉蒂掛尊界；泰國車展中國品牌約65%；韓國PHEV全為進口；中鋼電磁鋼供Tesla。(2026-12-11)
 - [[sources/ev-news-2026-12-11-digitimes]] — Digitimes 3篇：現代汽車集團電池採購寧德時代占比13%→29%（歐洲18%→35%）、2027年ASP估85美元/kWh；中鋼0.10mm電磁鋼跨足無人機；瑪莎拉蒂結盟華為與江淮。(2026-12-11)
@@ -733,6 +736,7 @@ Last updated: 2026-12-11 | Pages: 608 | Sources: 697
 - [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
 - [[entities/Proterra]] — 美國電池系統業者（2023 年破產後巴士停產），2026-11 與 Danfoss Editron 推預驗證電驅＋電池方案。
 - [[entities/Factorial]] — 美國固態電池業者，FEST 半固態＋Solstice 硫化物全固態（450 Wh/kg），2026-12 策略車廠夥伴增至 6 家。
+- [[entities/Switch Mobility]] — 印度 Hinduja 集團電動商用車廠，印度電巴龍頭（2026H1 市佔 28.2%），累計逾 3,000 輛，2026-09 獲 650 輛、12 月再獲 593 輛。
 - [[entities/Stagecoach]] — 英國巴士營運商，約 1,330 輛電巴，Chargd 開放 13 座場站 652 接頭給商用車隊。
 - [[entities/車王電]] — 台灣車用電子廠（TWSE 1533），轉投資華德動能，與工研院完成電巴 V2B 示範。
 - [[entities/onsemi]] — 美國功率半導體 IDM（安森美），EliteSiC M4、與豐田自動織機合作電動壓縮機 IPM。

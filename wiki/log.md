@@ -3136,3 +3136,24 @@ Pages 375 → 406，Sources 315 → 346
 - [[countries/美國]]：三點全換：聯網車安全法持股門檻／ICCT 購置價平價＋北美 +22%／Rivian D2 與 Buy America
 - [[concepts/Robotaxi自動計程車]]：一「美歐監管反差」→「2027 年市場首破 10 億美元」；二→「Rivian×Uber 聯盟」；三「Cybercab」→「私人 L4 與德國監督營運」
 - [[concepts/北美EV關稅與政策]]：一→「門檻寫進股權（H.R. 8730）」；二→「技術授權被點名（福特×寧德）」；三「CKD 與換軟體」→「加拿大配額開門」
+
+## [2026-12-11] query | 中國「出口熱、內需冷」的原因
+- Pages consulted: [[concepts/中國EV市場競爭格局]], [[concepts/中國EV出海策略]], [[countries/中國]], [[concepts/平價電動車市場]], [[entities/比亞迪]], [[sources/ev-news-2026-12-11-cn-misc]]
+- Filed back: 無（已詢問使用者是否建 synthesis 頁）
+
+## [2026-12-14] ingest | EV News 2026-12-11~14 electrive＋CnEVPost＋中文綜合＋Digitimes（56篇原文，3個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-12-14-electrive-en]], [[sources/ev-news-2026-12-14-cn-misc]], [[sources/ev-news-2026-12-14-digitimes]]
+- Raw assets: 56 篇（raw/assets/2026-12-11-*～2026-12-14-*；清單見 tools/ingest/out/new.json）
+- Pages updated: [[concepts/台灣EV市場]], [[concepts/電動巴士市場]], [[concepts/北美EV關稅與政策]], [[concepts/中國EV出海策略]], [[concepts/歐洲EV市場]], [[concepts/印度EV市場]], [[concepts/車用半導體供應鏈]], [[concepts/Robotaxi自動計程車]], [[concepts/電池技術路線]], [[concepts/充電基礎建設]], [[concepts/台灣電動車供應鏈廠商]]（新增 ⚪ 光陽泰國合資；觀察名單新增胡連）, [[entities/比亞迪]], [[entities/Tesla]], [[entities/鴻海]], [[entities/現代汽車]], [[entities/Volkswagen]], [[entities/賓士]], [[entities/日産]], [[entities/吉利汽車]], [[entities/Iveco]]
+- Countries updated: [[countries/台灣]], [[countries/美國]], [[countries/中國]], [[countries/德國]], [[countries/英國]], [[countries/日本]], [[countries/韓國]], [[countries/印度]]
+- New pages created: [[entities/Switch Mobility]]
+- Key additions: 台灣2027電動車補助24.78億→3.03億元（小客車3,610→285輛、小貨車1,500→200輛）；美國電池232調查（進口電芯＋ESS 278億美元）；聯網車法案遭Rand Paul阻擋、中國商務部約談GM；USTR對韓301最高25%；DIGITIMES預估2027中國EV出口738萬輛；比亞迪歐洲油電缺口最多30萬輛；德國前11月純電79.8萬輛+63%；中國品牌Q3歐洲市占12.7%首超日系；福斯Lambda 51° SoC；Switch Mobility 593輛；現代汽車在美260億美元
+- 同一事件：中國11月NEV 205萬（見12-11 cn-misc）、比亞迪Kople閃充（見12-11 electrive）、零跑T03（見12-10 cn-misc）、Rivian D2（見12-10 insideevs）、Tesla×SpaceX合併（見12-08 insideevs）、電池232（本批 cn-misc×digitimes 互註）
+- 性質註記：股市爆料同學會AI生成稿5篇、TechNews Smart AI 1篇、CMoney「研究員」稿2篇（網址含airesearcher）僅建檔；車未來為分析稿；BigGo O'Kane為記者觀點；錢學森為歷史專題；崑大為活動稿
+- 待核對：2025年美國自中國進口電池金額與占比（130億 vs 278億口徑）；香港電動巴士數量（90/600 vs 150）；英國提高中國EV關稅（單一來源傳聞）
+- 備註：dedupe 將「日媒：日本首相擬借G20」誤判為重複（與韓國扶持本土EV稿網址不同、內容不同），已手動加入 new.json；Ionity（8 個來源頁）、Subaru（15）、Hubject（5）、Micron（5）、Uber 尚無實體頁，留待人工建立；被覆寫的舊 raw 檔未 stage
+- 坡道: 台灣 2027 年電動車購車補助預算從原規劃的 24.78 億元砍到 3.03 億元，電動小客車補助目標從 3,610 輛降到 285 輛，砍幅接近 9 成——今天最值得記住的是：政府已經從「補貼買車」轉向「補貼產業」。對業界來說，國產電動小客車、小貨車的內需拉力要自己找；對新人來說，對照組是同一套補助下市區公車電動化已達 41.6%，可見「補助綁國產化」才是台灣真正有效的模式。
+- 發現: 美國對亞洲電池供應鏈開出新戰線：商務部 12-11 公告依 232 條調查進口電池、儲能與正負極材料，美國 2025 年進口電芯＋ESS 達 278 億美元、中國按金額占近半；同時 USTR 擬依 301 對韓國課最高 25%、指控「洗產地」，301 名單 14 個經濟體也包含台灣——取消 EV 稅收抵免後日韓電池廠才剛轉攻 AI 資料中心儲能，新關稅會直接打在這條轉型路徑上。
+- 發現: 中國車出口量還在擴、利潤已先承壓：DIGITIMES 預估 2027 年中國汽車出口破 1,300 萬輛、電動車 738 萬輛（占 56.7%），但最大出口商比亞迪因歐盟油電配額恐在 2027 年出現最多 30 萬輛缺口，每車獲利較 2023 年降約 30%，分析師 5 月以來已下修 2027 年盈利預期逾 40%——「以量換市」的空間正被關稅與在地化延宕吃掉。
+- 發現: 歐洲需求進入「供不應求」：德國前 11 月純電登記 79.8 萬輛、年增 63%，11 月純電占新車 38%；賓士新世代純電 2026 年配額售罄、最晚 2027 年 4 月交車，三座工廠三班制；中國品牌第三季歐洲市占 12.7%、首度整季超越日系 11.9%——德系與中系同步吃下增量，被擠壓的是日系。
+- 甜點: 對台灣的意涵：內需補助退潮後，台廠的機會在出海與高附加價值——鴻海李光曜說整車毛利只有「三到四」、要台廠「不拚低價」，胡連把 ADAS 高頻與智能電氣盒占比目標從 13% 拉到 20%、中國營收占比從 77.7% 降到 70%，光陽則與金庫資本、泰國石油合資切入滲透率僅約 1.3% 的泰國電動機車市場。接下來追蹤 232 意見期（公告後 21 天）、301 聽證（2027-01）、12-15 歐盟監督式 FSD 表決，以及 2027 年度補助預算審議。

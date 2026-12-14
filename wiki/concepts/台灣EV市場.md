@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc]
-updated: 2026-11-30
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes]
+updated: 2026-12-14
 ---
 
 # 台灣 EV 市場
@@ -239,6 +239,23 @@ updated: 2026-11-30
 **觀察**：OmniDrive 首家實車導入的國產電巴業者；2027 年中鋼／富田無稀土馬達驗證結果。
 
 - 參見：[[sources/ev-news-2026-11-26-cn-misc]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 2027 電動車購車補助砍近 9 成：小客車目標 3,610→285 輛（2026-12）
+
+> **結論**：行政院 2027 年電動車補助預算由原規劃 24.78 億元降至 3.03 億元，政策重心明顯從「補貼買車」轉向「補產業」，短期將壓抑電動小客車與小貨車掛牌動能，而電動大客車因國產化補助架構完整仍是唯一亮點。
+
+**主因**：
+- 預算縮減近 9 成：24.78 億→3.03 億元；補助目標電動小客車 3,610→285 輛、電動小貨車 1,500→200 輛 → 交通部理由是「初期車款選擇少」、補助恐多流向 Tesla 與比亞迪等外商 → 國產電動小客車、1.9／3.5 噸電動小貨車失去需求端拉力，量產爬坡更依賴公部門與車隊採購。
+- 電巴對照組：每輛交通部 370 萬＋環境部 160 萬（＋地方如桃園 50 萬），補助占車價逾 6 成，綁 10 項國產化關鍵零組件 → 2026-08 市區公車電動化 41.6%（4,429 輛），年底可望破 50% → 「補貼綁國產化」的模式被證明有效，也是小貨車補助可能的改版方向。
+- 區域同步收縮：日本經產省停止受理補助（至少至 2026 年底）、南韓補助因進口車暴增提前用罄 → 東亞補助退潮，台灣政策與日韓同步轉向。
+
+**觀察**：2027 年度預算審議結果；交通部「2028 年度滾動檢討」是否恢復；4.5 噸國產電動小貨車上市時程。
+
+- 參見：[[sources/ev-news-2026-12-14-digitimes]]
 
 ## Related
 - [[entities/Tesla]]
