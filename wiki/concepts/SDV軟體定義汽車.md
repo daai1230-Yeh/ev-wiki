@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [hyundai-pleos-sdv-os, ev-news-2026-09-01-electrive-en, ev-news-2026-08-30-31-cn-misc, ev-news-2026-10-12-digitimes, ev-news-2026-10-19-digitimes-2, ev-news-2026-06-30-07-01, ev-news-2026-12-10-insideevs, ev-news-2026-12-11-technews]
-updated: 2026-12-11
+sources: [hyundai-pleos-sdv-os, ev-news-2026-09-01-electrive-en, ev-news-2026-08-30-31-cn-misc, ev-news-2026-10-12-digitimes, ev-news-2026-10-19-digitimes-2, ev-news-2026-06-30-07-01, ev-news-2026-12-10-insideevs, ev-news-2026-12-11-technews, ev-news-2026-12-17-electrive-en]
+updated: 2026-12-17
 ---
 
 # SDV 軟體定義汽車
@@ -163,6 +163,19 @@ updated: 2026-12-11
 **觀察**：豐田最終決定；聯發科是否轉向中國或其他日系車廠找首發客戶；MIRISE 自研 ADAS 晶片的量產時程。
 
 - 參見：[[sources/ev-news-2026-12-11-technews]] | [[entities/豐田]]
+
+### Eclipse S-CORE 1.0：德系主導的開源車用中介軟體（2026-12）
+
+> **結論**：Eclipse 基金會與 VDA 發起、32 家車廠與供應商參與的開源中介軟體 S-CORE 1.0 發布，歐洲車廠試圖以「共做非差異化軟體」對抗中國車廠的開發成本與速度優勢。
+
+**主因**：
+- 規模：BMW、賓士、福斯與 Bosch、Continental、ZF 起頭，擴及 Qualcomm、Infineon、LG Electronics、Mobis、Stellantis、Traton 等 32 家，歷時約一年半 → 中介軟體、通訊堆疊、資安等底層由聯盟共用，各廠資源轉往使用者體驗與輔助駕駛。
+- 效益：VDA 引 Berylls 研究，開源中介軟體可降生命週期成本 20–40%、縮短開發最多 10 個月；首批量產專案 2027 年 → 對照中國車廠開發週期已縮短約一半、成本低約 30%（南韓學者估計），S-CORE 是歐系縮小差距的關鍵工具。
+- 供應鏈意涵：參與名單含 ECARX（吉利系）與多家亞洲業者 → 台灣車用電子若要打入歐系 HPC 專案，相容 S-CORE 將成為基本門檻。
+
+**觀察**：2027 年首批量產車款名單；福斯是否在歐洲同時導入中國 CEA 架構（Handelsblatt 報導、未證實）與 S-CORE。
+
+- 參見：[[sources/ev-news-2026-12-17-electrive-en]] | [[entities/Volkswagen]] | [[entities/BMW]] | [[entities/賓士]]
 
 ## Related
 - [[concepts/ADAS智駕系統]]

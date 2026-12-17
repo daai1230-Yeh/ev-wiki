@@ -1,0 +1,49 @@
+---
+title: "This Tiny Two-Seater EV Promises Up To 35 Miles Of Range A Day From The Sun"
+author: Iulian Dnistran
+date: 2026-12-14
+source: https://insideevs.com/news/818769/inti-solar-lsv-ev/
+tags:
+  - EV
+  - solar
+  - low-speed-vehicle
+  - newsletter-clipping
+  - InsideEVs
+clipped: 2026-12-15
+---
+
+# This Tiny Two-Seater EV Promises Up To 35 Miles Of Range A Day From The Sun
+
+**Author**: Iulian Dnistran | **Date**: 2026-12-14
+
+> **摘要**：佛州新創 Solar Transport Systems 推出太陽能低速社區電動車 Inti，Founders Edition 售價 19,995 美元，預計明年開始交車。車頂 520W 太陽能板在理想條件下每天可增加最多 35 英里續航，搭載 LFP 電池，標準版續航約 70 英里、加長版約 100 英里，最高時速限制為 25 英里。
+
+---
+
+The Inti Neighborhood Solar Car is on sale right now for just under $20,000.
+
+- A Florida startup is selling a solar-powered low-speed neighborhood EV.
+- The Inti solar car has a 520W solar roof that charges an LFP battery.
+- The base model promises up to 70 miles of range, while the Extended Range model advertises up to 100 miles on a full charge.
+
+Solar cars have long been a dream of the automotive industry, and they’re still not exactly mainstream. Aptera delivered its first solar-powered three-wheeler earlier this year, and now there’s a new solar-powered low-speed neighborhood vehicle that’s up for sale in Florida.
+
+Neither of these two is actually a car as we know it—they don’t have to adhere to the same safety standards as full-on passenger vehicles—but it’s nice to see that solar technology is at a point where it can deliver some number of free miles when it’s sunny outside.
+
+The latest addition to the roster of solar-powered vehicles is called the Inti, and it’s the creation of Florida-based Solar Transport Systems. The first customer deliveries are scheduled for next year, at a starting price of $19,995 for the Founders Edition (FE) model, which gets a 7.69-kilowatt-hour lithium iron phosphate (LFP) battery and a 6.7-horsepower (5 kW) electric motor driving the rear wheels.
+
+This configuration enables a driving range of up to 70 miles on a full charge, but there’s an optional extended-range battery that ups the capacity to 10.75 kWh and the maximum range to 100 miles, according to the startup. Whatever the battery, though, all Intis are limited to 25 miles per hour and come with a 520-watt solar panel on the roof that promises to add up to 35 miles of range per day in ideal conditions.
+
+All of these figures pale in comparison to even the lowest-spec commercial passenger EV on the market today, but according to the Florida company, it should be plenty for the nearly 70% of Americans who travel less than 10 miles a day. That said, the quirky Inti was designed to take on the role of the second car, so don’t expect it to be your ride for the next cross-country road trip.
+
+If it’s cloudy or the battery is running too low, recharging the LFP batteries can be done through a standard 110-volt cord that plugs directly into a regular household outlet. It takes about four hours to charge from 20% to 80% for the standard-range battery.
+
+Inside—if you can call it that—there’s a pair of bucket seats with three-point seatbelts, and a 10-inch touchscreen that acts as the digital instrument cluster and has Apple CarPlay and Android Auto connectivity. There’s also a seven-cubic-foot lockable trunk and a one-cubic-foot glove compartment.
+
+There are disk brakes on all four wheels, with independent suspension at the front and a trailing swing arm at the rear. The whole vehicle weighs 1,333 pounds, including the battery, and it has all-LED lighting front and rear.
+
+The Inti goes up against road-legal golf carts and almost-cars like the Fiat Topolino in the ever-expanding low-speed vehicle market.
+
+---
+
+*Source: [InsideEVs](https://insideevs.com/news/818769/inti-solar-lsv-ev/)*

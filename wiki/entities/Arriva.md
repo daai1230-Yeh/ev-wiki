@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-27-sustainablebus, ev-news-2026-08-11-12-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-01-30-sustainablebus, aurora-stagecoach-uk-buses, ev-news-2026-12-01-sustainablebus]
-updated: 2026-12-01
+sources: [ev-news-2026-11-27-sustainablebus, ev-news-2026-08-11-12-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-01-30-sustainablebus, aurora-stagecoach-uk-buses, ev-news-2026-12-01-sustainablebus, ev-news-2026-12-17-sustainablebus]
+updated: 2026-12-17
 ---
 
 # Arriva
@@ -34,6 +34,17 @@ updated: 2026-12-01
 **觀察**：首年 Capacity Market 收入揭露；其他英國業者（Go-Ahead、Stagecoach）是否跟進。
 
 - 參見：[[sources/ev-news-2026-12-01-sustainablebus]] | [[concepts/電動巴士市場]] | [[countries/英國]]
+
+### 荷蘭 Oost-Brabant 特許經營上路：169 輛宇通與 Irizar（2026-12）
+
+> **結論**：Arriva 12-13 啟動 12.5 年、逾 16 億歐元的 Oost-Brabant 特許經營，以 169 輛純電巴士（宇通 130、Irizar 39）全電營運。
+
+**主因**：
+- 車隊：宇通 U12／U13／U15、Irizar ie tram 12 m 與 18 m（Irizar 荷蘭首單）；四座車場全改電，Kaatsheuvel 與 Efteling 共享電力。
+
+**觀察**：宇通在荷蘭的市佔變化（IAA 歐盟原產規則落地前）。
+
+- 參見：[[sources/ev-news-2026-12-17-sustainablebus]]
 
 ## Related
 - [[concepts/電動巴士市場]]

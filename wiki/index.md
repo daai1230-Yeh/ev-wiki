@@ -1,12 +1,17 @@
 # Wiki Index
 
-Last updated: 2026-12-15 | Pages: 613 | Sources: 701
+Last updated: 2026-12-17 | Pages: 620 | Sources: 706
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-17-electrive-en]] — electrive 26篇：中國11月動力電池裝車123.3GWh首破百（LFP 88.2%）；BYD×Be.EV英國閃充（2027-04前12站、長期300站）與馬來西亞9MW閃充站；寧德時代×長安換電100萬輛；英國政策包傳提高中國EV關稅；Eclipse S-CORE 1.0；現代捷克8.2億歐元、與GM平台傳喊停（待官方確認）；日産Canton改產V6；Tesla Grünheide Cybercab年產能100萬輛；慕尼黑2,650點充電招標；Powerdot 4.575億歐元。福斯CEA稿為觀點稿僅建檔。(2026-12-17)
+- [[sources/ev-news-2026-12-17-sustainablebus]] — Sustainable Bus 11篇：Eurostat 2025年歐盟零排放大客車24.8%；IAA「歐洲製造」買方（價差門檻10%）vs巴士廠（40%）vs Forsee Power（電池包組裝在地）；Iveco Crossway歐盟市佔61.4%；Arriva荷蘭169輛宇通／Irizar；漢堡純電車場。(2026-12-17)
+- [[sources/ev-news-2026-12-17-cn-misc]] — CnEVPost 16篇＋中文15篇：12月1–13日NEV零售年增1%、批發年增17%；寧德時代11月市佔42.74%vs比亞迪18.65%；「兩冬一夏」新規延後≥20%新車；美國參院通過中國車禁令修正版（門檻25%/20%）；問界M7降價、秦PLUS EV 9.99萬元；交通部電巴42.2%（口徑待核對）；華德動能專訪（日本市佔逾15%）；泰國汰舊換新（15萬vs20萬輛待核對）。(2026-12-17)
+- [[sources/ev-news-2026-12-17-insideevs]] — InsideEVs 12篇：中國商務部點名GM、Volvo／Polestar待遇差異；Tesla Austin Robotaxi專用超充120車位；Kodiak無人卡車運Ikea；Rivian R2 Premium 51,990美元；2027 Editors' Choice五款。(2026-12-17)
+- [[sources/ev-news-2026-12-17-digitimes]] — Digitimes 8篇：Tesla輔助駕駛歐盟放行與中國對照評析；美國禁令波及比亞迪Lancaster電巴廠；日本EVMJ破產；日野2噸Dutro Z EV；電裝×東大無線供電；南韓零組件研發差距79倍；現代全固態設備傳換mPLUS（待官方確認）。(2026-12-17)
 - [[sources/ev-news-2026-12-15-cn-misc]] — CnEVPost 8篇：中國汽車消費稅2027-01-01起改零售端徵收（稅率1%–40%不變、純電免徵）；長城獲41.74億元俄羅斯報廢回收費退款（前三季淨利1.1倍）、11月海外占52%；別克Electra E7出海（國內交車破4萬）；蔚來新ET5T 12-19首發、現款11月988輛；恆大汽車港交所下市；Tesla FSD中國訂閱官網口徑不一（待核對）。崔東樹評論為觀點稿僅建檔。(2026-12-15)
 - [[sources/ev-news-2026-12-14-digitimes]] — Digitimes 6篇：台灣2027電動車補助24.78億→3.03億元（小客車目標3,610→285輛）；美國電池232調查（2025進口電芯＋ESS 278億美元）；比亞迪歐洲油電缺口最多30萬輛、盈利預期下修逾40%；2027中國EV出口估738萬輛；胡連新品占比13%→20%；鴻海李光曜L4成熟度9成。(2026-12-14)
 - [[sources/ev-news-2026-12-14-electrive-en]] — electrive 12篇：中國11月NEV 205萬（同一事件）；LiveWire第11章破產；福斯Lambda 51°自研SoC；VW英國ID.7降價卡5萬英鎊附加稅；Switch Mobility 593輛電巴；Iveco S-eWay 30輛；固態鋰硫500 Wh/kg；ORNL×BorgWarner無磁EESM；Ionity Plug & Charge Direct；Lidl西班牙2,500充電點。(2026-12-14)
@@ -737,6 +742,8 @@ Last updated: 2026-12-15 | Pages: 613 | Sources: 701
 - [[entities/Fastned]] — 荷蘭高速公路快充營運商，勝訴德國服務區充電須公開招標，Tank & Rast 憲法訴願使卡車充電招標再陷不確定。
 - [[entities/Proterra]] — 美國電池系統業者（2023 年破產後巴士停產），2026-11 與 Danfoss Editron 推預驗證電驅＋電池方案。
 - [[entities/Factorial]] — 美國固態電池業者，FEST 半固態＋Solstice 硫化物全固態（450 Wh/kg），2026-12 策略車廠夥伴增至 6 家。
+- [[entities/華德動能]] — 台灣電動巴士整車廠（2237，車王電轉投資），自述台灣電巴市佔逾25%、日本市佔2024年逾15%，以技術移轉夥伴模式出海。
+- [[entities/Karsan]] — 土耳其純電巴士廠，義大利累計交付538輛、2025年市佔12.5%；Consip 600輛框架、米蘭ATM 110輛、波隆那首張無軌電車單。
 - [[entities/Switch Mobility]] — 印度 Hinduja 集團電動商用車廠，印度電巴龍頭（2026H1 市佔 28.2%），累計逾 3,000 輛，2026-09 獲 650 輛、12 月再獲 593 輛。
 - [[entities/Stagecoach]] — 英國巴士營運商，約 1,330 輛電巴，Chargd 開放 13 座場站 652 接頭給商用車隊。
 - [[entities/車王電]] — 台灣車用電子廠（TWSE 1533），轉投資華德動能，與工研院完成電巴 V2B 示範。

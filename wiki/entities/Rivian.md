@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [rivian-r2-range-specs, rivian-service-network-2026, rivian-lidar-china-partner-2026, ev-news-2026-07-03-08, ev-news-2026-07-24-28-electrive-en, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-12-10-insideevs]
-updated: 2026-12-10
+sources: [rivian-r2-range-specs, rivian-service-network-2026, rivian-lidar-china-partner-2026, ev-news-2026-07-03-08, ev-news-2026-07-24-28-electrive-en, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-12-10-insideevs, ev-news-2026-12-17-insideevs]
+updated: 2026-12-17
 ---
 
 # Rivian
@@ -222,6 +222,19 @@ Rivian取消R2座椅椅背通風（僅保留座墊），稱因噪音；社群出
 **觀察**：Point to Point 推送後實測表現；福斯是否擴大 CEA 在歐洲的採用。
 
 - 參見：[[sources/ev-news-2026-12-10-insideevs]] | [[sources/ev-news-2026-12-10-electrive-en]] | [[concepts/Robotaxi自動計程車]]
+
+### R2 Premium 後驅版 51,990 美元開訂、獲 InsideEVs Editors' Choice（2026-12）
+
+> **結論**：Rivian R2 價格帶下探，Premium 後驅版 51,990 美元、EPA 345 英里，並獲 InsideEVs 2027 Editors' Choice。
+
+**主因**：
+- 價格梯度：Performance Launch 57,990 美元 → Premium RWD 51,990 → Premium AWD 54,990（2027）→ Standard 44,990（2027 夏）。
+- 軟體：Autonomy+ 2,500 美元買斷或每月 50 美元；RAP1 電腦與光達 2027 上半年導入、早期車無升級路徑。
+- Robotaxi：D2（R2 基礎）2028 年上 Uber，外觀與一般 R2 相近。
+
+**觀察**：Standard 版交車與 2027 年 R2 產量。
+
+- 參見：[[sources/ev-news-2026-12-17-insideevs]]
 
 ## Related
 - [[entities/Tesla]]

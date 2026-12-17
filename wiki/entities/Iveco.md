@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11, ev-news-2026-11-27-sustainablebus, ev-news-2026-12-14-electrive-en]
-updated: 2026-12-14
+sources: [ev-news-2026-11-26-sustainablebus, microvast-iveco-battery-partnership, electric-bus-europe-apr2026, ev-news-2026-09-01-30-sustainablebus, ev-news-2026-09-11-electrive-en, ev-news-2026-10-30-electrive-en, ev-news-2026-11-04-electrive-en, ev-news-2026-11-02-24-sustainablebus, sustainable-bus-magazine-2026-11, ev-news-2026-11-27-sustainablebus, ev-news-2026-12-14-electrive-en, ev-news-2026-12-17-sustainablebus]
+updated: 2026-12-17
 ---
 
 # Iveco
@@ -67,6 +67,18 @@ updated: 2026-12-14
 **觀察**：塔塔入主後 S-eWay 2027 年歐洲交車量。
 
 - 參見：[[sources/ev-news-2026-12-14-electrive-en]]
+
+### Crossway 第 75,000 輛、歐盟城際市佔 61.4%（2026-12）
+
+> **結論**：Iveco Bus 主力城際車 Crossway 累計產量 7.5 萬輛、1–10 月歐盟市佔 61.4%，為 Tata 接手後的穩定基本盤。
+
+**主因**：
+- 捷克 Vysoké Mýto 生產 20 年、年均 3,750 輛，三年前為 6 萬輛；行駛於 45 國以上。
+- 多能源：天然氣／生質甲烷、油電、純電與生質燃料版本並行 → 城際車電動化仍慢於市區公車。
+
+**觀察**：Tata-Iveco 整合後純電 Crossway 占比。
+
+- 參見：[[sources/ev-news-2026-12-17-sustainablebus]]
 
 ## Related
 - [[concepts/電動巴士市場]]

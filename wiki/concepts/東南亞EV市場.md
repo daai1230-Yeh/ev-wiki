@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en]
-updated: 2026-12-11
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en]
+updated: 2026-12-17
 ---
 
 # 東南亞 EV 市場
@@ -551,6 +551,19 @@ updated: 2026-12-11
 **觀察**：泰國 2027-01 增稅後首季掛牌；TMT×Grab 首批車隊上線數。
 
 - 參見：[[sources/ev-news-2026-12-11-cn-misc]] | [[sources/ev-news-2026-12-11-electrive-en]] | [[VinFast]] | [[countries/東南亞]]
+
+### 泰國汰舊換新綁在地生產、東協—中國推標準統一（2026-12）
+
+> **結論**：泰國以 128 億泰銖汰舊換新方案救產線，補助限泰國生產車款；東協與中國同步推動電動車標準與充電規格統一，區域市場的進入門檻正在被重新定義。
+
+**主因**：
+- 泰國救產量：10 月汽車產量年減 35.2% 至 8.8 萬輛、出口年減 34.4%，內閣 12-15 通過汰舊換新，限泰國生產的電動或 E20／B20 皮卡及衍生乘用車；電動機車另編 68 億泰銖、約 40 萬輛 → 補助設計首重產線而非電動化，皮卡燃油車也能受惠（汽車補助輛數 15 萬 vs 20 萬待核對）。
+- 標準整合：東協—中國第八屆汽車標準對話 12-15 發布三份聯合研究（術語、標準體系、充電），屬 ACFTA 3.0 → 中國標準若成為區域基準，日系與其他供應鏈的規格轉換成本上升。
+- 補能與產線：馬來西亞 Gentari×比亞迪 9,000 kW 閃充站、比亞迪目標 2027 年底全國 130 個閃充點；福田印尼重卡廠、比亞迪傳 2027 年起由印尼 Subang 廠出口 → 東南亞由「進口市場」轉為中國車的區域出口樞紐。
+
+**觀察**：泰國汰舊換新 2027-01-04 開放登記後的首季成效；比亞迪印尼出口計畫是否證實。
+
+- 參見：[[sources/ev-news-2026-12-17-cn-misc]] | [[sources/ev-news-2026-12-17-electrive-en]] | [[countries/東南亞]] | [[entities/比亞迪]]
 
 ## Related
 - [[entities/比亞迪]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [lges-bmw-46series-order, ev-news-2026-06-30-07-01, ev-news-2026-07-10-electrive-batch, ev-news-2026-07-12-13-electrive, ev-news-2026-07-24-27-electrive-en, ev-news-2026-07-29-31-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-24-electrive-en, ev-news-2026-09-30-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-27-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-cn-misc, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-11-electrive-en]
-updated: 2026-12-11
+sources: [lges-bmw-46series-order, ev-news-2026-06-30-07-01, ev-news-2026-07-10-electrive-batch, ev-news-2026-07-12-13-electrive, ev-news-2026-07-24-27-electrive-en, ev-news-2026-07-29-31-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-24-electrive-en, ev-news-2026-09-30-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-27-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-cn-misc, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-insideevs]
+updated: 2026-12-17
 ---
 
 # BMW（寶馬）
@@ -304,6 +304,19 @@ BMW美國製造以燃油／混動為主，本土化BEV安排年底或2027年；�
 **觀察**：Neue Klasse 各廠電池產能爬坡。
 
 - 參見：[[sources/ev-news-2026-12-11-electrive-en]]
+
+### iX3／iX5 連續快充降功率爭議、i3 充電實測（2026-12）
+
+> **結論**：BMW Neue Klasse 車款的快充峰值達標，但連續快充後的保護性降功率引發告知爭議。
+
+**主因**：
+- iX3 50 xDrive 標示 400 kW、10–80% 21 分鐘，重複快充後約 35 分鐘；iX5 60 xDrive 降至 100–140 kW，恢復可能需數天至數週；德國律所質疑告知義務。
+- i3 50 xDrive（Bevolt）：峰值 412 kW、10–80% 21 分鐘，但 10–100% 70 分鐘；500 km 高速測試 4 小時 26 分創紀錄。
+- InsideEVs 2027 Editors' Choice：iX3（EPA 434 英里）。
+
+**觀察**：BMW 是否公布觸發降功率的條件。
+
+- 參見：[[sources/ev-news-2026-12-17-electrive-en]] | [[sources/ev-news-2026-12-17-insideevs]]
 
 ## Related
 - [[entities/Volkswagen]]

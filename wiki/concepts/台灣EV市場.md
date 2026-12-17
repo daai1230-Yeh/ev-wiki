@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes]
-updated: 2026-12-14
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc]
+updated: 2026-12-17
 ---
 
 # 台灣 EV 市場
@@ -256,6 +256,19 @@ updated: 2026-12-14
 **觀察**：2027 年度預算審議結果；交通部「2028 年度滾動檢討」是否恢復；4.5 噸國產電動小貨車上市時程。
 
 - 參見：[[sources/ev-news-2026-12-14-digitimes]]
+
+### 交通部淨零論壇：電巴 42.2%、充電樁 18,205 槍、商用車補助 116 年啟動（2026-12）
+
+> **結論**：交通部盤點運輸淨零進度，電動市區公車普及率 42.2%、電動小客車市售比 11.4%；在小客車補助大砍之際，政策重心轉向商用車購車與充電補助、氫能公車示範與電池全生命週期管理。
+
+**主因**：
+- 車種落差：電動市區公車 42.2%（4,357 輛）vs 電動小客車市售比 11.4%、電動機車 5.6%（10 月底）→ 補助綁國產化的電巴遠領先私人運具；2027 年電動小客車補助目標由 3,610 輛降至 285 輛後，小客車滲透需靠市場自身動能。
+- 基礎設施：公共充電樁 18,205 槍、車樁比 8.9:1、快充 36:1，交通部稱優於歐盟建議 → 下一階段瓶頸在商用車場站充電，故 116 年起推動商用車購車與充電補助。
+- 新技術與循環：核定 8 輛燃料電池大客車示範；車用電池審驗、汰役回收與電池數位護照列為跨部會議題 → 與歐盟電池護照接軌，對國內電池模組與回收業者是新規範門檻。
+
+**觀察**：116 年商用車補助細則與預算；電巴普及率與輛數口徑（見待核對清單）；2027 年底電巴 50% 目標達成度。
+
+- 參見：[[sources/ev-news-2026-12-17-cn-misc]] | [[countries/台灣]] | [[concepts/電動巴士市場]]
 
 ## Related
 - [[entities/Tesla]]

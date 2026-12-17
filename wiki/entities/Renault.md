@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en]
-updated: 2026-11-19
+sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en]
+updated: 2026-12-17
 ---
 
 # Renault（雷諾）
@@ -160,6 +160,23 @@ Renault集團與EDF明年夏季在法國推出雙向充電套裝（車＋壁掛�
 **觀察**：法國工廠產量。
 
 - 參見：[[sources/ev-news-2026-11-19-electrive-en]] | [[concepts/歐洲EV市場]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 與吉利擴大巴西、阿根廷、南韓通路合作（2026-12）
+
+> **結論**：Renault 把與吉利的合作由巴西股權擴大為三國通路夥伴，成為吉利多品牌出海的通路平台。
+
+**主因**：
+- 巴西：吉利持 Renault do Brasil 26.4%，合資將代理極氪、Lynk & Co；Curitiba 生產 EX2。
+- 阿根廷代理吉利新能源車；南韓吉利持 Renault Korea 34%，吉利車款可能在釜山生產。
+- 另有 Horse Powertrain 合資（甲醇增程系統）。
+
+**觀察**：釜山廠是否確定生產吉利品牌車。
+
+- 參見：[[sources/ev-news-2026-12-17-electrive-en]]
 
 ## Related
 - [[entities/Volkswagen]]

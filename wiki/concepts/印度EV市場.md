@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-14-cn-misc]
-updated: 2026-12-14
+sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc]
+updated: 2026-12-17
 ---
 
 # 印度 EV 市場
@@ -531,6 +531,19 @@ JSW集團子公司發表電動商用車新品牌Ampstar，馬哈拉施特拉邦9
 **觀察**：PM E-Bus Sewa 第三輪其餘車廠得標結果；CEPA 簽署與生效時程。
 
 - 參見：[[sources/ev-news-2026-12-14-electrive-en]] | [[sources/ev-news-2026-12-14-cn-misc]]
+
+### 本土車廠砸 5,000 億盧比擴產、新創鎖定 65 萬盧比車隊電動車（2026-12）
+
+> **結論**：印度汽油車市佔一年掉 6.4 個百分點，Maruti、Mahindra 以 5,000 億盧比擴產卡位，新創 eNeg 則以低於 Tata Tiago.ev 的價格切入計程車與叫車車隊。
+
+**主因**：
+- 燃料轉型：FADA 統計純汽油乘用車市佔 2025-07 48.11% → 2026-07 41.68%，替代燃料 40.59%；CAFE III 2027-04-01 上路 → 車廠需以電動與油電車拉低車隊平均油耗。
+- 擴產：Maruti Kharkhoda 新廠初期年產 25 萬輛、Mahindra 1,500 億盧比 Nagpur 廠 2028 年投產 → 本土兩強把產能擴張與電動化合規綁在一起。
+- 平價缺口：eNeg Mobility 古吉拉特 70 億盧比、年產 3 萬輛（首年 1 萬）、2028 年初投產；首款 32 kWh、300 km、目標 65 萬盧比，低於 Tiago.ev 的 69.9 萬盧比，並考慮換電 → 印度電動車需求的突破口在營運車隊；電巴端 Switch 再獲 593 輛（4–9 月全國電巴登記 3,771 輛）。
+
+**觀察**：CAFE III 首年合規壓力下 2027 年電動乘用車滲透；eNeg 2027 年動工進度。
+
+- 參見：[[sources/ev-news-2026-12-17-electrive-en]] | [[sources/ev-news-2026-12-17-cn-misc]] | [[countries/印度]] | [[entities/Switch Mobility]]
 
 ## Related
 - [[entities/VinFast]]
