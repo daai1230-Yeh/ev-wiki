@@ -1,12 +1,17 @@
 # Wiki Index
 
-Last updated: 2026-12-17 | Pages: 620 | Sources: 706
+Last updated: 2026-12-18 | Pages: 628 | Sources: 711
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-18-electrive-en]] — electrive 16篇：ACEA 2025年歐盟小客車保有量純電2.9%（巴士4.4%、荷蘭28.6%）；歐印FTA簽署（EV第五年起配額2萬→9萬輛、CIF≥2萬歐元）；Renault Douai日產1,130輛、Twingo NCAP兩星；Voltera 86 MW車隊樞紐；現代納入Supercharger；Janus澳洲1,030 km換電走廊；寧德時代固態專利500 Wh/kg；Kim Long緬甸600輛電巴；美參院禁令補充。(2026-12-18)
+- [[sources/ev-news-2026-12-18-cn-misc]] — CnEVPost 9篇＋中文9篇：騰勢D9累計40萬輛但1–11月年減32.57%；ID. AURA L5 10.99萬元起、訂單逾1.5萬；極氪009光輝900V；蔚來ET5T換代（11月988輛）；吉利出口101萬輛、洽談共用Volvo根特廠；寧德時代持峰飛30.40%；中國品牌西歐市佔12.9%；東南亞中國品牌逾7成vs越南不到10%（越南占比口徑待核對）；首爾無人L4計程車。(2026-12-18)
+- [[sources/ev-news-2026-12-18-digitimes]] — Digitimes 7篇：鴻海×波蘭EMP Auto（32.6%、6億歐元、2029年底首車）；Gogoro 1–11月30,530輛年增近20%、GoStation Q試點；庫得XP60電動物流車（momo採用）；第一化成冷卻模組、EMB導入豐田；勤崴自駕營收年增133.2%；南韓電池SOH可信度；Kakao自駕貨車。(2026-12-18)
+- [[sources/ev-news-2026-12-18-insideevs]] — InsideEVs 4篇：Nissan Leaf入門版取消（起價35,190美元）；Scout廠追加8億美元生產Audi SUV；Voltpost康州40座燈桿充電；Fiat Topolino評測。(2026-12-18)
+- [[sources/ev-news-2026-12-18-sustainablebus]] — Sustainable Bus 1篇：volytica投書反對強制歐洲電池包組裝（觀點稿）。(2026-12-18)
 - [[sources/ev-news-2026-12-17-electrive-en]] — electrive 26篇：中國11月動力電池裝車123.3GWh首破百（LFP 88.2%）；BYD×Be.EV英國閃充（2027-04前12站、長期300站）與馬來西亞9MW閃充站；寧德時代×長安換電100萬輛；英國政策包傳提高中國EV關稅；Eclipse S-CORE 1.0；現代捷克8.2億歐元、與GM平台傳喊停（待官方確認）；日産Canton改產V6；Tesla Grünheide Cybercab年產能100萬輛；慕尼黑2,650點充電招標；Powerdot 4.575億歐元。福斯CEA稿為觀點稿僅建檔。(2026-12-17)
 - [[sources/ev-news-2026-12-17-sustainablebus]] — Sustainable Bus 11篇：Eurostat 2025年歐盟零排放大客車24.8%；IAA「歐洲製造」買方（價差門檻10%）vs巴士廠（40%）vs Forsee Power（電池包組裝在地）；Iveco Crossway歐盟市佔61.4%；Arriva荷蘭169輛宇通／Irizar；漢堡純電車場。(2026-12-17)
 - [[sources/ev-news-2026-12-17-cn-misc]] — CnEVPost 16篇＋中文15篇：12月1–13日NEV零售年增1%、批發年增17%；寧德時代11月市佔42.74%vs比亞迪18.65%；「兩冬一夏」新規延後≥20%新車；美國參院通過中國車禁令修正版（門檻25%/20%）；問界M7降價、秦PLUS EV 9.99萬元；交通部電巴42.2%（口徑待核對）；華德動能專訪（日本市佔逾15%）；泰國汰舊換新（15萬vs20萬輛待核對）。(2026-12-17)
@@ -735,6 +740,9 @@ Last updated: 2026-12-17 | Pages: 620 | Sources: 706
 ---
 
 ## Entities（實體）
+- [[entities/Gogoro]] — 台灣電動機車與換電業者（Nasdaq 掛牌），2,741 站；2026 年 1–11 月 30,530 輛年增近 20%；GoStation Q 試點、越南合資。
+- [[entities/Scout Motors]] — 福斯集團美國越野品牌，南卡廠產純電／增程 Traveler、Terra（2028 交車），追加 8 億美元約 2030 年產 Audi SUV。
+- [[entities/Kim Long Motor]] — 越南電巴與臥鋪客車廠（比亞迪技術電池廠），交付 FUTA 100 輛、出口緬甸 600 輛。
 - [[entities/Daimler Truck]] — 全球商用車集團，純電（eActros）＋液氫（GenH2）雙軌；Milence 股東；GenH2 實測 75 萬 km 結案（2026-12）。
 - [[entities/Maserati]] — Stellantis 豪華品牌，2025 年交車約 7,900 輛；中國 BEV／EREV 改掛華為系尊界、江淮製造（2026-12）。
 - [[entities/Einride]] — 瑞典電動／自駕貨運即服務業者（2026-06 美股上市），500 輛 Tesla Semi、eBot L4 德國測試、PostNord 挪威車隊。

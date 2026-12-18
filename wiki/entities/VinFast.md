@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-08-cn-misc]
-updated: 2026-12-08
+sources: [vinfast-india-investment, ev-news-2026-07-20-21-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-09-29-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-20-bus-digest, ev-news-2026-11-19b-electrive-en, sustainable-bus-magazine-2026-05, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en]
+updated: 2026-12-18
 ---
 
 # VinFast
@@ -161,6 +161,17 @@ Transerco導入28輛Green Bus與25輛EB8；VinFast巴士年產能3,000輛，APTA
 **觀察**：VinFast 4Q 交車與毛利率；越南電動機車 1–10 月 107 萬輛後的全年數。
 
 - 參見：[[sources/ev-news-2026-12-08-cn-misc]] | [[concepts/東南亞EV市場]]
+
+### 越南市佔逾 9 成、Green SM 進瑞典（2026-12）
+
+> **結論**：VinFast 在越南囊括逾 9 成 EV 市佔，電動機車前 10 月年增 123.5%；Green SM 12-12 進入斯德哥爾摩。
+
+**主因**：
+- V-GREEN 封閉充電網＋約 50% 進口關稅擋住中國品牌；Green SM 以 VF 6 營運、正職聘僱司機（月薪保障約 2,500 歐元）→ 以車隊出海帶動車輛出口。
+
+**觀察**：越南 EV 占比口徑（待核對）；Green SM 歐洲擴點。
+
+- 參見：[[sources/ev-news-2026-12-18-cn-misc]] | [[sources/ev-news-2026-12-18-electrive-en]]
 
 ## Related
 - [[concepts/地理市場/印度EV市場]]

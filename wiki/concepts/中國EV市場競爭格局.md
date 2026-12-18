@@ -1,58 +1,57 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-15-cn-misc, ev-news-2026-12-17-cn-misc]
-updated: 2026-12-17
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-15-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc]
+updated: 2026-12-18
 ---
 
 # 中國 EV 市場競爭格局
 
 中國電動車市場歷經多年價格戰後，形成約 30 家核心廠商主導的「長期內捲」生態，整併速度遠低於外界預期。
 
-## 簡報三段式（更新：2026-12-11）
+## 簡報三段式（更新：2026-12-18）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-中國 11 月新能源車賣了 205 萬輛，創單月新高；但如果只看國內，新能源內銷已經連續 12 個月年減。這兩個數字怎麼同時成立？答案是出口——每 4 輛就有 1 輛出國。對業界朋友，這代表中國內需的價格戰還沒結束；對新人，看中國數字要先問：這是批發還是零售、有沒有含出口。
+中國 11 月新能源車零售滲透率 70.2%，聽起來電動車大勝。但同月整體乘用車零售年減 24%，新能源車零售自己也年減 10%。滲透率上升，是燃油車跌得更快。業界朋友要看的不是滲透率，而是總盤在縮；新人請記住：「批發」是車廠出貨，「零售」是消費者買單，兩者差很多時，就是有人在壓庫存。
 
-**一句話主題**：中國車市「出口撐總量、內銷拚存量」，純電擠壓插混，新勢力強弱分明。
+**一句話主題**：中國車市「出口撐總量、內銷拚存量」，純電擠壓插混，有新車的品牌才有量。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、總量創高，但內需冷
+#### 一、總盤在縮，批發與零售背離
 
-中汽協口徑（批發含出口）11 月新能源 205 萬輛、年增 12.5%，出口 56.2 萬輛占 27.4%（去年同期 16.5%）；新能源內銷連 12 個月年減。乘聯會 12 月 1–6 日新能源零售 17.4 萬輛、年增 10%，是今年首次轉正，但整體乘用車零售仍年減 9%，車廠以產定銷、把庫存壓力轉給經銷商。
+1–11 月新能源車批發 1,508 萬輛、年增 9%，零售 1,006 萬輛、年減 13%，差額主要靠出口吸收。12 月 1–13 日零售只年增 1%，批發卻年增 17%，乘聯會已警告經銷商庫存與現金流風險。年底衝量看起來熱，其實是車廠把車塞給經銷商。
 
-- 建議圖表：11 月四種口徑對照表（中汽協／中汽協內銷／乘聯會零售／Benchmark）｜來源：[[sources/ev-news-2026-12-11-cn-misc]]
+- 建議圖表：1–11 月 NEV 批發 vs 零售年增率對照｜來源：[[sources/ev-news-2026-12-07-cn-misc]]、[[sources/ev-news-2026-12-17-cn-misc]]
 
 #### 二、純電擠壓插混
 
-11 月純電 149.3 萬輛、年增 27.6%，插電混合 55.7 萬輛、年減 14.5%，走勢持續分化。比亞迪與吉利純電都創新高、插混雙雙年減近三成。插混熱潮退燒，對電池業者代表大電量純電電池需求上升。
+比亞迪 11 月乘用純電占新能源 65.41%（去年 50.02%），插混年減 28.15%；吉利純電首度占總銷量過半。全國 11 月純電年增 27.6%、插混年減 14.5%。插混在中國的過渡角色正在結束，押插混的產品線最先承壓。
 
-- 建議圖表：2025–2026 月度 BEV vs PHEV 銷量折線圖｜來源：[[sources/ev-news-2026-12-11-cn-misc]]、[[sources/ev-news-2026-12-02-cn-misc]]
+- 建議圖表：比亞迪、吉利純電與插混占比變化｜來源：[[sources/ev-news-2026-12-02-cn-misc]]、[[sources/ev-news-2026-12-11-cn-misc]]
 
-#### 三、新勢力強弱分明：有新品的贏
+#### 三、單一爆款退潮，降價與換代接力
 
-11 月零售龍頭比亞迪 27.4 萬輛、年減 10.7%，零跑 8.3 萬輛、年增 36.1% 升到第三；小鵬交車 60,041 輛、年增 63.5%，海外占 22.3%；蔚來現款 ET5T 只賣 988 輛、年減 69.9%。勝負關鍵是有沒有新車承接需求，以及能不能出海。
+騰勢 D9 累計 40 萬輛，但今年 1–11 月年減 32.57%；蔚來 ET5T 11 月只交 988 輛、年減 69.92%，要等 2027 年 4 月新車；比亞迪秦系列年減 57.69%。另一邊，一汽-福斯 ID. AURA L5 限時 10.99 萬元起，預訂逾 1.5 萬張，合資品牌用和小鵬共同開發的架構把價格壓到 10 萬元出頭。
 
-- 建議圖表：11 月主要車企零售量與年增率橫條圖｜來源：[[sources/ev-news-2026-12-10-cn-misc]]、[[sources/ev-news-2026-12-11-cn-misc]]
+- 建議圖表：主力車型年減幅度與新車價格帶｜來源：[[sources/ev-news-2026-12-18-cn-misc]]、[[sources/ev-news-2026-12-17-cn-misc]]
 
 ### 甜點（結尾：留下什麼）
 
-三點收成一句：中國車市的總量是出口撐的，結構是純電吃插混，勝負是新品與出海決定的。接下來盯：12 月全月零售能否延續年增（1 月上旬公布）、2027 年購置稅減半後首季內需、12-19 蔚來 NIO Day 的改款車定價。
+中國市場的三個訊號：總盤在縮、純電取代插混、舊爆款退潮。對台灣零組件廠，中國內需的量增空間有限，價格壓力只會更大；值得追的是中國車廠出海和合資品牌在中國的新平台。接下來看：2027 年 1 月上旬乘聯會 12 月全月數據、12-19 NIO Day 新 ET5T 定價、2027 年購置稅減半後 10–15 萬元區段的價格戰。
 
 **金句**：在中國，創新高的不是需求，是出口。
 
 **Q&A 預備**
-- **問：**中國電動車市場是不是已經見頂？ **答：**內需確實連月年減，但滲透率已破七成，接下來是存量替換市場；成長主要看出口。
-- **問：**為什麼不同機構的 11 月數字差這麼多？ **答：**中汽協是批發含出口、乘聯會是零售不含出口、Benchmark 是電動車銷量估計，口徑不同，引用時要寫明。
+- **問：**滲透率 70% 是不是代表中國電動化完成？ **答：**比例上接近，但總量在縮；燃油車年減近五成才把比例推上去，2027 年政策退坡後要看總盤會不會再縮。
+- **問：**外資品牌還有機會嗎？ **答：**有，但要用中國方案：福斯 ID. AURA L5 用小鵬共同開發架構、地平線晶片，價格直接對標本土品牌。
 
 **名詞速懂（給新人）**
-- **中汽協（CAAM）**：中國汽車工業協會，批發含出口口徑。
-- **乘聯會（CPCA）**：中國乘用車市場信息聯席會，零售口徑。
-- **PHEV**：插電式混合動力車，可充電也可用油。
-- **以產定銷**：依銷售預估安排生產，避免庫存堆積。
+- **批發／零售**：批發是車廠賣給經銷商，零售是經銷商賣給消費者。
+- **滲透率**：新能源車占新車銷量的比例。
+- **乘聯會**：中國乘用車市場信息聯席會，每週與每月公布乘用車數據。
 
 ## 市場結構
 - 具實質影響力廠商：約 30 家（Rhodium Group）
@@ -645,6 +644,19 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12 月全月零售（2027-01 上旬乘聯會）與經銷商庫存係數；12-19 NIO Day 新 ET5T 定價；2027-01 消費稅新制首月零售。
 
 - 參見：[[sources/ev-news-2026-12-17-cn-misc]] | [[entities/比亞迪]] | [[entities/蔚來]] | [[entities/華為]] | [[entities/乘聯會]]
+
+### 高端 MPV 承壓、合資車以 10 萬元價位反攻（2026-12）
+
+> **結論**：中國車市高價區段在換代與降價間掙扎，合資品牌則以在地化架構把價格壓到 10 萬元出頭搶主流市佔。
+
+**主因**：
+- 高端 MPV 退潮：騰勢 D9 1–11 月 63,743 輛、年減 32.57%，占騰勢比重 68.01% → 42.46%；騰勢整體年增 8.01% → 單一爆款紅利消退，品牌靠產品線擴充撐量；極氪 009 光輝改款起價反比預售價低 10 萬元。
+- 合資品牌降價：一汽-福斯 ID. AURA L5 限時 10.99 萬元起、比 T6 低 2 萬元，預訂逾 1.5 萬張；採與小鵬共同開發的 CEA 架構、地平線征程 6H 晶片 → 福斯「在中國、為中國」開始以價格直接對標小鵬 MONA M03。
+- 新勢力換代：蔚來 ET5T 11 月交車 988 輛（年減 69.92%），ES8＋ES9 占主品牌 86.16%；新 ET5T 2027-04 交車 → 車型集中度過高，2027 上半年交車量看新車接力。
+
+**觀察**：12-19 NIO Day 新 ET5T 定價；ID. AURA L5 首月交車；2027-01 購置稅減半後 10–15 萬元區段價格戰。
+
+- 參見：[[sources/ev-news-2026-12-18-cn-misc]] | [[entities/蔚來]] | [[entities/比亞迪]] | [[entities/極氪]]
 
 ## Related
 - [[entities/比亞迪]]

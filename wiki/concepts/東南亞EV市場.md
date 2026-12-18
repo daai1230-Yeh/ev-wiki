@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en]
-updated: 2026-12-17
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en]
+updated: 2026-12-18
 ---
 
 # 東南亞 EV 市場
@@ -564,6 +564,19 @@ updated: 2026-12-17
 **觀察**：泰國汰舊換新 2027-01-04 開放登記後的首季成效；比亞迪印尼出口計畫是否證實。
 
 - 參見：[[sources/ev-news-2026-12-17-cn-misc]] | [[sources/ev-news-2026-12-17-electrive-en]] | [[countries/東南亞]] | [[entities/比亞迪]]
+
+### 中國品牌泰印逾 7 成、越南不到 1 成；Kim Long 出口緬甸 600 輛電巴（2026-12）
+
+> **結論**：東南亞電動車市場被中國品牌主導，越南是唯一例外；同時越南本土商用車廠開始反向出口區域。
+
+**主因**：
+- 中國主導：泰國比亞迪約 4 成純電市佔、中國品牌逾 7 成；印尼比亞迪在地廠 9 月量產（年產 15 萬輛），中國品牌同樣逾 7 成 → 在地組裝取得東協零關稅與補貼，日系純電轉型慢讓出空間。
+- 越南例外：VinFast 逾 9 成、中國品牌不到 10%，原因是 V-GREEN 封閉充電網、約 50% 進口關稅與消費者情感；二輪則不同，雅迪前 10 月年增 53.8%、在地設廠免關稅且家用插座即可充電 → 越南四輪以充電網設門檻，二輪門檻失效。
+- 區域出口：Kim Long Motor 開始出貨緬甸 600 輛電巴，電池來自比亞迪弗迪或寧德時代 LFP（138–232 kWh）；VinFast 旗下 Green SM 12-12 進入斯德哥爾摩（全球第 10 個市場）→ 越南業者以「中國電池＋本土整車」模式出海。
+
+**觀察**：越南 EV 新車占比口徑（已登錄待核對）；河內、胡志明市 2027-07 機車排放檢測對電動二輪需求的拉抬。
+
+- 參見：[[sources/ev-news-2026-12-18-cn-misc]] | [[sources/ev-news-2026-12-18-electrive-en]] | [[entities/VinFast]] | [[entities/Kim Long Motor]] | [[countries/東南亞]]
 
 ## Related
 - [[entities/比亞迪]]

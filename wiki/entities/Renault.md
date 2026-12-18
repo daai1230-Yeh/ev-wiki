@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en]
-updated: 2026-12-17
+sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-electrive-en]
+updated: 2026-12-18
 ---
 
 # Renault（雷諾）
@@ -177,6 +177,18 @@ Renault集團與EDF明年夏季在法國推出雙向充電套裝（車＋壁掛�
 **觀察**：釜山廠是否確定生產吉利品牌車。
 
 - 參見：[[sources/ev-news-2026-12-17-electrive-en]]
+
+### Douai 廠日產 1,130 輛、Twingo NCAP 兩星（2026-12）
+
+> **結論**：Renault Douai 廠 2026 年產量逾 20 萬輛創 2006 年來新高，但新 Twingo 為壓價只配最低 ADAS、Euro NCAP 兩星。
+
+**主因**：
+- 日產 400 → 1,130 輛，單線三班 6 車型；R5 累計 20 萬輛 → 平價小車帶動法國廠滿載。
+- Renault Trucks 第二代 E-Tech T 年底投產（700 kWh+、660 km）。
+
+**觀察**：Twingo 銷量是否受評等影響。
+
+- 參見：[[sources/ev-news-2026-12-18-electrive-en]]
 
 ## Related
 - [[entities/Volkswagen]]

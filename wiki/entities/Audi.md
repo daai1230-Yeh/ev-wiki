@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-10-29-electrive-en, ev-news-2026-12-09-electrive-en, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc]
-updated: 2026-12-11
+sources: [ev-news-2026-10-29-electrive-en, ev-news-2026-12-09-electrive-en, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-18-insideevs]
+updated: 2026-12-18
 ---
 
 # Audi（奧迪）
@@ -52,3 +52,14 @@ updated: 2026-12-11
 **觀察**：法律審查結果與 Zwickau 後續車型。
 
 - 參見：[[sources/ev-news-2026-12-11-electrive-en]] | [[sources/ev-news-2026-12-11-cn-misc]] | [[Volkswagen]]
+
+### Scout 南卡廠生產 Audi 越野 SUV（2026-12）
+
+> **結論**：Audi 將在 Scout Blythewood 廠生產美國專屬越野 SUV（追加 8 億美元、約 2030 年），並核准喬治亞州年產 20 萬輛首座美國廠。
+
+**主因**：
+- 共用 Scout 大樑式平台（純電／增程）→ 以在地生產規避美國關稅。
+
+**觀察**：動力形式與車名公布。
+
+- 參見：[[sources/ev-news-2026-12-18-insideevs]] | [[entities/Scout Motors]]
