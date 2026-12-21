@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-15-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc]
-updated: 2026-12-18
+sources: [china-ev-market-consolidation, chery-qq3-vs-byd-seagull, china-ev-market-q1-2026, mercedes-benz-china-q1-2026, china-nev-april-involution-2026, china-nev-april-2026, xpeng-physical-ai-pivot-2026, ev-news-digest-jun1-10-2026, china-ev-market-slowdown-jun2026, xiaomi-su7-2026-update, byd-great-han-2026, ev-news-2026-09-21-digitimes, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-23-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-24-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes-2, ev-news-2026-10-19-electrive-en, ev-news-2026-10-20-electrive-en, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-02-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-09-cn-misc, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-15-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc, ev-news-2026-12-21-cn-misc]
+updated: 2026-12-21
 ---
 
 # 中國 EV 市場競爭格局
@@ -657,6 +657,19 @@ DIGITIMES Research：2026上半全球電動車約980萬輛（年增2%），前15
 **觀察**：12-19 NIO Day 新 ET5T 定價；ID. AURA L5 首月交車；2027-01 購置稅減半後 10–15 萬元區段價格戰。
 
 - 參見：[[sources/ev-news-2026-12-18-cn-misc]] | [[entities/蔚來]] | [[entities/比亞迪]] | [[entities/極氪]]
+
+### 蔚來 ET5T 換代、尊界召回 25,321 輛（2026-12）
+
+> **結論**：高端純電市場出現位移機會——華為系尊界因煞車踏板支架缺陷召回 25,321 輛、三部門聯合調查，德銀認為蔚來等全棧自研品牌可趁勢搶單；蔚來同步以 27.88 萬元起的全新 ET5T 補上產品空窗。
+
+**主因**：
+- 尊界召回：S800／V800／V680 共 25,321 輛，工信部、網信辦、市場監管總局查明支架改用既有平台設計卻未完整驗證 → 華為在鴻蒙智行負責平台工程與品質驗證，信譽外溢至問界、智界、享界、尚界的風險升高。
+- 蔚來換代：新 ET5T 降價 6.44%、BaaS 17.08 萬元起；舊款 11 月 988 輛（2025-11 為 3,205 輛）→ 2027-04 交車前仍是空窗。
+- 滲透率天花板：李斌引 11 月 NEV 滲透率 72.6%、純電占 52.4%，預估 2027 年 NEV 滲透率 80% → 中國內需的成長空間已轉為「純電替代插混」與「品牌間搶占」，而非總量擴張。
+
+**觀察**：鴻蒙智行 12 月與 2027-01 交付是否受召回拖累；蔚來全新 ES6（2027 年）與 ET5T 4 月交付。
+
+- 參見：[[sources/ev-news-2026-12-21-cn-misc]]
 
 ## Related
 - [[entities/比亞迪]]

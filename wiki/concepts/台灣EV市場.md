@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes]
-updated: 2026-12-18
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc]
+updated: 2026-12-21
 ---
 
 # 台灣 EV 市場
@@ -281,6 +281,20 @@ Gogoro 1–11 月 30,530 輛、年增近 20%，今年投入 10 億元、新增 1
 **觀察**：Gogoro 12 月掛牌與全年總量；XP60 交車量；GoStation Q 試點結果。
 
 - 參見：[[sources/ev-news-2026-12-18-digitimes]] | [[entities/Gogoro]] | [[countries/台灣]]
+
+### 1–11 月純電掛牌逾 3.8 萬輛、油電＋純電占新車 48%（2026-12）
+
+> **結論**：台灣 1–11 月純電掛牌逾 3.8 萬輛，Tesla 19,331 輛約占一半、Foxtron 4,772 輛居次；裕隆集團統計前三季油電與純電合計占新車 48%，電動化主力仍是油電。
+
+**主因**：
+- Tesla 年底失速：1–10 月 Tesla 累計 18,648 輛，到 1–11 月 19,331 輛，11 月僅約 683 輛 → 台灣純電市場仍高度依賴 Tesla 船期，空窗月由國產品牌補位。
+- Foxtron 站穩第二：4,772 輛、約占純電 12.5%（以 3.8 萬輛計）；鴻華先進 2026-04 完成收購納智捷，並以三菱 ASX VR-e 出口澳紐 → 國產純電從內銷走向代工出口。
+- 油電成長：裕隆統計前三季油電年增 24%、純電年增 47%，兩者合計占新車 48%；國產 CR-V e:HEV（129.9 萬元）、Territory 油電（122.9 萬元）加入 → 無家充族群優先選油電。
+- 政策變數：台美協定美製車零關稅（17.5%→0）因美方法源問題延至 2027 年，須送立法院審查。
+
+**觀察**：12 月 Tesla 到港量與全年純電是否破 4 萬輛；2027 年購車補助大砍後首季掛牌；美製車零關稅送審時程。
+
+- 參見：[[sources/ev-news-2026-12-21-cn-misc]]
 
 ## Related
 - [[entities/Tesla]]

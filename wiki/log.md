@@ -3226,3 +3226,20 @@ Pages 375 → 406，Sources 315 → 346
 - [[countries/德國]]：市場點補保有量 4.1%；「產業」補 Ford 1 萬歐元價差與 IG Metall 罷工
 - [[countries/美國]]：「政策」改參院修正版 25%／20%；「市場：價格平價提前」→「平價 EV 退場、成本上升」；「產業」補 Scout/Audi
 - [[countries/韓國]]：坡道換首爾無人 L4＋SOH 調查；「政策」補自駕修正法與 SOH 數據規範；市場點改用品牌銷量
+
+## [2026-12-21] ingest | EV News 2026-12-19~21 electrive＋CnEVPost＋中文綜合＋Digitimes（14篇原文，3個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-12-21-electrive-en]], [[sources/ev-news-2026-12-21-cn-misc]], [[sources/ev-news-2026-12-21-digitimes]]
+- Raw assets: 14 篇（raw/assets/2026-12-19-*～2026-12-21-*；清單見 tools/ingest/out/new.json）
+- Pages updated: [[concepts/中國EV市場競爭格局]], [[concepts/台灣EV市場]], [[concepts/充電基礎建設]], [[concepts/電動商用車]], [[concepts/印度EV市場]], [[concepts/電池技術路線]], [[concepts/人形機器人]], [[entities/蔚來]], [[entities/比亞迪]], [[entities/通用汽車]], [[entities/鴻海]], [[entities/三星SDI]], [[entities/華德動能]]（補年產能 1,700 輛）
+- Countries updated: [[countries/台灣]], [[countries/韓國]], [[countries/澳洲]]
+- New pages created: [[entities/JLR]]（9 個來源頁）, [[entities/江淮汽車]]（10）
+- Key additions: 蔚來全新 ET5T 27.88 萬元起（年式降 6.44%）、BaaS 17.08 萬元、德銀估年銷 8 萬輛；尊界召回 25,321 輛；鈦 7 累計 343,362 輛、Ti 7 澳洲 2027-02 上市遭 JLR 提告；台灣 1–11 月純電逾 3.8 萬輛（Tesla 19,331、Foxtron 4,772）；韓國 Model Y 1–11 月 90,497 輛超越 Sorento、72.3% 首想 Tesla；GM Energy Pass 涵蓋率逼近 70%；鴻海半固態逾 300 Wh/kg；三星 SDI 50U 60 A；歐印 FTA「長期扎根」條款
+- 同一事件：Nissan Leaf 漲價（見 12-18 electrive；本篇 29,900 美元判定為筆誤）；蔚來 ET5T（前情 12-18 cn-misc）；歐印 FTA（見 12-18 electrive）；華德動能鏡週刊專訪（見 12-17 cn-misc）
+- 性質註記：onsemi 產能轉向 AI 為 TechNews AI 生成稿，僅建檔；德銀 ET5T 為券商觀點；壹蘋十大新聞、Digitimes 2026 回顧為綜合整理稿；鴻海、華德為企業專訪
+- 待核對（新增2）：2026 全球 EV 成長率與滲透率口徑（BMI 1–10 月年增 5% vs 工研院含 HEV 年增 11.9%）；歐印 FTA 簽署日（12-16 vs 12-17）
+- 備註：dedupe 86 篇重複未 ingest；被覆寫的舊 raw 檔未 stage；週一，不執行每週卡片刷新
+- 坡道: 韓國今年賣最多的車可能不是韓國車。Tesla Model Y 1–11 月在韓國賣出 90,497 輛，比 Kia Sorento 多 1,901 輛；OpenSurvey 調查 1,500 人，72.3% 想到電動車先想到 Tesla，現代只有 14.7%。本土車廠在自家市場輸掉的不只是銷量，還有品牌印象。
+- 發現: 蔚來 12-19 推出全新 ET5T，含電池 27.88 萬元人民幣起，比 2026 年式便宜 6.44%，租電版 17.08 萬元起，2027 年 4 月交車。舊款 11 月只交 988 輛，2025 年同月是 3,205 輛，主品牌 86% 交付靠 ES8／ES9。德銀估新車年銷 8 萬輛；新車和旗艦共用晶片、感測器與底盤，目標單車毛利率逾 20%。同一時間華為系尊界召回 25,321 輛，高端市場出現空檔。
+- 發現: 比亞迪鈦 7（海外名 Ti 7）上市 15 個月累計 343,362 輛，11 月 33,906 輛、年增約 41%。JLR 指它抄 Defender：歐盟已臨時禁售，英國雙方互告，12-18 又在澳洲提告；比亞迪照樣訂 2027 年 2 月中在澳洲上市。中國車出海除了關稅，還要過外觀設計智財這一關。
+- 發現: 台灣 1–11 月純電掛牌逾 3.8 萬輛，Tesla 19,331 輛約占一半，但 11 月只掛約 683 輛；Foxtron 4,772 輛居次。裕隆統計前三季油電年增 24%、純電年增 47%，兩者合計占新車 48%。台灣電動化的量主要來自油電，純電排名仍看 Tesla 船期。
+- 甜點: 台廠今天的訊號在電池。鴻海半固態電池已逾 300 Wh/kg，高於量產三元鋰的 260–280 Wh/kg，2027 年要把技術、製程與驗證備齊，但還沒有公布車用客戶；三星 SDI 則把放電 60 A 的 50U 電芯推向人形機器人，電池廠開始為機器人另開規格。接下來追：CES 2027 三星機器人電池規格、鴻海首位電芯客戶、蔚來 ET5T 3 月鎖單、澳洲法院是否在 2 月前審理 Ti 7 禁制令。

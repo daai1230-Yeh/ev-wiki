@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes]
-updated: 2026-12-04
+sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes, ev-news-2026-12-21-digitimes]
+updated: 2026-12-21
 ---
 
 # 三星 SDI（Samsung SDI）
@@ -227,6 +227,18 @@ Mercedes今年4月與三星SDI簽首份長期電池供應合約，並同步引�
 **觀察**：LFP BBU 客戶名單；小型電池 4Q 稼動率。
 
 - 參見：[[sources/ev-news-2026-12-03-digitimes]]
+
+### 傳供三星人形機器人 50S／50U 圓筒電芯（2026-12）
+
+> **結論**：韓媒稱三星 SDI 將為 CES 2027 亮相的三星人形機器人供應 2170 電芯，初期 50S，2027 下半年導入放電 60 A 的 50U。
+
+**主因**：
+- 規格：50U 較 50S 放電電流 +33%（45→60 A），91% 鎳 NCA＋矽碳負極、約 250 Wh/kg；2026 年量產但良率未達標 → 能否穩定供貨仍有疑問。
+- 市場：雙電池組約 1.4–1.6 kWh，三星 2027 年在龜尾、光州據點實證 → 機器人成為 EV、ESS、電動工具之外的第四個應用。
+
+**觀察**：CES 2027 官方公布的電池配置；50U 良率改善。
+
+- 參見：[[sources/ev-news-2026-12-21-digitimes]]
 
 ## Related
 - [[entities/LGES]]

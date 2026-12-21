@@ -1,12 +1,15 @@
 # Wiki Index
 
-Last updated: 2026-12-18 | Pages: 628 | Sources: 711
+Last updated: 2026-12-21 | Pages: 633 | Sources: 714
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-21-cn-misc]] — CnEVPost 3篇＋中文5篇：蔚來全新ET5T 27.88萬元起（年式降6.44%）、德銀估年銷8萬輛；尊界召回25,321輛；比亞迪Ti 7 2027-02澳洲上市遭JLR提告、鈦7累計343,362輛；台灣1–11月純電逾3.8萬輛（Tesla 19,331、Foxtron 4,772）；韓國72.3%首想Tesla、Model Y 1–11月90,497輛；歐印FTA「長期扎根」條款；華德專訪（同一事件）；onsemi（AI稿）。(2026-12-21)
+- [[sources/ev-news-2026-12-21-digitimes]] — Digitimes 3篇：BMI 1–10月全球BEV＋PHEV 1,750萬輛、年增5%（中國年減11%），2027滲透率可望破30%；鴻海半固態逾300 Wh/kg、膠態電池2027備量產；三星SDI 50S／50U供三星人形機器人。(2026-12-21)
+- [[sources/ev-news-2026-12-21-electrive-en]] — electrive 3篇：Equipmake×Hillcrest 800V ZVS逆變器（99.7%、原型2027年中）；GM Energy Pass納入Red E約900座快充、涵蓋率逼近70%；Leaf入門版取消（同一事件）。(2026-12-21)
 - [[sources/ev-news-2026-12-18-electrive-en]] — electrive 16篇：ACEA 2025年歐盟小客車保有量純電2.9%（巴士4.4%、荷蘭28.6%）；歐印FTA簽署（EV第五年起配額2萬→9萬輛、CIF≥2萬歐元）；Renault Douai日產1,130輛、Twingo NCAP兩星；Voltera 86 MW車隊樞紐；現代納入Supercharger；Janus澳洲1,030 km換電走廊；寧德時代固態專利500 Wh/kg；Kim Long緬甸600輛電巴；美參院禁令補充。(2026-12-18)
 - [[sources/ev-news-2026-12-18-cn-misc]] — CnEVPost 9篇＋中文9篇：騰勢D9累計40萬輛但1–11月年減32.57%；ID. AURA L5 10.99萬元起、訂單逾1.5萬；極氪009光輝900V；蔚來ET5T換代（11月988輛）；吉利出口101萬輛、洽談共用Volvo根特廠；寧德時代持峰飛30.40%；中國品牌西歐市佔12.9%；東南亞中國品牌逾7成vs越南不到10%（越南占比口徑待核對）；首爾無人L4計程車。(2026-12-18)
 - [[sources/ev-news-2026-12-18-digitimes]] — Digitimes 7篇：鴻海×波蘭EMP Auto（32.6%、6億歐元、2029年底首車）；Gogoro 1–11月30,530輛年增近20%、GoStation Q試點；庫得XP60電動物流車（momo採用）；第一化成冷卻模組、EMB導入豐田；勤崴自駕營收年增133.2%；南韓電池SOH可信度；Kakao自駕貨車。(2026-12-18)
@@ -821,10 +824,12 @@ Last updated: 2026-12-18 | Pages: 628 | Sources: 711
 - [[entities/Ebusco]] — 荷蘭電動巴士製造商，OED轉型、國軒為策略股東；2026年交車量崩跌、持續經營危機。
 - [[entities/Renault]] — 法國最大車廠，RNM Alliance，R4/R5 Gen2 2026 年底，LFP 路線圖已列入。
 - [[entities/日産]] — 日本第三大車廠，固態電池 23 層驗證 FY2028 量產，Honda/Nissan SDV ECU 合作 2029。
+- [[entities/JLR]] — 塔塔旗下捷豹路虎；純電Defender延至2030年代初，在歐盟、英國、澳洲三地以Defender設計權對比亞迪Ti 7提告。
 
 ### 電動商用車
 - [[entities/鈴木]] — 日本小型車廠，2026年度上半年全球182萬輛居日本第二（印度約六成）；Ignis純電2027夏登歐、2029年日本自製LFP。
 - [[entities/華為]] — 引望（乾崑ADS、星馳L2）智駕平台，搭載車輛逾200萬輛、合作26品牌62款車。
+- [[entities/江淮汽車]] — 華為尊界代工方、福斯合資上汽安徽；尊界2026-12召回25,321輛，並代工瑪莎拉蒂中國車款（2028）。
 - [[entities/鴻海]] — 台灣製造巨頭，與三菱FUSO合作電動巴士，目標外銷東南亞；Cavira 乘用車 2026 年上市。
 - [[entities/三菱FUSO]] — 日本商用車廠，與鴻海各 50% 合資開發電動大巴。
 
