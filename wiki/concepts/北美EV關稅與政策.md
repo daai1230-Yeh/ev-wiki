@@ -1,20 +1,20 @@
 ---
 tags: [concept]
-sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, ev-news-2026-12-08-digitimes, ev-news-2026-12-10-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-digitimes]
-updated: 2026-12-17
+sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, ev-news-2026-12-08-digitimes, ev-news-2026-12-10-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-digitimes, ev-news-2026-12-22-cn-misc]
+updated: 2026-12-22
 ---
 
 # 北美 EV 關稅與政策
 
 北美 EV 市場的關稅政策因美國、加拿大、中國三方貿易摩擦而複雜化，直接影響車廠供應鏈決策、定價策略及本地化投資意願。
 
-## 簡報三段式（更新：2026-12-11）
+## 簡報三段式（更新：2026-12-22）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-過去兩年，北美對中國電動車的爭論是「關稅要課多少」；12 月 9 日美國眾院通過的法案，把問題換成了「你的股東是誰」。同一時間，加拿大卻打開門，讓每年 4.9 萬輛中國電動車用 6.1% 稅率進口。對業界朋友，北美兩國對中國車的政策正式分岔；對新人，記住：管制的對象從「產品」擴大到「股權與控制權」。
+過去兩年，北美對中國電動車的爭論是「關稅要課多少」；12 月 17 日完成美國國會程序的法案，把問題換成了「你的股東是誰」。同一時間，加拿大卻打開門，讓每年 4.9 萬輛中國電動車用 6.1% 稅率進口。對業界朋友，北美兩國對中國車的政策正式分岔；對新人，記住：管制的對象從「產品」擴大到「股權與控制權」。
 
 **一句話主題**：北美 EV 政策從「課多少稅」轉成「誰可以進來」，而美加正在走向兩條路。
 
@@ -22,9 +22,9 @@ updated: 2026-12-17
 
 #### 一、美國：門檻寫進股權
 
-《Connected Vehicle Security Act of 2026》（H.R. 8730）眾院口頭表決通過：整車與設計企業外資關聯持股 2029 年底前超過 20%、2030 年起超過 15% 即受規範，軟體與聯網硬體供應商門檻 25%，效力可延至 2042 年，範圍含重型商用車。賓士（北汽 9.98%＋李書福 9.69%）落在 15% 到 20% 之間。仍需參議院通過。
+《Connected Vehicle Security Act of 2026》（H.R. 8730）參院 12 月 16 日無異議通過修正版，眾院隔天以 405 比 7 同意，現在只等總統簽署。受關注國家持股門檻是 2029 年底前 25%、2030 年起 20%，效力至少到 2042 年。賓士的中資合計 19.67%（北汽 9.98%＋李書福 9.69%），剛好在門檻下。
 
-- 建議圖表：持股門檻與受影響企業對照｜來源：[[sources/ev-news-2026-12-11-electrive-en]]、[[sources/ev-news-2026-12-11-cn-misc]]、[[sources/ev-news-2026-12-10-digitimes]]
+- 建議圖表：持股門檻與受影響企業對照｜來源：[[sources/ev-news-2026-12-11-electrive-en]]、[[sources/ev-news-2026-12-11-cn-misc]]、[[sources/ev-news-2026-12-10-digitimes]]、[[sources/ev-news-2026-12-22-cn-misc]]
 
 #### 二、技術授權也被點名
 
@@ -40,12 +40,12 @@ updated: 2026-12-17
 
 ### 甜點（結尾：留下什麼）
 
-三點收成一句：北美的對中政策已從貿易工具升級成國安與股權工具，而且美加分道。對台灣，去中化供應鏈的認證需求會上升，車用電子、通訊模組、資安業者有替代機會，但要能證明可追溯。接下來盯參議院審議與門檻調整、商務部「實質控制」細則、加拿大 2027 年配額首批分配。
+三點收成一句：北美的對中政策已從貿易工具升級成國安與股權工具，而且美加分道。對台灣，去中化供應鏈的認證需求會上升，車用電子、通訊模組、資安業者有替代機會，但要能證明可追溯。接下來盯總統是否簽署、商務部「實質控制」細則、加拿大 2027 年配額首批分配。
 
 **金句**：在北美，關稅決定價格，股權決定資格。
 
 **Q&A 預備**
-- **問：**法案會不會在參議院卡關？ **答：**眾院以口頭表決、跨黨派通過，政治支持度高；但參議院版本與白宮態度仍未定，門檻數字可能調整。
+- **問：**法案還有變數嗎？ **答：**參眾兩院都已通過同一版本，剩下總統簽署；川普過去對中國車廠赴美設廠態度開放，所以簽署前不宜當成已生效。
 - **問：**加拿大開放中國車，會不會影響美加貿易？ **答：**這是 USMCA 檢討的潛在爭點；美國法案對實質控制的認定，已經讓加拿大製中國車難以進入美國。
 
 **名詞速懂（給新人）**
@@ -408,6 +408,19 @@ Polestar自6月遭商務部聯網車規定禁售（申請豁免遭拒，Volvo獲
 **觀察**：眾院對參院修正版的表決與川普是否簽署（2026 年底前）；中國商務部是否對 GM 等在華合資出手；Volvo（已獲授權）與 Polestar（6 月遭拒）待遇差異是否寫進施行細則。
 
 - 參見：[[sources/ev-news-2026-12-17-cn-misc]] | [[sources/ev-news-2026-12-17-insideevs]] | [[sources/ev-news-2026-12-17-digitimes]] | [[entities/比亞迪]] | [[entities/通用汽車]] | [[entities/賓士]] | [[countries/美國]]
+
+### 中國車禁令過兩院，只待川普簽署（2026-12）
+
+> **結論**：美國眾院 12-17 同意參院修正版，《2026 年聯網車輛安全法》完成國會程序，中國車至少到 2042 年無法在美進口、銷售或生產。
+
+**主因**：
+- 程序：參院 12-16 無異議通過修正版，眾院 12-17 以 405:7 同意 → 前批「待眾院再表決」已解除，只剩總統簽署（外部查證見來源頁）。
+- 門檻：中資持股 2029 年底前 25%、2030 年起 20%，較原眾院版各高 5 個百分點 → 賓士 19.67% 過關，但距 2030 年門檻僅 0.33 個百分點，且控制權認定不只看持股。
+- 範圍：在美生產同樣禁止，效期 15 年、可每次延 5 年 → 中國車廠以美國設廠繞道的路被堵住；川普曾對中國車廠赴美設廠持開放態度，是最後變數。
+
+**觀察**：川普是否簽署；商務部對「實質控制」與豁免的細則。
+
+- 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[countries/美國]]
 
 ## Related
 - [[concepts/美國EV市場與政策]]

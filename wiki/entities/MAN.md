@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-07-electrive-en]
-updated: 2026-12-07
+sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-07-electrive-en, ev-news-2026-12-22-electrive-en]
+updated: 2026-12-22
 ---
 
 # MAN Truck & Bus
@@ -64,6 +64,18 @@ updated: 2026-12-07
 **觀察**：eTGX 新世代交車與德國補助新輪次。
 
 - 參見：[[sources/ev-news-2026-12-07-electrive-en]]
+
+### MAN2030+：德國投資 10 億歐元、就業保障至 2035（2026-12）
+
+> **結論**：MAN 與 IG Metall 達成協議，以 10 億歐元投資和就業保障換取 8.5 億歐元降本。
+
+**主因**：
+- 投資：約 8 億歐元用於廠區擴建與改造 → 未揭露各廠與電動車分配，無法判斷電動化比重。
+- 服務網：另約 7 億歐元用於歐洲銷售與服務，三分之一投入電動化與數位化 → 延續前三季電動占比 1.96% 仍先建服務網的策略。
+
+**觀察**：2027 年各廠投資分配公布。
+
+- 參見：[[sources/ev-news-2026-12-22-electrive-en]]
 
 ## Related
 - [[concepts/電動巴士市場]]

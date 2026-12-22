@@ -1,14 +1,14 @@
 ---
 tags: [concept]
-sources: [stellantis-leapmotor-canada-rejected, xiaomi-ev-europe-2027, foxconn-mitsubishi-fuso-electric-bus, xpeng-mexico-launch, byd-denza-europe-debut, china-autonomous-driving-overseas, stellantis-opel-leapmotor-suv, thailand-ev-market-2026, china-ev-export-record-march-2026, byd-malaysia-factory-negotiation, europe-robotaxi-verne-ponyai, byd-april-exports-q1-2026, leapmotor-t03-germany-2026, malaysia-cbv-ev-regulation-2026, china-ev-europe-challenges-2026, china-nev-april-2026, china-evs-canada-chery-geely-2026, jpmorgan-china-ev-europe-2028, china-nev-april-involution-2026, geely-thailand-pickup-2026, byd-korea-10k-record-2026, china-ev-us-market-2026, osaka-expo-chinese-ebus-defect-2026, global-ev-demand-may2026, stellantis-china-ev-europe-factories-2026, xpeng-vw-europe-factory-2026, china-k-car-micro-ev-concept-2026, china-ev-europe-factory-takeover-2026, mg-saic-spain-factory-2026, nissan-chery-sunderland-deal-2026, tata-chery-avinya-platform-2026, byd-dod-military-list-2026, australia-china-ev-milestone-2026, byd-hungary-labour-report-2026, ev-news-digest-jun1-10-2026, byd-flash-charging-europe-2026, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-14-16-electrive, ev-news-2026-07-17-20-digitimes, ev-news-2026-07-21-22-digitimes, ev-news-2026-08-07-digitimes, ev-news-2026-08-06-07-cn-misc, ev-news-2026-09-04-electrive-en, ev-news-2026-09-04-digitimes, ev-news-2026-09-09-digitimes, ev-news-2026-09-09-electrive-en, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digest, ev-news-2026-09-16-digitimes, ev-news-2026-09-17-electrive-en, ev-news-2026-09-18-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-21-digitimes, ev-news-2026-09-23-electrive-en, ev-news-2026-09-24-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-26-electrive-en, ev-news-2026-09-25-digest, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-06-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-12-digitimes, ev-news-2026-10-10-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-15-digest, ev-news-2026-10-15-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-digitimes, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-digitimes, ev-news-2026-11-11b-electrive-en, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-digitimes, ev-news-2026-11-24-cn-misc, ev-news-2026-11-24b-electrive-en, ev-news-2026-11-25-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, cier-2026-05-14-netzero-policy, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-02-cn-misc, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-09-cn-misc, ev-news-2026-12-09-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-digitimes, ev-news-2026-12-11-insideevs, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-15-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en]
-updated: 2026-12-18
+sources: [stellantis-leapmotor-canada-rejected, xiaomi-ev-europe-2027, foxconn-mitsubishi-fuso-electric-bus, xpeng-mexico-launch, byd-denza-europe-debut, china-autonomous-driving-overseas, stellantis-opel-leapmotor-suv, thailand-ev-market-2026, china-ev-export-record-march-2026, byd-malaysia-factory-negotiation, europe-robotaxi-verne-ponyai, byd-april-exports-q1-2026, leapmotor-t03-germany-2026, malaysia-cbv-ev-regulation-2026, china-ev-europe-challenges-2026, china-nev-april-2026, china-evs-canada-chery-geely-2026, jpmorgan-china-ev-europe-2028, china-nev-april-involution-2026, geely-thailand-pickup-2026, byd-korea-10k-record-2026, china-ev-us-market-2026, osaka-expo-chinese-ebus-defect-2026, global-ev-demand-may2026, stellantis-china-ev-europe-factories-2026, xpeng-vw-europe-factory-2026, china-k-car-micro-ev-concept-2026, china-ev-europe-factory-takeover-2026, mg-saic-spain-factory-2026, nissan-chery-sunderland-deal-2026, tata-chery-avinya-platform-2026, byd-dod-military-list-2026, australia-china-ev-milestone-2026, byd-hungary-labour-report-2026, ev-news-digest-jun1-10-2026, byd-flash-charging-europe-2026, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-14-16-electrive, ev-news-2026-07-17-20-digitimes, ev-news-2026-07-21-22-digitimes, ev-news-2026-08-07-digitimes, ev-news-2026-08-06-07-cn-misc, ev-news-2026-09-04-electrive-en, ev-news-2026-09-04-digitimes, ev-news-2026-09-09-digitimes, ev-news-2026-09-09-electrive-en, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digest, ev-news-2026-09-16-digitimes, ev-news-2026-09-17-electrive-en, ev-news-2026-09-18-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-18-digitimes, ev-news-2026-09-20-digest, ev-news-2026-09-21-digitimes, ev-news-2026-09-23-electrive-en, ev-news-2026-09-24-digitimes, ev-news-2026-09-24-digest, ev-news-2026-09-26-electrive-en, ev-news-2026-09-25-digest, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-06-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-12-digest, ev-news-2026-10-12-digitimes, ev-news-2026-10-10-electrive-en, ev-news-2026-10-09-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-15-digest, ev-news-2026-10-15-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-digest, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-digitimes, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-digitimes, ev-news-2026-11-11b-electrive-en, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-digitimes, ev-news-2026-11-24-cn-misc, ev-news-2026-11-24b-electrive-en, ev-news-2026-11-25-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-11-29-cn-misc, cier-2026-05-14-netzero-policy, ev-news-2026-12-01-cn-misc, ev-news-2026-12-01-digitimes, ev-news-2026-12-02-cn-misc, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-03-cn-misc, ev-news-2026-12-03-digitimes, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-09-cn-misc, ev-news-2026-12-09-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-digitimes, ev-news-2026-12-11-insideevs, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-15-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-22-research, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-electrive-en]
+updated: 2026-12-22
 ---
 
 # 中國 EV 出海策略
 
 中國電動車廠以不同路徑進入海外市場，面對關稅壁壘、本地化壓力與品牌認知等挑戰。
 
-## 簡報三段式（更新：2026-12-18）
+## 簡報三段式（更新：2026-12-22）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
@@ -34,13 +34,13 @@ updated: 2026-12-18
 
 #### 三、壁壘：北美關門、歐洲用智財與合規設限
 
-門正在一扇扇關上。墨西哥把 20 萬輛產能的 Compass 廠賣給 VinFast，而不是比亞迪或吉利；海牙法院禁止比亞迪豹 7 在歐盟生產和銷售；匈牙利新政府要求比亞迪嚴守環保與勞動法規，違規可罰最高 50 億福林。美國參院通過的中國車禁令則把中資持股門檻寫進法律。出海的成本，正從運費轉成合規與法律費用。
+門正在一扇扇關上。墨西哥把 20 萬輛產能的 Compass 廠賣給 VinFast，而不是比亞迪或吉利；海牙法院禁止比亞迪豹 7 在歐盟生產和銷售；匈牙利新政府要求比亞迪嚴守環保與勞動法規，違規可罰最高 50 億福林。美國兩院通過的中國車禁令則把中資持股門檻寫進法律。出海的成本，正從運費轉成合規與法律費用。
 
 - 建議圖表：中國車出海壁壘時間軸（歐盟混動配額、豹 7 判決、墨西哥廠標售、美參院禁令）｜來源：[[sources/ev-news-2026-12-01-cn-misc]]、[[sources/ev-news-2026-12-17-cn-misc]]、[[sources/ev-news-2026-12-07b-digitimes]]
 
 ### 甜點（結尾：留下什麼）
 
-三件事放在一起看：中國車廠在海外的量還在長，進入方式從賣車變成借廠，而東道國的門檻從關稅升級成持股、智財和合規。對台灣廠商來說，中國車廠在歐洲在地化，代表當地供應鏈要重新選商；但美國的持股規則也提醒我們，和中資合作的結構要先算清楚。接下來盯三個時間點：吉利與 Volvo 是否簽約、眾院對參院版禁令的表決、比亞迪漢巴赫 2027 年第一季能否成交。
+三件事放在一起看：中國車廠在海外的量還在長，進入方式從賣車變成借廠，而東道國的門檻從關稅升級成持股、智財和合規。對台灣廠商來說，中國車廠在歐洲在地化，代表當地供應鏈要重新選商；但美國的持股規則也提醒我們，和中資合作的結構要先算清楚。接下來盯三個時間點：吉利與 Volvo 是否簽約、川普是否簽署中國車禁令、比亞迪漢巴赫 2027 年第一季能否成交。
 
 **金句**：中國車不再只是被出口，而是被授權、被組裝、被換上別人的名字。
 
@@ -989,6 +989,19 @@ MG Motor（上汽 SAIC 旗下）在西班牙加利西亞建設歐盟首座中國
 **觀察**：吉利×Volvo 是否簽約；美國參院中國車禁令（持股 >25%／>20%）在眾院表決結果。
 
 - 參見：[[sources/ev-news-2026-12-18-cn-misc]] | [[sources/ev-news-2026-12-18-electrive-en]] | [[entities/吉利汽車]] | [[entities/比亞迪]]
+
+### 墨西哥 84% 中國製、比亞迪份額被吉利分食；日本受阻通路（2026-12）
+
+> **結論**：中國車在墨西哥與日本呈現兩種結果：墨西哥 EV 有 84% 中國製，競爭變成中國品牌互搶；日本則卡在通路與補助。
+
+**主因**：
+- 墨西哥：H1 EV 66,597 輛、年增 39%、滲透率 8.3%，PHEV 年增 83%、BEV 持平 → 成長來自插混；比亞迪 BEV 份額 56%→40%，吉利升至 19%。
+- 日本：Racco 訂單達成率不到 25% → 右駕輕型車規格到位仍不足以打開市場。
+- 新路徑：奇瑞×JLR 的 Freelander 8 首站選中東，中國上市近兩個月只交 1,680 輛 → 用西方品牌名出海，先避開歐洲關稅。
+
+**觀察**：Freelander 2027-01 中東訂單；墨西哥關稅。
+
+- 參見：[[sources/ev-news-2026-12-22-research]] | [[sources/ev-news-2026-12-22-cn-misc]] | [[sources/ev-news-2026-12-22-electrive-en]] | [[entities/奇瑞]] | [[entities/比亞迪]]
 
 ## Related
 - [[entities/比亞迪]]

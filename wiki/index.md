@@ -1,12 +1,18 @@
 # Wiki Index
 
-Last updated: 2026-12-21 | Pages: 633 | Sources: 714
+Last updated: 2026-12-22 | Pages: 644 | Sources: 720
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-22-cn-misc]] — CnEVPost 9篇＋中文5篇：鴻海Model A+印度遭臨時禁制（2027-01-12再審）、子公司入股阿爾特5%；桃園電動公車273輛占35%；美國中國車禁令過兩院待簽署；泰國電動機車補助9家表態含光陽；小鵬傳分拆圖靈晶片；極氪001 11月年減73.39%；ES9將達5萬輛；Freelander 8運往中東；Aiva ME7預售。(2026-12-22)
+- [[sources/ev-news-2026-12-22-digitimes]] — Digitimes 1篇：立凱電談LFP角力，台南廠2027上半年量產、10萬噸前驅體轉交韓廠加工、2028年補7.5萬噸缺口。(2026-12-22)
+- [[sources/ev-news-2026-12-22-electrive-en]] — electrive 13篇：歐盟2035案表決延至2027；丹麥純電77.7萬輛提前達標；比亞迪Racco日本訂單2,476張；蔚來補能1萬座；Posco Future M負極4,209億韓元；Renault×Tohmo集合住宅V2G；MAN德國投資10億歐元；河內57輛電巴。(2026-12-22)
+- [[sources/ev-news-2026-12-22-insideevs]] — InsideEVs 3篇：Slate皮卡Warsaw廠投產（24,950美元）；Ionna達2,000口、240站；事故Polestar 2維修個案。(2026-12-22)
+- [[sources/ev-news-2026-12-22-sustainablebus]] — Sustainable Bus 2篇：漢堡ahoi自駕接駁因eVersum無法交車終止；Kinetic奧克蘭場站自動架空充電36輛。(2026-12-22)
+- [[sources/ev-news-2026-12-22-research]] — 智庫9篇：ICCT上半年全球零排放卡巴逾29萬輛（中國87%、歐盟超越美國）、2025歐盟市場手冊、墨西哥EV占8.3%；T&E議會CO2表決與TCA聯名信；IEA換車延後；Benchmark英國中國製占36%（摘要）。(2026-12-22)
 - [[sources/ev-news-2026-12-21-cn-misc]] — CnEVPost 3篇＋中文5篇：蔚來全新ET5T 27.88萬元起（年式降6.44%）、德銀估年銷8萬輛；尊界召回25,321輛；比亞迪Ti 7 2027-02澳洲上市遭JLR提告、鈦7累計343,362輛；台灣1–11月純電逾3.8萬輛（Tesla 19,331、Foxtron 4,772）；韓國72.3%首想Tesla、Model Y 1–11月90,497輛；歐印FTA「長期扎根」條款；華德專訪（同一事件）；onsemi（AI稿）。(2026-12-21)
 - [[sources/ev-news-2026-12-21-digitimes]] — Digitimes 3篇：BMI 1–10月全球BEV＋PHEV 1,750萬輛、年增5%（中國年減11%），2027滲透率可望破30%；鴻海半固態逾300 Wh/kg、膠態電池2027備量產；三星SDI 50S／50U供三星人形機器人。(2026-12-21)
 - [[sources/ev-news-2026-12-21-electrive-en]] — electrive 3篇：Equipmake×Hillcrest 800V ZVS逆變器（99.7%、原型2027年中）；GM Energy Pass納入Red E約900座快充、涵蓋率逼近70%；Leaf入門版取消（同一事件）。(2026-12-21)
@@ -743,6 +749,11 @@ Last updated: 2026-12-21 | Pages: 633 | Sources: 714
 ---
 
 ## Entities（實體）
+- [[entities/Ionna]] — 美國8家車廠合資快充網，240站、2,000口（2026-12），2030年底目標3萬口。
+- [[entities/塔塔汽車]] — 印度車廠龍頭，旗下JLR、2026-10收購Iveco；以設計權取得對鴻海Model A+的印度臨時禁制。
+- [[entities/Posco Future M]] — 南韓正負極材料廠，非中石墨負極供應商；2026年取得LGES、三星SDI、SK On長約。
+- [[entities/The Mobility House]] — 德國V2G能源聚合商，售出車隊事業、收購Sonnen eServices，轉向家庭用戶。
+- [[entities/賽力斯]] — 問界製造商，累計逾126萬輛；投資搭載字節AI的Aiva，2027年秋問界進歐洲。
 - [[entities/Gogoro]] — 台灣電動機車與換電業者（Nasdaq 掛牌），2,741 站；2026 年 1–11 月 30,530 輛年增近 20%；GoStation Q 試點、越南合資。
 - [[entities/Scout Motors]] — 福斯集團美國越野品牌，南卡廠產純電／增程 Traveler、Terra（2028 交車），追加 8 億美元約 2030 年產 Audi SUV。
 - [[entities/Kim Long Motor]] — 越南電巴與臥鋪客車廠（比亞迪技術電池廠），交付 FUTA 100 輛、出口緬甸 600 輛。

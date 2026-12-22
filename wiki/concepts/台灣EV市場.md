@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc]
-updated: 2026-12-21
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-digitimes]
+updated: 2026-12-22
 ---
 
 # 台灣 EV 市場
@@ -295,6 +295,18 @@ Gogoro 1–11 月 30,530 輛、年增近 20%，今年投入 10 億元、新增 1
 **觀察**：12 月 Tesla 到港量與全年純電是否破 4 萬輛；2027 年購車補助大砍後首季掛牌；美製車零關稅送審時程。
 
 - 參見：[[sources/ev-news-2026-12-21-cn-misc]]
+
+### 桃園電巴 35% 低於全國、立凱電 2027 上半年量產（2026-12）
+
+> **結論**：台灣電動化的內需與供應鏈進度不一：桃園電動公車占 35%，低於全國 42.2%；材料端的立凱電則把台南廠量產訂在 2027 上半年。
+
+**主因**：
+- 桃園：273 輛、桃園客運占 175 輛（64%） → 距 2030 年全面電動化仍有 65% 車輛待汰換，後續需求仰賴補助與充電場站。
+- 立凱電：美系客戶要求 10 萬噸前驅體在台生產、再交韓廠加工 → 台灣留住技術門檻較高的前驅體，但下游加工與客戶關係仍受韓廠影響。
+
+**觀察**：桃園 2027 年汰換輛數；立凱電台南廠 2027 上半年良率（目標 99%）。
+
+- 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[sources/ev-news-2026-12-22-digitimes]] | [[entities/立凱電]]
 
 ## Related
 - [[entities/Tesla]]

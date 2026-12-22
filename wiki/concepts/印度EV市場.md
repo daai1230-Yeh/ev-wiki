@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-21-cn-misc]
-updated: 2026-12-21
+sources: [electric-bus-market-2025-global, delhi-ev-policy-2026, vinfast-india-investment, india-ev-commercial-update-2026, india-tata-jsw-battery-rd-2026, mahindra-ev-expansion-2026, ather-energy-el-platform-2026, india-2w-market-fy27-bifurcation-2026, india-1bn-ev-commercial-incentives-2026, china-catl-battery-tech-export-2026, tesla-india-factory-exit-2026, honda-india-ev-hybrid-2026, tata-stellantis-jeep-india-2026, india-electric-bus-market-2025, tata-chery-avinya-platform-2026, delhi-ev-7year-high-2026, toptec-india-battery-equipment-2026, ev-news-2026-09-18-electrive-en, ev-news-2026-09-20-india, ev-news-2026-09-21-india, ev-news-2026-09-24-electrive-en, ev-news-2026-09-24-digest, ev-news-2026-10-12-digest, ev-news-2026-10-15-digest, ev-news-2026-10-19-digest, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-sustainablebus, ev-news-2026-11-06-electrive-en, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-sustainablebus, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-23-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-14-electrive-en, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-21-cn-misc, ev-news-2026-12-22-cn-misc]
+updated: 2026-12-22
 ---
 
 # 印度 EV 市場
@@ -571,6 +571,19 @@ JSW集團子公司發表電動商用車新品牌Ampstar，馬哈拉施特拉邦9
 **觀察**：歐洲議會同意時程；印度官方對「長期扎根」的認定細則。
 
 - 參見：[[sources/ev-news-2026-12-21-cn-misc]]
+
+### 鴻海 Model A+ 遭臨時禁制：設計權成為印度市場的新門檻（2026-12）
+
+> **結論**：馬德拉斯高等法院 12-16 核發單方臨時禁制，Model A+ 在印度的製造、銷售、出口與宣傳全面凍結，2027-01-12 再審；印度市場的進入障礙從關稅延伸到外觀設計權。
+
+**主因**：
+- 設計爭議：鴻海 10-14 申請、11 月才取得印度設計註冊，Tata 則主張 Sierra 自 1991 年累積的識別 → 法院先採信 Tata 的初步證據，顯示取得註冊不足以保證能上市。
+- 範圍：連零組件、測試與出口都在禁制內 → 若再審維持，以印度為生產基地的路也會被堵住，不只影響內銷。
+- 時點：Model A+ 尚無公布客戶與上市計畫 → 短期營收影響有限，主要損失是在印度接單的時間。
+
+**觀察**：2027-01-12 再審結果；Tata 撤銷鴻海設計註冊案（521956-001）的進度。
+
+- 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[entities/鴻海]] | [[entities/塔塔汽車]]
 
 ## Related
 - [[entities/VinFast]]

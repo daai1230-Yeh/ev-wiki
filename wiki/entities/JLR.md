@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-12-21-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-08-27-29-electrive-en, jlr-ema-hybrid-2026, tata-agratas-battery-somerset, tata-chery-avinya-platform-2026]
-updated: 2026-12-21
+sources: [ev-news-2026-12-21-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-08-27-29-electrive-en, jlr-ema-hybrid-2026, tata-agratas-battery-somerset, tata-chery-avinya-platform-2026, ev-news-2026-12-22-cn-misc]
+updated: 2026-12-22
 ---
 
 # JLR（捷豹路虎）
@@ -20,6 +20,20 @@ updated: 2026-12-21
 | 歐盟 | 2026-11-20 | 海牙地方法院臨時禁止 Ti 7 在歐盟進口、製造與銷售，比亞迪表示上訴 | [[sources/ev-news-2026-11-24-electrive-en]] |
 | 英國 | 2026-12-09 | 比亞迪照常上市（4.7995 萬英鎊），並向高等法院主張 Defender 設計權無效 | [[sources/ev-news-2026-12-21-cn-misc]] |
 | 澳洲 | 2026-12-18 | JLR 以消費者法「誤導行為」向聯邦法院申請禁制令；比亞迪定 2027-02 中旬上市 | [[sources/ev-news-2026-12-21-cn-misc]] |
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### Freelander 合作品牌出海（2026-12）
+
+> **結論**：JLR 與奇瑞合作的 Freelander 首批車 12-20 運往中東，JLR 一面以設計權告比亞迪，一面授權品牌給奇瑞在中國造車。
+
+**主因**：常熟合資廠生產、5 年 6 款 → JLR 以既有品牌與合資廠取得新能源產品，平台由奇瑞供應。
+
+**觀察**：2027-01 中東上市後銷量。
+
+- 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[entities/奇瑞]]
 
 ## Related
 - [[entities/比亞迪]]

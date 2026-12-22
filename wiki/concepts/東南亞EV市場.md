@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en]
-updated: 2026-12-18
+sources: [thailand-ev-market-2026, china-autonomous-driving-overseas, foxconn-mitsubishi-fuso-electric-bus, byd-malaysia-factory-negotiation, byd-malaysia-factory-update-2026, malaysia-cbv-ev-regulation-2026, gwm-ora5-thailand-2026, geely-thailand-pickup-2026, mitsubishi-motors-middle-east-routes-2026, mitsubishi-hev-japan-2028, lges-honda-vietnam-bss-2026, volvo-ex30-thailand-fire-2026, hanoi-1000-bss-2026, ev-news-digest-jun1-10-2026, ev-news-2026-09-18-digest, ev-news-2026-09-18-digitimes, ev-news-2026-09-19-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-09-29-digitimes, ev-news-2026-10-01-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-22-digest, ev-news-2026-10-22-electrive-en, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-04-cn-misc, ev-news-2026-11-06-cn-misc, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11b-cn-misc, ev-news-2026-11-11b-digitimes, ev-news-2026-11-19-cn-misc, ev-news-2026-11-19-electrive-en, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-26-electrive-en, ev-news-2026-11-29-cn-misc, ev-news-2026-12-01-cn-misc, ev-news-2026-12-03-cn-misc, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-cn-misc, ev-news-2026-12-08-cn-misc, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-electrive-en]
+updated: 2026-12-22
 ---
 
 # 東南亞 EV 市場
@@ -577,6 +577,19 @@ updated: 2026-12-18
 **觀察**：越南 EV 新車占比口徑（已登錄待核對）；河內、胡志明市 2027-07 機車排放檢測對電動二輪需求的拉抬。
 
 - 參見：[[sources/ev-news-2026-12-18-cn-misc]] | [[sources/ev-news-2026-12-18-electrive-en]] | [[entities/VinFast]] | [[entities/Kim Long Motor]] | [[countries/東南亞]]
+
+### 泰國電動機車補助定案、9 家表態；河內電巴換柴油（2026-12）
+
+> **結論**：泰國內閣 12-15 核定電動機車每輛補 1.7 萬泰銖，限泰國生產或組裝，光陽列入 9 家表態業者；越南河內則以市營車隊推動電巴。
+
+**主因**：
+- 補助力道：以 5 萬泰銖車款計占車價 34%，40 萬輛約為 2025 年泰國電動機車新車登記 2.4 萬輛的 17 倍 → 目標遠大於現有市場，執行率要看合格車款數。
+- 門檻：3 kWh 以上或續航 75 km、48 V 以上、在地組裝 → 電池與電控採購會先集中到有泰國產線的業者。
+- 河內：12-19 再換 57 輛，全市純電 850 輛 → 距 1,216 輛電動與綠能目標約差 227 輛。
+
+**觀察**：2027-01-04 開辦時合格車款清單；第一期 20 萬輛（至 3 月）使用率。
+
+- 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[sources/ev-news-2026-12-22-electrive-en]] | [[countries/東南亞]] | [[concepts/台灣電動車供應鏈廠商]]
 
 ## Related
 - [[entities/比亞迪]]

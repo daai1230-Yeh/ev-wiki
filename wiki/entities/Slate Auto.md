@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-06-25, ev-news-2026-07-02, ev-news-2026-07-14-16-insideevs, ev-news-2026-10-27-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-12-01-insideevs]
-updated: 2026-12-01
+sources: [ev-news-2026-06-25, ev-news-2026-07-02, ev-news-2026-07-14-16-insideevs, ev-news-2026-10-27-insideevs, ev-news-2026-10-30-insideevs, ev-news-2026-12-01-insideevs, ev-news-2026-12-22-insideevs]
+updated: 2026-12-22
 ---
 
 # Slate Auto
@@ -91,6 +91,18 @@ Slate Auto 確認**無計劃將皮卡在加拿大銷售**，主因加拿大 25% 
 **觀察**：首批交車量與 2027 年產能爬坡；REO Runabout 等同級競品。
 
 - 參見：[[sources/ev-news-2026-12-01-insideevs]] | [[concepts/平價電動車市場]]
+
+### 印第安納 Warsaw 廠投產（2026-12）
+
+> **結論**：Slate 12-21 宣布開始生產，兌現 2026 年底前量產的承諾，下一關是需求。
+
+**主因**：
+- 價格：24,950 美元（含運費 26,400），電池由國軒伊利諾州廠供應 → 在地生產降低關稅風險，但中資電池供應商仍是合規觀察點。
+- 產量、訂單數均未公布 → 量產爬坡速度尚無法判斷。
+
+**觀察**：2026 年底首批交車；2027 年第一季產量。
+
+- 參見：[[sources/ev-news-2026-12-22-insideevs]]
 
 ## Related
 - [[entities/Rivian]]
