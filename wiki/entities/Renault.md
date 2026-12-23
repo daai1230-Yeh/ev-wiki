@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-electrive-en]
-updated: 2026-12-18
+sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-electrive-en, ev-news-2026-12-23-electrive-en]
+updated: 2026-12-23
 ---
 
 # Renault（雷諾）
@@ -189,6 +189,18 @@ Renault集團與EDF明年夏季在法國推出雙向充電套裝（車＋壁掛�
 **觀察**：Twingo 銷量是否受評等影響。
 
 - 參見：[[sources/ev-news-2026-12-18-electrive-en]]
+
+### Verkor 電池遲到，據報改向 LGES 波蘭廠採購（2026-12）
+
+> **結論**：Renault 原訂 2026 年自 Verkor 取得 10 GWh，年底只拿到測試樣品，執行長公開催貨。
+
+**主因**：
+- 時程：據 Le Monde，2027-01 開工、年底才達真正量產 → 法國在地電池至少晚一年，Renault 持股約 12% 也承擔投資風險。
+- 替代：據報改購 LGES 波蘭廠電芯 → 避免 Douai 廠（日產約 1,130 輛）斷料，但在地電池比重下降。
+
+**觀察**：Verkor 樣品驗證結果。
+
+- 參見：[[sources/ev-news-2026-12-23-electrive-en]] | [[entities/Verkor]] | [[entities/LGES]]
 
 ## Related
 - [[entities/Volkswagen]]

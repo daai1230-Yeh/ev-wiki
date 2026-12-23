@@ -1,12 +1,17 @@
 # Wiki Index
 
-Last updated: 2026-12-22 | Pages: 644 | Sources: 720
+Last updated: 2026-12-23 | Pages: 653 | Sources: 725
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-23-electrive-en]] — 13篇：歐盟11月純電305,625輛（+61.9%、市佔31.9%）首破30萬；英歐電動車關稅緩衝至2029年底；漢堡2.55億歐元再購約280輛電巴；Verkor量產落後；I-Pace永久限充90%；豐田入股Cellcentric獲准；MAN eTGL交車。(2026-12-23)
+- [[sources/ev-news-2026-12-23-cn-misc]] — CnEVPost 7篇＋中文3篇：小鵬Robotaxi廣州對公眾開放；蔚來×寧德時代46系大圓柱2027年4Q量產；海關口徑1–11月出口1,092萬輛；極氪韓國擴為四款；韓國電動車均價三年降13.4%；台化碳化矽2027年送樣。(2026-12-23)
+- [[sources/ev-news-2026-12-23-digitimes]] — 2篇：恒耀供貨美系無人計程車、該客戶占營收34%；Tesla輔助駕駛歐盟放行短評（AI協作）。(2026-12-23)
+- [[sources/ev-news-2026-12-23-insideevs]] — 4篇：Cox估2026年美國電動車97.1萬輛、年減24%；Consumer Reports充電故障率降至16%、Ionna居首；美國供應鏈走訪；GM OnStar AI。(2026-12-23)
+- [[sources/ev-news-2026-12-23-sustainablebus]] — 5篇：MAN電動遊覽車量產延至2027年春；LA Metro測試Ebusco鉸接車；河內441輛電巴；Gdynia購Solaris 20輛；Altamount併購Infosoft。(2026-12-23)
 - [[sources/ev-news-2026-12-22-cn-misc]] — CnEVPost 9篇＋中文5篇：鴻海Model A+印度遭臨時禁制（2027-01-12再審）、子公司入股阿爾特5%；桃園電動公車273輛占35%；美國中國車禁令過兩院待簽署；泰國電動機車補助9家表態含光陽；小鵬傳分拆圖靈晶片；極氪001 11月年減73.39%；ES9將達5萬輛；Freelander 8運往中東；Aiva ME7預售。(2026-12-22)
 - [[sources/ev-news-2026-12-22-digitimes]] — Digitimes 1篇：立凱電談LFP角力，台南廠2027上半年量產、10萬噸前驅體轉交韓廠加工、2028年補7.5萬噸缺口。(2026-12-22)
 - [[sources/ev-news-2026-12-22-electrive-en]] — electrive 13篇：歐盟2035案表決延至2027；丹麥純電77.7萬輛提前達標；比亞迪Racco日本訂單2,476張；蔚來補能1萬座；Posco Future M負極4,209億韓元；Renault×Tohmo集合住宅V2G；MAN德國投資10億歐元；河內57輛電巴。(2026-12-22)
@@ -749,6 +754,10 @@ Last updated: 2026-12-22 | Pages: 644 | Sources: 720
 ---
 
 ## Entities（實體）
+- [[entities/Verkor]] — 法國電池新創，Renault持股約12%；敦克爾克廠揭幕一年仍未量產（2026-12）。
+- [[entities/Cellcentric]] — 重型燃料電池系統廠，豐田、Daimler Truck、Volvo各持三分之一，2026-12獲歐盟核准。
+- [[entities/Holon]] — 德國Benteler旗下L4自駕接駁車廠，2027-01起供漢堡10輛試運。
+- [[entities/Hamburger Hochbahn]] — 漢堡市營公共運輸業者，432輛電巴；漢堡全市710輛，為德國城市之冠。
 - [[entities/Ionna]] — 美國8家車廠合資快充網，240站、2,000口（2026-12），2030年底目標3萬口。
 - [[entities/塔塔汽車]] — 印度車廠龍頭，旗下JLR、2026-10收購Iveco；以設計權取得對鴻海Model A+的印度臨時禁制。
 - [[entities/Posco Future M]] — 南韓正負極材料廠，非中石墨負極供應商；2026年取得LGES、三星SDI、SK On長約。

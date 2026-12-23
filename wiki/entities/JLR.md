@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-12-21-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-08-27-29-electrive-en, jlr-ema-hybrid-2026, tata-agratas-battery-somerset, tata-chery-avinya-platform-2026, ev-news-2026-12-22-cn-misc]
-updated: 2026-12-22
+sources: [ev-news-2026-12-21-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-08-27-29-electrive-en, jlr-ema-hybrid-2026, tata-agratas-battery-somerset, tata-chery-avinya-platform-2026, ev-news-2026-12-22-cn-misc, ev-news-2026-12-23-electrive-en]
+updated: 2026-12-23
 ---
 
 # JLR（捷豹路虎）
@@ -34,6 +34,18 @@ updated: 2026-12-22
 **觀察**：2027-01 中東上市後銷量。
 
 - 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[entities/奇瑞]]
+
+### I-Pace 永久限充 90%（2026-12）
+
+> **結論**：JLR 把英國 17,700 輛 2019–2021 年式 I-Pace 由暫時建議改為永久軟體限充，高里程車限 80%。
+
+**主因**：
+- 續航：WLTP 470→423 km（80% 者約 376 km） → 車主容量損失沒有換電池補償。
+- 求償：近 3,000 名車主串聯，要求補償或買回 → 在裁員 4,000 人、壓低損益兩平點之際增加負債風險。
+
+**觀察**：JLR 是否提供補償；其他市場是否同步限充。
+
+- 參見：[[sources/ev-news-2026-12-23-electrive-en]] | [[concepts/電池技術路線]] | [[countries/英國]]
 
 ## Related
 - [[entities/比亞迪]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: ["ebusco-sale-2026", "2026-08-20-Ebusco secures six million euros from shareholder.md", "2026-10-14-Ebusco receives further €5.86 million support from Gotion (but needs additional short-term funding).md", "ev-news-2026-11-06-electrive-en"]
-updated: 2026-11-06
+sources: ["ebusco-sale-2026", "2026-08-20-Ebusco secures six million euros from shareholder.md", "2026-10-14-Ebusco receives further €5.86 million support from Gotion (but needs additional short-term funding).md", "ev-news-2026-11-06-electrive-en", "ev-news-2026-12-23-sustainablebus"]
+updated: 2026-12-23
 ---
 
 # Ebusco
@@ -30,6 +30,22 @@ updated: 2026-11-06
 **觀察**：未來數週能否取得具約束力的融資；由國軒擔保、約3,000萬歐元的信用狀額度能否動用；電巴業務出售案的進展。
 
 - 參見：[[sources/ev-news-2026-10-14-bus-digest]] | [[sources/ebusco-sale-2026]] | [[sources/ev-news-2026-08-19-20-electrive-en]] | [[sources/ev-news-2026-08-17-18-electrive-en]] | [[sources/daimler-buses-vbsg-switzerland]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### LA Metro 測試鉸接車，採購仍有三道門檻（2026-12）
+
+> **結論**：LA Metro 測試 Ebusco 3.0，續航優於原廠估計，但採購未定。
+
+**主因**：
+- 續航：12 米車推估 300–320 英里，高於原廠估計 262 英里 → 輕量車身優勢獲第三方測試支持。
+- 門檻：須改善無障礙與空調、在美設廠、符合 Buy America → 對流動資金只撐到 2027 年第 2 季的公司，建廠難以自行負擔。
+
+**觀察**：2027-01 測試結束後 LA Metro 是否表態；巴士業務出售。
+
+- 參見：[[sources/ev-news-2026-12-23-sustainablebus]] | [[concepts/電動巴士市場]]
 
 ## Related
 - [[concepts/電動巴士市場]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-07-electrive-en, ev-news-2026-12-22-electrive-en]
-updated: 2026-12-22
+sources: [ev-news-2026-11-27-sustainablebus, man-vilnius-ebus-2026, man-etgm-electric-truck-2026, man-green-brenner-2026, sustainable-bus-magazine-2026-11, ev-news-2026-11-25-sustainablebus, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02b-electrive-en, ev-news-2026-12-07-electrive-en, ev-news-2026-12-22-electrive-en, ev-news-2026-12-23-electrive-en, ev-news-2026-12-23-sustainablebus]
+updated: 2026-12-23
 ---
 
 # MAN Truck & Bus
@@ -76,6 +76,18 @@ updated: 2026-12-22
 **觀察**：2027 年各廠投資分配公布。
 
 - 參見：[[sources/ev-news-2026-12-22-electrive-en]]
+
+### eTGL 交車、電動遊覽車延至 2027 年春（2026-12）
+
+> **結論**：MAN 12 噸 eTGL 已交付德國客戶，但 Lion’s Coach E 量產由 2026 年底延至 2027 年春。
+
+**主因**：
+- 卡車：克拉科夫廠 10 月投產，加上 1 月的 eTGM → 純電涵蓋 12–50 噸。
+- 遊覽車：320–480 kWh、最高 650 km（原廠） → 與拜仁合作原訂 2025–26 球季上路，已錯過原訂球季。
+
+**觀察**：春季量產與首批交車。
+
+- 參見：[[sources/ev-news-2026-12-23-electrive-en]] | [[sources/ev-news-2026-12-23-sustainablebus]] | [[concepts/電動卡車市場]] | [[concepts/電動巴士市場]]
 
 ## Related
 - [[concepts/電動巴士市場]]

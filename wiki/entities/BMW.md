@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [lges-bmw-46series-order, ev-news-2026-06-30-07-01, ev-news-2026-07-10-electrive-batch, ev-news-2026-07-12-13-electrive, ev-news-2026-07-24-27-electrive-en, ev-news-2026-07-29-31-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-24-electrive-en, ev-news-2026-09-30-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-27-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-cn-misc, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-insideevs]
-updated: 2026-12-17
+sources: [lges-bmw-46series-order, ev-news-2026-06-30-07-01, ev-news-2026-07-10-electrive-batch, ev-news-2026-07-12-13-electrive, ev-news-2026-07-24-27-electrive-en, ev-news-2026-07-29-31-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-09-22-digitimes, ev-news-2026-09-24-electrive-en, ev-news-2026-09-30-electrive-en, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-04-digest, ev-news-2026-10-27-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-cn-misc, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-electrive-en, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-cn-misc, ev-news-2026-12-02-electrive-en, ev-news-2026-12-02-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-insideevs, ev-news-2026-12-23-electrive-en]
+updated: 2026-12-23
 ---
 
 # BMW（寶馬）
@@ -317,6 +317,18 @@ BMW美國製造以燃油／混動為主，本土化BEV安排年底或2027年；�
 **觀察**：BMW 是否公布觸發降功率的條件。
 
 - 參見：[[sources/ev-news-2026-12-17-electrive-en]] | [[sources/ev-news-2026-12-17-insideevs]]
+
+### i4 停產、iX 退場，Neue Klasse 接手（2026-12）
+
+> **結論**：BMW 停產 2021 年上市的 i4，續航 613 km 的舊架構由 912 km 的新 i3 取代。
+
+**主因**：
+- 世代差：最高續航多 299 km 並升級 800V → 舊架構純電車提前退場，不走完七年週期。
+- 產品線：iX 已退出美國、德國僅剩庫存 → 銷售集中到 iX3、i3、iX5。
+
+**觀察**：i3 是否承接企業車隊訂單。
+
+- 參見：[[sources/ev-news-2026-12-23-electrive-en]]
 
 ## Related
 - [[entities/Volkswagen]]
