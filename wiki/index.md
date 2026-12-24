@@ -1,12 +1,13 @@
 # Wiki Index
 
-Last updated: 2026-12-23 | Pages: 653 | Sources: 725
+Last updated: 2026-12-24 | Pages: 655 | Sources: 726
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-24-cn-misc]] — CnEVPost 6篇：中國12月1–20日NEV零售年減4%、批發年增21%，庫存353萬輛；比亞迪烏茲別克廠組裝元UP；荷蘭法院駁回JLR對Ti7著作權訴訟（歐盟禁售仍有效）；吉利E5首批抵加拿大；小馬智行×Verne×Uber進柏林。(2026-12-24)
 - [[sources/ev-news-2026-12-23-electrive-en]] — 13篇：歐盟11月純電305,625輛（+61.9%、市佔31.9%）首破30萬；英歐電動車關稅緩衝至2029年底；漢堡2.55億歐元再購約280輛電巴；Verkor量產落後；I-Pace永久限充90%；豐田入股Cellcentric獲准；MAN eTGL交車。(2026-12-23)
 - [[sources/ev-news-2026-12-23-cn-misc]] — CnEVPost 7篇＋中文3篇：小鵬Robotaxi廣州對公眾開放；蔚來×寧德時代46系大圓柱2027年4Q量產；海關口徑1–11月出口1,092萬輛；極氪韓國擴為四款；韓國電動車均價三年降13.4%；台化碳化矽2027年送樣。(2026-12-23)
 - [[sources/ev-news-2026-12-23-digitimes]] — 2篇：恒耀供貨美系無人計程車、該客戶占營收34%；Tesla輔助駕駛歐盟放行短評（AI協作）。(2026-12-23)
@@ -756,6 +757,7 @@ Last updated: 2026-12-23 | Pages: 653 | Sources: 725
 ## Entities（實體）
 - [[entities/Verkor]] — 法國電池新創，Renault持股約12%；敦克爾克廠揭幕一年仍未量產（2026-12）。
 - [[entities/Cellcentric]] — 重型燃料電池系統廠，豐田、Daimler Truck、Volvo各持三分之一，2026-12獲歐盟核准。
+- [[entities/Verne]] — 克羅埃西亞Robotaxi營運商，採小馬智行系統，札格瑞布商轉，2027年初進柏林測試。
 - [[entities/Holon]] — 德國Benteler旗下L4自駕接駁車廠，2027-01起供漢堡10輛試運。
 - [[entities/Hamburger Hochbahn]] — 漢堡市營公共運輸業者，432輛電巴；漢堡全市710輛，為德國城市之冠。
 - [[entities/Ionna]] — 美國8家車廠合資快充網，240站、2,000口（2026-12），2030年底目標3萬口。

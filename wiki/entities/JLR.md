@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-12-21-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-08-27-29-electrive-en, jlr-ema-hybrid-2026, tata-agratas-battery-somerset, tata-chery-avinya-platform-2026, ev-news-2026-12-22-cn-misc, ev-news-2026-12-23-electrive-en]
-updated: 2026-12-23
+sources: [ev-news-2026-12-21-cn-misc, ev-news-2026-11-24-electrive-en, ev-news-2026-11-17-electrive-en, ev-news-2026-11-26-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-08-27-29-electrive-en, jlr-ema-hybrid-2026, tata-agratas-battery-somerset, tata-chery-avinya-platform-2026, ev-news-2026-12-22-cn-misc, ev-news-2026-12-23-electrive-en, ev-news-2026-12-24-cn-misc]
+updated: 2026-12-24
 ---
 
 # JLR（捷豹路虎）
@@ -20,6 +20,7 @@ updated: 2026-12-23
 | 歐盟 | 2026-11-20 | 海牙地方法院臨時禁止 Ti 7 在歐盟進口、製造與銷售，比亞迪表示上訴 | [[sources/ev-news-2026-11-24-electrive-en]] |
 | 英國 | 2026-12-09 | 比亞迪照常上市（4.7995 萬英鎊），並向高等法院主張 Defender 設計權無效 | [[sources/ev-news-2026-12-21-cn-misc]] |
 | 澳洲 | 2026-12-18 | JLR 以消費者法「誤導行為」向聯邦法院申請禁制令；比亞迪定 2027-02 中旬上市 | [[sources/ev-news-2026-12-21-cn-misc]] |
+| 荷蘭 | 2026-12-22 | 鹿特丹地方法院駁回 JLR 的著作權與不公平競爭訴訟，JLR 付訴訟費 28,041.70 歐元；海牙設計權禁令不受影響 | [[sources/ev-news-2026-12-24-cn-misc]] |
 
 ## 2026-12 動態彙整
 
@@ -46,6 +47,18 @@ updated: 2026-12-23
 **觀察**：JLR 是否提供補償；其他市場是否同步限充。
 
 - 參見：[[sources/ev-news-2026-12-23-electrive-en]] | [[concepts/電池技術路線]] | [[countries/英國]]
+
+### 荷蘭著作權訴訟敗訴，設計權禁令仍在（2026-12）
+
+> **結論**：JLR 想用著作權與不公平競爭擴大對比亞迪的限制，鹿特丹法院 12-22 駁回，JLR 手上有效的武器仍是海牙的設計權禁令。
+
+**主因**：
+- 駁回理由：海牙禁令已提供足夠保護，且 Ti7 在歐盟無近期上市的具體計畫 → JLR 要求的更正聲明與經銷資料揭露都沒拿到。
+- 初步認定：兩車頭燈與前臉差異明顯，宣傳圖片未侵害 Defender 著作權 → 著作權路線比設計權難主張。
+
+**觀察**：海牙禁令上訴；2027 年是否進入永久禁售的本案訴訟。
+
+- 參見：[[sources/ev-news-2026-12-24-cn-misc]] | [[entities/比亞迪]] | [[concepts/中國EV出海策略]]
 
 ## Related
 - [[entities/比亞迪]]
