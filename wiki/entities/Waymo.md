@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [waymo-arizona-expansion-2026, ev-news-2026-06-25, ev-news-2026-08-30-31-cn-misc, ev-news-2026-08-31-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-09-02-electrive-en, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-12-03-digitimes]
-updated: 2026-12-04
+sources: [waymo-arizona-expansion-2026, ev-news-2026-06-25, ev-news-2026-08-30-31-cn-misc, ev-news-2026-08-31-digitimes, ev-news-2026-09-01-digitimes, ev-news-2026-09-02-electrive-en, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-12-03-digitimes, ev-news-2026-12-24-insideevs]
+updated: 2026-12-24
 ---
 
 # Waymo
@@ -221,6 +221,18 @@ Waymo與新加坡MOT與LTA合作，2027年起測試、2028年向公眾提供全�
 **觀察**：搭載超微平台的新車隊上線時程。
 
 - 參見：[[sources/ev-news-2026-12-03-digitimes]]
+
+### 15 城逾 7,000 輛、每週近 100 萬趟（2026-12）
+
+> **結論**：Waymo 公布車隊逾 7,000 輛，朝年底 8,000 輛的規劃前進；每週近 100 萬趟，約為 11 月逾 50 萬趟的兩倍。
+
+**主因**：
+- 城市：年初 5 城 → 15 城，今年新增逾 1,200 平方英里 → 下一階段再加 15 城，含紐約、芝加哥、波士頓。
+- 里程：累計逾 4.2 億英里，每週逾 700 萬英里 → 公司據此稱致傷事故比人類少 84%（截至 9 月，公司說法）。
+
+**觀察**：年底能否到 8,000 輛；倫敦、東京 2027 年開通。
+
+- 參見：[[sources/ev-news-2026-12-24-insideevs]] | [[concepts/Robotaxi自動計程車]]
 
 ## Related
 - [[entities/Cybercab]]

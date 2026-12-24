@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc]
-updated: 2026-11-24
+sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs]
+updated: 2026-12-24
 ---
 
 # Cybercab
@@ -112,6 +112,23 @@ updated: 2026-11-24
 ## 待核對
 
 - 續航口徑（472 km vs 673 km）、量產起點（2026-02 vs 04）、個人購買服務區（德州 5 城 vs 德州與佛州）、德州廠 12.5 萬輛產能（各別 vs 整體）——見 [[待核對清單]]。
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 首輛交付個人客戶（2026-12）
+
+> **結論**：Tesla 12-23 把首輛 Cybercab 交給德州個人買家，這是首次有無傳統操控裝置的自駕車交到個人手上。
+
+**主因**：
+- 價格：29,990 美元是 Tesla 最低車價，但每月另付 299 美元 → 一年訂閱費 3,588 美元，約為車價 12%。
+- 限制：地理圍欄、不上高速、不能 Level 2 充電，合約禁止商業使用 → 目前用途限於 Tesla 開放區域內的自用。
+- 監管：NHTSA 調查其安全標準認定 → 結果會影響 2027 年放量。
+
+**觀察**：2027 年交車速度；NHTSA 調查結論。
+
+- 參見：[[sources/ev-news-2026-12-24-insideevs]] | [[entities/Tesla]] | [[entities/NHTSA]]
 
 ## Related
 - [[entities/Tesla]]

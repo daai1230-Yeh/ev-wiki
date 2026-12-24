@@ -1,12 +1,17 @@
 # Wiki Index
 
-Last updated: 2026-12-24 | Pages: 655 | Sources: 726
+Last updated: 2026-12-24 | Pages: 663 | Sources: 731
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-24-electrive-en]] — electrive 6篇：德國12-22起承認Tesla輔助駕駛認證；印度研議電動卡車關稅10%→40%，三一五個月賣722輛；Tesla歐洲新車V2L；蔚來46系、Slate、奧克蘭場站補充。(2026-12-24)
+- [[sources/ev-news-2026-12-24-insideevs]] — InsideEVs 3篇：Tesla交付首輛個人Cybercab；Waymo 15城逾7,000輛、每週近100萬趟；豐田全固態維持2027–2028年量產。(2026-12-24)
+- [[sources/ev-news-2026-12-24-sustainablebus]] — Sustainable Bus 1篇：西班牙Renfe 6.603億歐元鐵路替代巴士標案二度中止。(2026-12-24)
+- [[sources/ev-news-2026-12-24-digitimes]] — Digitimes 4篇：Tesla豁免 vs 賓士、BMW走UN R171；日產傳與豐田談油電；豐田2027年生產計畫1,000萬輛；大發輕型車首款強油電。(2026-12-24)
+- [[sources/ev-news-2026-12-24b-cn-misc]] — 中文2篇：Ember統計11月全球純電市占25.6%；貝里斯交通部長訪台，擬招標採購台灣電巴。(2026-12-24)
 - [[sources/ev-news-2026-12-24-cn-misc]] — CnEVPost 6篇：中國12月1–20日NEV零售年減4%、批發年增21%，庫存353萬輛；比亞迪烏茲別克廠組裝元UP；荷蘭法院駁回JLR對Ti7著作權訴訟（歐盟禁售仍有效）；吉利E5首批抵加拿大；小馬智行×Verne×Uber進柏林。(2026-12-24)
 - [[sources/ev-news-2026-12-23-electrive-en]] — 13篇：歐盟11月純電305,625輛（+61.9%、市佔31.9%）首破30萬；英歐電動車關稅緩衝至2029年底；漢堡2.55億歐元再購約280輛電巴；Verkor量產落後；I-Pace永久限充90%；豐田入股Cellcentric獲准；MAN eTGL交車。(2026-12-23)
 - [[sources/ev-news-2026-12-23-cn-misc]] — CnEVPost 7篇＋中文3篇：小鵬Robotaxi廣州對公眾開放；蔚來×寧德時代46系大圓柱2027年4Q量產；海關口徑1–11月出口1,092萬輛；極氪韓國擴為四款；韓國電動車均價三年降13.4%；台化碳化矽2027年送樣。(2026-12-23)
@@ -838,6 +843,7 @@ Last updated: 2026-12-24 | Pages: 655 | Sources: 726
 
 ### 傳統車廠（轉型中）
 - [[entities/豐田]] — 佐藤恒治「維持現狀無法生存」；FY2026 利潤目標下修 21%（3.8 兆）；bZ 系列逆勢成長。
+- [[entities/大發]] — 豐田旗下日本輕型車廠，2027年春推輕型車首款強油電。
 - [[entities/通用汽車]] — 美國最大車廠，Q1 2026 EV 銷量年減 19%。
 - [[entities/福特]] — 美國第二大車廠，Q1 2026 EV 銷量重挫 70%，轉型儲能（Ford Energy）。
 - [[entities/Stellantis]] — 歐美跨國車廠，持股零跑 20%，EV 策略面臨多重壓力。
@@ -854,6 +860,8 @@ Last updated: 2026-12-24 | Pages: 655 | Sources: 726
 - [[entities/江淮汽車]] — 華為尊界代工方、福斯合資上汽安徽；尊界2026-12召回25,321輛，並代工瑪莎拉蒂中國車款（2028）。
 - [[entities/鴻海]] — 台灣製造巨頭，與三菱FUSO合作電動巴士，目標外銷東南亞；Cavira 乘用車 2026 年上市。
 - [[entities/三菱FUSO]] — 日本商用車廠，與鴻海各 50% 合資開發電動大巴。
+- [[entities/三一]] — 中國工程機械與重卡廠，印度重型電動卡車銷量居首（五個月722輛），並進軍歐洲。
+- [[entities/Kinetic]] — 澳紐最大巴士營運商，以懸吊式自動充電擴充場站。
 
 ### 監管機構
 - [[entities/NHTSA]] — 美國聯邦車輛安全監管機構，主導自動駕駛功能調查。

@@ -1,6 +1,6 @@
 ---
 tags: [concept]
-sources: [robotaxi-market-2026, china-autonomous-driving-overseas, europe-robotaxi-verne-ponyai, waymo-miami-orlando-expansion, taiwan-av-special-scenes, japan-2030-autonomous-ai-strategy, ratp-karsan-autonomous-bus-paris, av-physical-ai-trends-2026, tesla-fsd-eu-expansion-2026, tesla-robotaxi-texas-reality-2026, uber-robotaxi-europe-expansion-2026, waymo-battery-secondlife-colorado-recycling-2026, toyota-tier-iv-l4-investment-2026, waymo-arizona-expansion-2026, tesla-cybercab-specs-2026, mobileye-robotaxi-2026, tesla-fsd-netherlands-2026, ev-news-2026-06-22, ev-news-2026-07-13-digitimes, ev-news-2026-07-14-16-electrive, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-24-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-07-28-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-01-03-en, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-06-07-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-17-18-electrive-en, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-21-22-electrive-en, ev-news-2026-08-26-27-electrive-en, ev-news-2026-08-28-digitimes, ev-news-2026-09-04-electrive-en, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-08-electrive-en, ev-news-2026-09-16-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-electrive-en, ev-news-2026-09-19-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-18-digitimes, ev-news-2026-09-21-electrive-en, ev-news-2026-09-18-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-24-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-15-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-bus-digest, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11b-insideevs, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-25-cn-misc, sustainable-bus-magazine-2026-09, sustainable-bus-magazine-2026-05, ev-news-2026-12-02-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-10-insideevs, ev-news-2026-12-10-sustainablebus, ev-news-2026-12-10-electrive-en, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-18-digitimes, ev-news-2026-12-22-sustainablebus, ev-news-2026-12-23-cn-misc, ev-news-2026-12-23-digitimes, ev-news-2026-12-23-electrive-en, ev-news-2026-12-24-cn-misc]
+sources: [robotaxi-market-2026, china-autonomous-driving-overseas, europe-robotaxi-verne-ponyai, waymo-miami-orlando-expansion, taiwan-av-special-scenes, japan-2030-autonomous-ai-strategy, ratp-karsan-autonomous-bus-paris, av-physical-ai-trends-2026, tesla-fsd-eu-expansion-2026, tesla-robotaxi-texas-reality-2026, uber-robotaxi-europe-expansion-2026, waymo-battery-secondlife-colorado-recycling-2026, toyota-tier-iv-l4-investment-2026, waymo-arizona-expansion-2026, tesla-cybercab-specs-2026, mobileye-robotaxi-2026, tesla-fsd-netherlands-2026, ev-news-2026-06-22, ev-news-2026-07-13-digitimes, ev-news-2026-07-14-16-electrive, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-24-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-07-28-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-01-03-en, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-06-07-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-17-18-electrive-en, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-21-22-electrive-en, ev-news-2026-08-26-27-electrive-en, ev-news-2026-08-28-digitimes, ev-news-2026-09-04-electrive-en, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-08-electrive-en, ev-news-2026-09-16-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-electrive-en, ev-news-2026-09-19-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-18-digitimes, ev-news-2026-09-21-electrive-en, ev-news-2026-09-18-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-24-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-15-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-bus-digest, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11b-insideevs, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-25-cn-misc, sustainable-bus-magazine-2026-09, sustainable-bus-magazine-2026-05, ev-news-2026-12-02-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-10-insideevs, ev-news-2026-12-10-sustainablebus, ev-news-2026-12-10-electrive-en, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-18-digitimes, ev-news-2026-12-22-sustainablebus, ev-news-2026-12-23-cn-misc, ev-news-2026-12-23-digitimes, ev-news-2026-12-23-electrive-en, ev-news-2026-12-24-cn-misc, ev-news-2026-12-24-insideevs]
 updated: 2026-12-24
 ---
 
@@ -8,7 +8,7 @@ updated: 2026-12-24
 
 無人駕駛計程車服務，2026 年技術瓶頸已解除，核心挑戰轉為法規合規與商業獲利能力。
 
-## 簡報三段式（更新：2026-12-18）
+## 簡報三段式（更新：2026-12-24）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
@@ -22,9 +22,9 @@ updated: 2026-12-24
 
 #### 一、市場規模：2027 年首破 10 億美元
 
-DIGITIMES 預估 Robotaxi 2026 年市場 8.69 億美元、2027 年 17.55 億美元。美國 2026 年 7.08 億美元、5,950 輛，中國 1.52 億美元、6,700 輛，差在車資：北美每趟 18–20 美元、中國 3–4 美元。中國車隊比美國多，營收卻只有五分之一，這就是中國業者急著出海的原因。
+DIGITIMES 預估 Robotaxi 2026 年市場 8.69 億美元、2027 年 17.55 億美元。車隊長得比預估快：月初報告估美國 2026 年全體 5,950 輛，Waymo 12 月 23 日公布自己一家就超過 7,000 輛，也多過報告估的中國 6,700 輛。車資差距仍在：北美每趟 18–20 美元、中國 3–4 美元，這就是中國業者急著出海的原因。
 
-- 建議圖表：美中 Robotaxi 車隊數 vs 營收對比｜來源：[[sources/ev-news-2026-12-02-digitimes]]
+- 建議圖表：美中 Robotaxi 車隊數 vs 營收對比｜來源：[[sources/ev-news-2026-12-02-digitimes]]、[[sources/ev-news-2026-12-24-insideevs]]
 
 #### 二、分工：車廠＋平台聯盟成主流
 
@@ -46,7 +46,7 @@ Robotaxi 的量還小，但分工已經成形：技術商、車廠、平台、�
 
 **Q&A 預備**
 - **問：**台灣什麼時候會有 Robotaxi？ **答：**業界評估東京、新加坡、香港約 2027 年近商轉，台灣因機車密度高、監管未定會更晚；比較近的是自駕巴士與場域接駁，勤崴已在台積電廠區商轉。
-- **問：**美中誰領先？ **答：**看指標：中國車隊數多、成本低（單車約 3–4 萬美元），美國車資高、營收是中國的四倍多。
+- **問：**美中誰領先？ **答：**營收是美國領先，DIGITIMES 估為中國的四倍多；車隊方面，Waymo 一家逾 7,000 輛，已超過同一份報告估的中國 6,700 輛，中國年底實際數字待確認；中國的優勢是單車成本低（約 3–4 萬美元）。
 
 **名詞速懂（給新人）**
 - **L4**：特定區域內系統可完全自行駕駛、不需人接手的自駕等級。
@@ -930,6 +930,19 @@ INIT收購Applied Autonomy 67.74%（xFlow平台用於挪威Stavanger無安全員
 **觀察**：柏林首批車數與安全員配置；札格瑞布 2027 年付費全無人服務。
 
 - 參見：[[sources/ev-news-2026-12-24-cn-misc]] | [[entities/小馬智行]] | [[entities/Verne]] | [[countries/德國]]
+
+### Waymo 破 7,000 輛、首輛 Cybercab 交到個人手上（2026-12）
+
+> **結論**：Waymo 年初 5 城擴至 15 城、車隊逾 7,000 輛；Tesla 同週交出首輛個人 Cybercab。美國 Robotaxi 的車隊規模已超過 DIGITIMES 月初對 2026 年的估計。
+
+**主因**：
+- 規模：DIGITIMES 估 2026 年美國全體 5,950 輛、中國 6,700 輛 → Waymo 一家公布逾 7,000 輛 → 「中國車多、美國車資高」的對照需要重估（中國實際車隊數待年底數據確認）。
+- 使用量：每週付費載客由 11 月的逾 50 萬趟增至近 100 萬趟（公司說法）；累計 4.2 億英里有一半以上在今年完成 → 車隊擴張有需求支撐。
+- 個人市場：Cybercab 車價 29,990 美元、月費 299 美元，但限地理圍欄、不能上高速、不能商用 → 個人車主暫時無法拿它賺車資。
+
+**觀察**：NHTSA 對 Cybercab 合規性的調查結果；Waymo 倫敦、東京上線時間。
+
+- 參見：[[sources/ev-news-2026-12-24-insideevs]] | [[entities/Waymo]] | [[entities/Cybercab]] | [[sources/ev-news-2026-12-02-digitimes]]
 
 ## Related
 - [[entities/Cybercab]]
