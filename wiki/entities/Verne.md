@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-12-24-cn-misc, ev-news-2026-12-02-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-09-11-electrive-en, europe-robotaxi-verne-ponyai, porsche-exits-rimac, mobileye-robotaxi-2026]
-updated: 2026-12-24
+sources: [ev-news-2026-12-25-electrive-en, ev-news-2026-12-24-cn-misc, ev-news-2026-12-02-digitimes, ev-news-2026-11-12-electrive-en, ev-news-2026-09-11-electrive-en, europe-robotaxi-verne-ponyai, porsche-exits-rimac, mobileye-robotaxi-2026]
+updated: 2026-12-25
 ---
 
 # Verne
@@ -15,7 +15,8 @@ updated: 2026-12-24
 | 2026-11 | 在柏林徵才建立德國營運，Rimac 集團持股 42% | [[sources/ev-news-2026-11-12-electrive-en]] |
 | 2026-12-18 | 札格瑞布全無人載客測試擴至逾 100 公里市區道路 | [[sources/ev-news-2026-12-24-cn-misc]] |
 | 2026-12-23 | 與小馬智行、Uber 宣布進軍柏林，已取得 KBA 全國 L4 測試許可 | [[sources/ev-news-2026-12-24-cn-misc]] |
-| 2027 年初（預定） | 柏林非商業道路測試 | [[sources/ev-news-2026-12-24-cn-misc]] |
+| 2026-12-24 | 公布柏林先測市中心、再擴三個行政區部分區域；車型未定，規劃自設維修與充電場站 | [[sources/ev-news-2026-12-25-electrive-en]] |
+| 2027 年初或春季（預定） | 柏林非商業道路測試（CnEVPost 稱年初、electrive 稱春季） | [[sources/ev-news-2026-12-24-cn-misc]]、[[sources/ev-news-2026-12-25-electrive-en]] |
 
 ## 定位與風險
 - **角色**：持有在地許可與車隊營運，自駕技術來自小馬智行，叫車入口為自有 App 與 Uber。

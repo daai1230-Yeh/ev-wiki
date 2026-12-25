@@ -1,58 +1,58 @@
 ---
 tags: [concept]
-sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en]
-updated: 2026-12-24
+sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en, ev-news-2026-12-25-digitimes]
+updated: 2026-12-25
 ---
 
 # ADAS 智駕系統（Advanced Driver Assistance System）
 
 先進駕駛輔助系統是 EV 差異化競爭的核心戰場，2026 年競爭重心從硬體部署轉向軟體能力與數據迭代效率。
 
-## 簡報三段式（更新：2026-12-11）
+## 簡報三段式（更新：2026-12-25）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-一顆已經設計完成的台積電 3 奈米智駕晶片，前期砸了數億美元，卻可能因為最大客戶一句「暫不採用」而無法量產。這說明智駕競爭已經不只是技術題，而是採購與責任的問題。對業界朋友，車廠怎麼買晶片、誰負責出事，決定了生意的形狀；對新人，先分清楚 L2 和 L3：L2 出事是駕駛的責任，L3 在系統主導時責任可以轉給車廠。
+Tesla 的輔助駕駛 12 月 28 日起在台灣道路實測，40 個場景、4 條路線，2027 年第一季測完再送最後審查。它在台灣不叫 FSD，改稱「TESLA智慧輔助駕駛」，簡稱 TAD。對業界朋友，這會是台灣審查 L2 系統的重要案例；對新人，先分清楚 L2 和 L3：L2 出事由駕駛負責，L3 在系統主導時，責任可以轉給車廠。
 
-**一句話主題**：智駕競爭從「誰的硬體強」轉成「誰敢扛責任、誰決定晶片怎麼買」。
+**一句話主題**：智駕的門檻由硬體規格移到認證路徑、責任歸屬與晶片自主。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、中國以 L3 搶責任轉移先機
+#### 一、法規路徑：Tesla 走豁免，德系走國際標準
+
+歐盟成員國 12 月 15 日支持 Tesla TAD 全歐認證，德國 12 月 22 日起承認。條件是改掉 Full Self-Driving 的名稱，速度容許值上限由 50% 降到 10%。賓士和 BMW 選 UN R171，一張認證可用在 60 國，但要定期輕觸方向盤。台灣採和歐盟相似的框架，仍要自己驗證汽機車混流。同樣是 L2，走哪條路會決定上市速度和可賣的國家。
+
+- 建議圖表：Tesla 豁免 vs UN R171 對照表（適用國家、脫手條件、收費）｜來源：[[sources/ev-news-2026-12-24-digitimes]]、[[sources/ev-news-2026-12-24-electrive-en]]、[[sources/ev-news-2026-12-25-digitimes]]
+
+#### 二、中國以 L3 搶責任轉移先機
 
 比亞迪、享界、長安深藍等已以 120 km/h 進入 L3 公路測試；上汽奧迪 E7X 用 Momenta 的 R7 世界模型取得上海 L3 路測牌照，是奧迪品牌第一款 L3 測試車。外資品牌的追趕路線分成兩條：直接採用中國方案，或像現代汽車一樣承認落後、自研追趕。
 
 - 建議圖表：中國 L3 路測車廠與時速一覽表｜來源：[[sources/ev-news-2026-12-07-electrive-en]]、[[sources/ev-news-2026-12-08-cn-misc]]、[[sources/ev-news-2026-12-08-digitimes]]
 
-#### 二、美系比訂閱規模，Tesla 在中國是後進者
+#### 三、晶片：車廠想自己掌握設計
 
-Tesla 12-04 證實在中國取得「部分核准」，以 Tesla Assisted Driving 名義推送城市輔助駕駛，結束兩年多的跳票；但比亞迪、華為系早已全面普及。美系的強項在付費訂閱規模——這是把智駕變成持續營收的模式，和中國「標配免費」的打法正好相反。
+理想自研的馬赫 M100 上車已逾 25 萬顆。福斯也在開發 Lambda 51° SoC，首批車要到 2030 年代前半。中國自駕晶片國產化率約 35%，智慧座艙約 15%，美國出口審查改為逐產品核定，每一代新晶片都要重新過關。台灣 IC 設計和代工廠的客戶名單，正從晶片公司擴到車廠本身。
 
-- 建議圖表：中美智駕商業模式對照（訂閱 vs 標配）｜來源：[[sources/ev-news-2026-12-07b-digitimes]]、[[sources/ev-news-2026-12-07-cn-misc]]
-
-#### 三、晶片：車廠的採購策略決定生死
-
-據日經報導，聯發科與電裝合作的 ADAS＋座艙整合晶片（台積電 3 奈米）已完成設計，但豐田新車款可能暫不採用（最終決定未拍板）。豐田偏好智駕與座艙各用一顆晶片以分散供應商，並由持股 49% 的 MIRISE 自研智駕晶片。日系「軟體集中、硬體分散」，和中國「艙駕融合」方向相反。
-
-- 建議圖表：艙駕融合 vs 分離架構示意圖｜來源：[[sources/ev-news-2026-12-11-technews]]
+- 建議圖表：中國車用晶片國產化率與車廠自研 SoC 時程｜來源：[[sources/ev-news-2026-12-10-cn-misc]]、[[sources/ev-news-2026-12-14-digitimes]]、[[sources/ev-news-2026-12-14-electrive-en]]
 
 ### 甜點（結尾：留下什麼）
 
-三點收成一句：智駕的門檻正在從技術移到「責任」與「供應鏈策略」。對台灣 IC 設計，能不能切入不只看製程與車規，更看能否配合車廠的內製與分散採購策略。接下來盯：豐田對聯發科晶片的最終決定、中國 L3 正式准入名單、Tesla 中國城市輔助駕駛的推送範圍。
+智駕的勝負要看三件事：認證走哪條路、責任誰扛、晶片誰設計。台灣這次測試還會觀察駕駛人開啟系統後的行為，如果變成審查慣例，其他車廠的 L2 也得準備同樣的資料，駕駛監控鏡頭與測試服務會有需求。接下來看：2027 年第一季台灣測試結果、賓士 MB.Drive Assist Pro 上半年上市、中國第二批 L3 准入名單。
 
-**金句**：在智駕這一行，最貴的不是晶片，是出事時誰簽名。
+**金句**：系統會不會開車是一題，駕駛會不會過度相信它是另一題。
 
 **Q&A 預備**
-- **問：**L3 上路後，出事真的由車廠負責嗎？ **答：**在系統主導、駕駛依規定接手的範圍內，責任可轉移給車廠，這也是車廠推 L3 很謹慎的原因；細節依各國法規而定。
-- **問：**聯發科這次受挫，是技術問題嗎？ **答：**報導指出晶片沒有工程或效能問題，關鍵在豐田的採購偏好；所以下一個首發客戶是誰最關鍵。
+- **問：**Tesla 車主什麼時候能在台灣用 TAD？ **答：**還沒有日期。測試預計 2027 年第一季完成，之後要送主管機關最後審查，現在車主不能使用。
+- **問：**L3 上路後，出事真的由車廠負責嗎？ **答：**在系統主導、駕駛依規定接手的範圍內，責任可轉移給車廠，細節依各國法規而定。
 
 **名詞速懂（給新人）**
 - **L2／L3**：L2 是輔助駕駛、駕駛負全責；L3 是有條件自駕、系統主導時責任可轉移。
-- **艙駕融合**：把智駕與智慧座艙整合在同一顆晶片上，降低成本。
-- **世界模型**：讓 AI 學習預測道路環境變化的模型，用於智駕決策。
-- **MIRISE**：豐田與電裝合資的車用半導體研發公司。
+- **TAD**：Tesla 輔助駕駛在歐洲與台灣使用的名稱，屬 L2。
+- **UN R171**：聯合國駕駛控制輔助系統法規，通過後可在 60 國通行。
+- **SoC**：系統單晶片，把運算、影像處理等功能整合在一顆晶片。
 
 ## 技術路線
 | 路線 | 代表 | 特徵 |
@@ -734,6 +734,18 @@ Tesla計畫與FSD v15同步上線自研AI地圖；NVIDIA Hyperion／Alpamayo夥�
 **觀察**：賓士 MB.Drive Assist Pro 2027 上半年上市；UN R171 修法進度。台廠車用鏡頭與駕駛監控供應商可追蹤駕駛監控要求的變化。
 
 - 參見：[[sources/ev-news-2026-12-24-digitimes]] | [[sources/ev-news-2026-12-24-electrive-en]] | [[entities/Tesla]] | [[entities/賓士]] | [[entities/BMW]]
+
+### 台灣採歐盟相似框架測試 Tesla TAD（2026-12）
+
+> **結論**：台灣成為 Tesla 歐洲版輔助駕駛的下一個測試市場，12-28 起實測、2027 年第 1 季完成，再由主管機關決定是否開放。
+
+**主因**：
+- 法規路徑：台灣沿用與歐盟相似的框架與測試基礎，名稱也同步改為 TAD → 歐盟 27 國 12-15 投票支持後，台灣有可參照的案例，但仍要自行驗證。
+- 在地驗證：40 個場景、4 條路線，另加安全指標觀察駕駛者行為 → 審查對象由「系統會不會開」延伸到「人會不會過度依賴」。
+
+**觀察**：2027 年第 1 季送審結果；台灣是否把駕駛行為指標變成其他車廠 L2 上市的共同要求。
+
+- 參見：[[sources/ev-news-2026-12-25-digitimes]] | [[countries/台灣]] | [[entities/Tesla]] | [[concepts/自動駕駛安全監管]]
 
 ## Related
 - [[concepts/SDV軟體定義汽車]]

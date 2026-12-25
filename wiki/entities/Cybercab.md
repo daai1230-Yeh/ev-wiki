@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs]
-updated: 2026-12-24
+sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs, ev-news-2026-12-25-cn-misc]
+updated: 2026-12-25
 ---
 
 # Cybercab
@@ -111,7 +111,7 @@ updated: 2026-12-24
 
 ## 待核對
 
-- 續航口徑（472 km vs 673 km）、量產起點（2026-02 vs 04）、個人購買服務區（德州 5 城 vs 德州與佛州）、德州廠 12.5 萬輛產能（各別 vs 整體）——見 [[待核對清單]]。
+- 續航口徑（472 km vs 673 km）、量產起點（2026-02 vs 04）、德州廠 12.5 萬輛產能（各別 vs 整體）——見 [[待核對清單]]。
 
 ## 2026-12 動態彙整
 
@@ -129,6 +129,19 @@ updated: 2026-12-24
 **觀察**：2027 年交車速度；NHTSA 調查結論。
 
 - 參見：[[sources/ev-news-2026-12-24-insideevs]] | [[entities/Tesla]] | [[entities/NHTSA]]
+
+### 個人車主的實際成本與可用範圍（2026-12）
+
+> **結論**：首輛個人 Cybercab 含稅費約 32,300 美元，不付每月 299 美元訂閱就不能開，且只能在德州與佛州的部分區域行駛。
+
+**主因**：
+- 成本：標價 29,990 美元，加計稅費後高約 8%；首月訂閱免費，之後每年 3,588 美元 → 訂閱是使用條件，不是選配。
+- 範圍：奧斯汀、達拉斯與邁阿密部分區域 → 先前對服務區「只有德州」或「德州加佛州」的兩種說法，以後者為準。
+- 監管：NHTSA 調查涵蓋約 1,000 輛 → 調查不等於違規，但結論會決定個人銷售能否放量。
+
+**觀察**：下一批個人交車（評測者 Marques Brownlee 預計年底前後）；NHTSA 結論。
+
+- 參見：[[sources/ev-news-2026-12-25-cn-misc]] | [[entities/NHTSA]] | [[sources/ev-news-2026-12-24-insideevs]]
 
 ## Related
 - [[entities/Tesla]]

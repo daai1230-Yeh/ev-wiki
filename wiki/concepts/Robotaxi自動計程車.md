@@ -1,48 +1,48 @@
 ---
 tags: [concept]
 sources: [robotaxi-market-2026, china-autonomous-driving-overseas, europe-robotaxi-verne-ponyai, waymo-miami-orlando-expansion, taiwan-av-special-scenes, japan-2030-autonomous-ai-strategy, ratp-karsan-autonomous-bus-paris, av-physical-ai-trends-2026, tesla-fsd-eu-expansion-2026, tesla-robotaxi-texas-reality-2026, uber-robotaxi-europe-expansion-2026, waymo-battery-secondlife-colorado-recycling-2026, toyota-tier-iv-l4-investment-2026, waymo-arizona-expansion-2026, tesla-cybercab-specs-2026, mobileye-robotaxi-2026, tesla-fsd-netherlands-2026, ev-news-2026-06-22, ev-news-2026-07-13-digitimes, ev-news-2026-07-14-16-electrive, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-24-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-07-28-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-01-03-en, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-06-07-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-17-18-electrive-en, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-21-22-electrive-en, ev-news-2026-08-26-27-electrive-en, ev-news-2026-08-28-digitimes, ev-news-2026-09-04-electrive-en, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-08-electrive-en, ev-news-2026-09-16-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-electrive-en, ev-news-2026-09-19-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-18-digitimes, ev-news-2026-09-21-electrive-en, ev-news-2026-09-18-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-24-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-15-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-bus-digest, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11b-insideevs, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-25-cn-misc, sustainable-bus-magazine-2026-09, sustainable-bus-magazine-2026-05, ev-news-2026-12-02-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-10-insideevs, ev-news-2026-12-10-sustainablebus, ev-news-2026-12-10-electrive-en, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-18-digitimes, ev-news-2026-12-22-sustainablebus, ev-news-2026-12-23-cn-misc, ev-news-2026-12-23-digitimes, ev-news-2026-12-23-electrive-en, ev-news-2026-12-24-cn-misc, ev-news-2026-12-24-insideevs]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Robotaxi（自動計程車）
 
 無人駕駛計程車服務，2026 年技術瓶頸已解除，核心挑戰轉為法規合規與商業獲利能力。
 
-## 簡報三段式（更新：2026-12-24）
+## 簡報三段式（更新：2026-12-25）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-首爾 12 月 15 日下午兩點，韓國第一台駕駛座沒有人的 L4 計程車開上路，現在只有 1 輛，月底才增加到 2 輛。數字很小，但這是韓國國土交通部第一次發出無人自駕的臨時許可。對業界朋友，這代表亞洲城市開始跟上美中的監管進度；對新人，先記住一件事：Robotaxi 賺錢靠的不是車，而是營運和場站。
+Waymo 年初只在 5 座城市營運，現在是 15 座，車隊超過 7,000 輛，每週載客接近 100 萬趟。月初 DIGITIMES 估美國全年 5,950 輛，Waymo 一家就超過了。對業界朋友，車隊規模已經大到會帶動零件和場站訂單；對新人，先記住 Robotaxi 有三個角色：做自駕系統的、管車隊的、提供叫車平台的。
 
-**一句話主題**：Robotaxi 從技術競賽進入分工：車廠出車、平台營運、場站與充電成為新生意。
+**一句話主題**：Robotaxi 開始放量，系統商、車隊營運商、平台分工，零件和場站先接到訂單。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、市場規模：2027 年首破 10 億美元
+#### 一、規模：美國車隊跑得比預估快
 
-DIGITIMES 預估 Robotaxi 2026 年市場 8.69 億美元、2027 年 17.55 億美元。車隊長得比預估快：月初報告估美國 2026 年全體 5,950 輛，Waymo 12 月 23 日公布自己一家就超過 7,000 輛，也多過報告估的中國 6,700 輛。車資差距仍在：北美每趟 18–20 美元、中國 3–4 美元，這就是中國業者急著出海的原因。
+DIGITIMES 預估 Robotaxi 市場 2026 年 8.69 億美元、2027 年 17.55 億美元，等於一年翻倍。Waymo 逾 7,000 輛，也超過同份報告估的中國 6,700 輛，不過中國年底實際數字還沒出來。車資差距很大：北美每趟 18 到 20 美元，中國 3 到 4 美元。中國業者想賺更高的車資，就得往海外走。
 
-- 建議圖表：美中 Robotaxi 車隊數 vs 營收對比｜來源：[[sources/ev-news-2026-12-02-digitimes]]、[[sources/ev-news-2026-12-24-insideevs]]
+- 建議圖表：Waymo 城市數與車隊成長、美中車資對照｜來源：[[sources/ev-news-2026-12-02-digitimes]]、[[sources/ev-news-2026-12-24-insideevs]]
 
-#### 二、分工：車廠＋平台聯盟成主流
+#### 二、出海：中國技術搭配在地營運商進歐洲
 
-Rivian 專為 Uber 打造 D2，2028 年在舊金山、邁阿密上線；小馬智行與 Bolt 1Q27 進西班牙 Málaga，Bolt 包辦場站、充電、維修。首爾則由現代起亞的 Shucle 營運、RideFlux 提供自駕系統。車廠、技術商、平台各做一段，資本支出由平台分攤。
+小馬智行、Verne 和 Uber 計畫 2027 年在柏林測試，歐洲布局增為 5 國。三方分工很清楚：小馬出自駕系統，Verne 拿德國全國 L4 測試許可並管車隊，Uber 帶乘客。Verne 還要在柏林自建維修和充電場站。目前車型、車隊規模和是否配安全員都沒公布，離收費載客還有一段路。漢堡的 ahoi 計畫則因供應商交不出 20 輛車而終止，提醒大家交車能力要先查。
 
-- 建議圖表：Robotaxi 合作矩陣（車廠／技術商／平台）｜來源：[[sources/ev-news-2026-12-10-insideevs]]、[[sources/ev-news-2026-12-07-cn-misc]]、[[sources/ev-news-2026-12-18-cn-misc]]
+- 建議圖表：小馬智行歐洲 5 國布局與三方分工｜來源：[[sources/ev-news-2026-12-24-cn-misc]]、[[sources/ev-news-2026-12-25-electrive-en]]、[[sources/ev-news-2026-12-22-sustainablebus]]
 
-#### 三、基建與周邊服務開始有營收
+#### 三、供應鏈：零件和場站先拿到訂單
 
-Tesla 在 Austin 建了 120 車位的 Robotaxi 專用超充；Voltera 今年為叫車與 Robotaxi 車隊新增 12 座樞紐、45 MW，全美逾 86 MW。台灣的勤崴則走封閉場域，自駕營運營收前三季 7,343.5 萬元、年增 133.2%，自駕高爾夫球車 2027 年下半量產。車還沒普及，場站和服務已經先賺到錢。
+台廠恒耀的越南廠每天供應美系客戶約 50 到 100 輛無人計程車所需零件，零件滲透率 65%，房車只有 45%。場站也在長：Voltera 今年為叫車與 Robotaxi 車隊新增 45 MW，全美逾 86 MW。台灣的勤崴走封閉場域，前三季自駕營運營收 7,343.5 萬元，年增 133.2%。
 
-- 建議圖表：Voltera 充電容量成長＋勤崴自駕營收｜來源：[[sources/ev-news-2026-12-17-insideevs]]、[[sources/ev-news-2026-12-18-electrive-en]]、[[sources/ev-news-2026-12-18-digitimes]]
+- 建議圖表：恒耀零件滲透率與 Voltera 容量｜來源：[[sources/ev-news-2026-12-23-digitimes]]、[[sources/ev-news-2026-12-18-electrive-en]]、[[sources/ev-news-2026-12-18-digitimes]]
 
 ### 甜點（結尾：留下什麼）
 
-Robotaxi 的量還小，但分工已經成形：技術商、車廠、平台、場站各自找自己的收入。台灣的機會不在整車，而在場站設備、充電模組，以及勤崴這類封閉場域的自駕服務。接下來追三個指標：首爾月底是否如期增到 2 輛並導入江南 L3、勤崴台積電跨廠區沙盒 12-26 到期後能否續期、小馬智行 Málaga 1Q27 上線。
+Robotaxi 已經從測試走到擴車。台灣拿得到的機會在零件、場站設備和封閉場域服務，恒耀和勤崴是兩個現成案例。接下來追三件事：美國 NHTSA 對約 1,000 輛 Cybercab 的調查結論、小馬智行年底能否到 3,500 輛、柏林 2027 年何時真正開測。
 
-**金句**：Robotaxi 最後賺錢的，是握有乘客和場站的人，不是造車的人。
+**金句**：車隊每多一輛，就多一份零件、一個充電位和一組維修人力。
 
 **Q&A 預備**
 - **問：**台灣什麼時候會有 Robotaxi？ **答：**業界評估東京、新加坡、香港約 2027 年近商轉，台灣因機車密度高、監管未定會更晚；比較近的是自駕巴士與場域接駁，勤崴已在台積電廠區商轉。
@@ -51,7 +51,8 @@ Robotaxi 的量還小，但分工已經成形：技術商、車廠、平台、�
 **名詞速懂（給新人）**
 - **L4**：特定區域內系統可完全自行駕駛、不需人接手的自駕等級。
 - **Robotaxi**：無人駕駛計程車服務。
-- **沙盒**：法規例外的實驗場域，業者可在期限內測試尚未合法化的服務。
+- **KBA**：德國聯邦機動車運輸管理局，負責車輛認證與自駕測試許可。
+- **零件滲透率**：供應商在單一車款可供應零件中實際拿到的比例。
 
 ## 現況
 - 賓士、Volkswagen、Waymo 等已在歐美上路

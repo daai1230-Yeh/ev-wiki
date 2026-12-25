@@ -1,12 +1,15 @@
 # Wiki Index
 
-Last updated: 2026-12-24 | Pages: 663 | Sources: 731
+Last updated: 2026-12-25 | Pages: 668 | Sources: 734
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-25-cn-misc]] — CnEVPost 7篇＋中文2篇：比亞迪T5輕卡閃充10–70% 8分鐘；方程豹累計破70萬輛；小米增持中創新航至5.71%；蔚能REIT擴募5.58億元；理想進科威特、黎巴嫩；極氪001預售；首輛個人Cybercab。(2026-12-25)
+- [[sources/ev-news-2026-12-25-digitimes]] — Digitimes 2篇：Tesla FSD在台改稱TAD、12-28啟動道路測試；加拿大中國製電動車配額已用19,767輛。(2026-12-25)
+- [[sources/ev-news-2026-12-25-electrive-en]] — electrive 1篇：Verne×小馬智行×Uber柏林測試範圍，車型未定。(2026-12-25)
 - [[sources/ev-news-2026-12-24-electrive-en]] — electrive 6篇：德國12-22起承認Tesla輔助駕駛認證；印度研議電動卡車關稅10%→40%，三一五個月賣722輛；Tesla歐洲新車V2L；蔚來46系、Slate、奧克蘭場站補充。(2026-12-24)
 - [[sources/ev-news-2026-12-24-insideevs]] — InsideEVs 3篇：Tesla交付首輛個人Cybercab；Waymo 15城逾7,000輛、每週近100萬趟；豐田全固態維持2027–2028年量產。(2026-12-24)
 - [[sources/ev-news-2026-12-24-sustainablebus]] — Sustainable Bus 1篇：西班牙Renfe 6.603億歐元鐵路替代巴士標案二度中止。(2026-12-24)
@@ -762,6 +765,8 @@ Last updated: 2026-12-24 | Pages: 663 | Sources: 731
 ## Entities（實體）
 - [[entities/Verkor]] — 法國電池新創，Renault持股約12%；敦克爾克廠揭幕一年仍未量產（2026-12）。
 - [[entities/Cellcentric]] — 重型燃料電池系統廠，豐田、Daimler Truck、Volvo各持三分之一，2026-12獲歐盟核准。
+- [[entities/方程豹]] — 比亞迪個性化越野品牌，2026年1–11月379,566輛、年增106.55%，累計破70萬輛。
+- [[entities/欣旺達]] — 中國電池廠，理想、小米的替代供應商；小米擬持有其動力子公司5.34%。
 - [[entities/Verne]] — 克羅埃西亞Robotaxi營運商，採小馬智行系統，札格瑞布商轉，2027年初進柏林測試。
 - [[entities/Holon]] — 德國Benteler旗下L4自駕接駁車廠，2027-01起供漢堡10輛試運。
 - [[entities/Hamburger Hochbahn]] — 漢堡市營公共運輸業者，432輛電巴；漢堡全市710輛，為德國城市之冠。
