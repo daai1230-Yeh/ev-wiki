@@ -886,40 +886,40 @@ Last updated: 2026-12-28 | Pages: 672 | Sources: 737
 - [[concepts/台灣電動車供應鏈廠商]] — 打入電動車 Tier 1／2 的台廠與台灣整車廠：交貨產品、對象、上市櫃別（ARTC 名單）、✅確定交貨／🟡已獲訂單／⚪合作標示。
 
 ### 地理市場／
-- [[concepts/地理市場/歐洲EV市場]] — EU Q1 +32.5%；5 月德國 25%/英國 27.3%；Citroën <€15K 電動 2CV 確認；歐洲電池成本高中國 30%；中國品牌接管閒置工廠。
-- [[concepts/地理市場/歐洲EV政策]] — 2030 年電池產能目標腰斬，轉向「納入並規範」中國技術。
-- [[concepts/地理市場/美國EV市場與政策]] — Tesla Model S/X 正式停產；本田全面撤退（Afeela/0 Series/Prologue 全部取消）；日產 Mississippi 完全取消；日系廠集體退出北美 EV 本地化。
-- [[concepts/地理市場/北美EV關稅與政策]] — 首批中國 EV 落地加拿大（奇瑞/吉利 Lotus，6.1% 配額）；Tesla Model 3 比美國便宜 31%；美國廢止 $7,500 補貼後本地 EV 產能幾乎全面停滯。
-- [[concepts/地理市場/中國EV市場競爭格局]] — 比亞迪 Q1 淨利-55%；迭代速度戰；比亞迪發布 4nm 智駕晶片；小鵬更名「小鵬集團」轉型「物理AI」；30 家主導，內捲至 2027 年底。
-- [[concepts/地理市場/中國EV出海策略]] — 4 月出口 43 萬輛（+110%，史上最高）；SAIC 建西班牙廠；奇瑞 Sunderland 代工確認；BYD 列入 DoD 軍工名單；澳洲首次超越日系車；BYD 匈牙利廠勞工爭議（CLW報告）。
-- [[concepts/地理市場/東南亞EV市場]] — GWM Ora 5 泰國量產（Rayong 廠，80K 年產能）；馬來西亞 CBU 新規；比亞迪泰國廠 vs 馬來西亞停工；Leapmotor C10 馬來西亞在地組裝（Stellantis 東協首款）。
-- [[concepts/地理市場/印度EV市場]] — Tesla 退出設廠；Honda 大反攻；Tata 引入奇瑞平台開發 Avinya（2027）；FY2026 245 萬輛（+25%）。
-- [[concepts/地理市場/台灣EV市場]] — Tesla 稱霸（77.5%）；電動化進度嚴重落後：2025 年 EV 8.1%（目標 10%）、電動機車 7%（目標 20%）。
+- [[concepts/歐洲EV市場]] — EU Q1 +32.5%；5 月德國 25%/英國 27.3%；Citroën <€15K 電動 2CV 確認；歐洲電池成本高中國 30%；中國品牌接管閒置工廠。
+- [[concepts/歐洲EV市場#法規與政策|歐洲EV政策]] — 2030 年電池產能目標腰斬，轉向「納入並規範」中國技術。
+- [[concepts/美國EV市場與政策]] — Tesla Model S/X 正式停產；本田全面撤退（Afeela/0 Series/Prologue 全部取消）；日產 Mississippi 完全取消；日系廠集體退出北美 EV 本地化。
+- [[concepts/北美EV關稅與政策]] — 首批中國 EV 落地加拿大（奇瑞/吉利 Lotus，6.1% 配額）；Tesla Model 3 比美國便宜 31%；美國廢止 $7,500 補貼後本地 EV 產能幾乎全面停滯。
+- [[concepts/中國EV市場競爭格局]] — 比亞迪 Q1 淨利-55%；迭代速度戰；比亞迪發布 4nm 智駕晶片；小鵬更名「小鵬集團」轉型「物理AI」；30 家主導，內捲至 2027 年底。
+- [[concepts/中國EV出海策略]] — 4 月出口 43 萬輛（+110%，史上最高）；SAIC 建西班牙廠；奇瑞 Sunderland 代工確認；BYD 列入 DoD 軍工名單；澳洲首次超越日系車；BYD 匈牙利廠勞工爭議（CLW報告）。
+- [[concepts/東南亞EV市場]] — GWM Ora 5 泰國量產（Rayong 廠，80K 年產能）；馬來西亞 CBU 新規；比亞迪泰國廠 vs 馬來西亞停工；Leapmotor C10 馬來西亞在地組裝（Stellantis 東協首款）。
+- [[concepts/印度EV市場]] — Tesla 退出設廠；Honda 大反攻；Tata 引入奇瑞平台開發 Avinya（2027）；FY2026 245 萬輛（+25%）。
+- [[concepts/台灣EV市場]] — Tesla 稱霸（77.5%）；電動化進度嚴重落後：2025 年 EV 8.1%（目標 10%）、電動機車 7%（目標 20%）。
 
 ### 車輛類型／
-- [[concepts/車輛類型/電動巴士市場]] — Zenobē×Vectalia €1.2 億西班牙 BaaS；拉美近 10,000 輛；Karsan FIFA Atlanta；NY 校車延遲 5 年；MAN 維爾紐斯 112 輛；Ebusco going concern。
-- [[concepts/車輛類型/電動卡車市場]] — Tesla Semi 量產（$260K，50K/年）；英國 Moto 15 個 eHGV 超級樞紐；Daimler eActros Lowliner（2027，500km）；Scania 法國 €7,000 萬廠；Milence Paris-Berlin 電比柴便宜。
-- [[concepts/車輛類型/電動商用車]] — 電動巴士、電動貨車、電動機車的整體概覽。
-- [[concepts/車輛類型/平價電動車市場]] — 人民幣 10 萬以下純電車市場，比亞迪與奇瑞正面交鋒。
-- [[concepts/車輛類型/Robotaxi自動計程車]] — Tesla 德州僅 42 輛（vs 承諾 1,000+）；Uber×WeRide 馬德里歐洲首發；豐田×Tier IV e-Palette L4（FY2027）；Waymo 每週 50 萬次付費。
+- [[concepts/電動巴士市場]] — Zenobē×Vectalia €1.2 億西班牙 BaaS；拉美近 10,000 輛；Karsan FIFA Atlanta；NY 校車延遲 5 年；MAN 維爾紐斯 112 輛；Ebusco going concern。
+- [[concepts/電動卡車市場]] — Tesla Semi 量產（$260K，50K/年）；英國 Moto 15 個 eHGV 超級樞紐；Daimler eActros Lowliner（2027，500km）；Scania 法國 €7,000 萬廠；Milence Paris-Berlin 電比柴便宜。
+- [[concepts/電動商用車]] — 電動巴士、電動貨車、電動機車的整體概覽。
+- [[concepts/平價電動車市場]] — 人民幣 10 萬以下純電車市場，比亞迪與奇瑞正面交鋒。
+- [[concepts/Robotaxi自動計程車]] — Tesla 德州僅 42 輛（vs 承諾 1,000+）；Uber×WeRide 馬德里歐洲首發；豐田×Tier IV e-Palette L4（FY2027）；Waymo 每週 50 萬次付費。
 
 ### 電池與技術／
-- [[concepts/電池與技術/電池技術路線]] — SVOLT 半固態 2026-09 量產（300 Wh/kg）；贛鋒 500 Wh/kg 試產；VW 引進三星SDI 歐製方形電池（三足鼎立）；Waymo B2U 二次利用+科羅拉多立法。
-- [[concepts/電池與技術/鈉離子電池]] — 2026 年規模化元年，中科院 PNE 突破熱失控問題。
-- [[concepts/電池與技術/氫燃料電池商用車]] — FCV 適合重型長途運輸，中韓主導，豐田布局歐洲。
-- [[concepts/電池與技術/ADAS智駕系統]] — L2/L2+ 2035 年主導 65%（Counterpoint）；Rivian 考慮中美合資生產 LiDAR；Smart Eye 全艙感知 2027 量產；比亞迪發布 4nm 智駕晶片（自研去NVIDIA化）。
-- [[concepts/電池與技術/自動駕駛安全監管]] — NHTSA 事後調查機制，Tesla ASS 結案為重要里程碑。
-- [[concepts/電池與技術/自動召喚功能]] — Tesla ASS 功能，1% 事故率，已通過 NHTSA 審查。
-- [[concepts/電池與技術/電池交換技術]] — 本田/鈴木/山葉共同推動 Gachaco；河內 1,000 站全市計畫；Hanoi BSS 是越南 E2W 發展關鍵。
+- [[concepts/電池技術路線]] — SVOLT 半固態 2026-09 量產（300 Wh/kg）；贛鋒 500 Wh/kg 試產；VW 引進三星SDI 歐製方形電池（三足鼎立）；Waymo B2U 二次利用+科羅拉多立法。
+- [[concepts/鈉離子電池]] — 2026 年規模化元年，中科院 PNE 突破熱失控問題。
+- [[concepts/氫燃料電池商用車]] — FCV 適合重型長途運輸，中韓主導，豐田布局歐洲。
+- [[concepts/ADAS智駕系統]] — L2/L2+ 2035 年主導 65%（Counterpoint）；Rivian 考慮中美合資生產 LiDAR；Smart Eye 全艙感知 2027 量產；比亞迪發布 4nm 智駕晶片（自研去NVIDIA化）。
+- [[concepts/自動駕駛安全監管]] — NHTSA 事後調查機制，Tesla ASS 結案為重要里程碑。
+- [[concepts/自動召喚功能]] — Tesla ASS 功能，1% 事故率，已通過 NHTSA 審查。
+- [[concepts/充電基礎建設|電池交換技術]] — 本田/鈴木/山葉共同推動 Gachaco；河內 1,000 站全市計畫；Hanoi BSS 是越南 E2W 發展關鍵。
 - [[concepts/CBAM碳邊境調整機制]] — 歐盟碳邊境調整機制：2026年上路，列管鋼鋁等六類；汽車相關73/76章已列管、8708未列管，2028年擬擴下游180項；台灣零組件出口歐盟114年年減11.3%。
 - [[concepts/SDV軟體定義汽車]] — SDV入門：在電動車的五種作用、三代電子架構、ADAS/IVI艙駕融合、區域ECU設計與節點連結、各國車廠白話進度、台灣切入點。
 - [[concepts/電池回收]] — Redwood Materials（北美市場領袖）裁員並轉向 BESS；廢舊電池回收量不足規模化，商業化節奏落後預期。
 - [[concepts/人形機器人]] — BYD 秘密研發 4 年後宣布進軍；A-PRO Hot-Swap 換電設計；中國車廠（小鵬/理想/BYD）全面進軍；GM×Fanuc 工廠自動化。
 
 ### 基礎設施與供應鏈／
-- [[concepts/基礎設施與供應鏈/充電基礎建設]] — 歐洲 V2G 商業化（BMW×E.ON）；Tesla Basecharger 125kW；Rocsys M1 機器人充電；Moto UK £5 億擴建；河內 1,000 BSS。
-- [[concepts/基礎設施與供應鏈/儲能市場]] — Q1 2026 全球 195.5 GWh（+78%）；LGES +253%；家用 ESS +209%；AI 資料中心+能源危機雙引擎。
-- [[concepts/基礎設施與供應鏈/車用半導體供應鏈]] — 中國廠商引入歐洲技術（英飛凌SONOS），布局車用供應鏈。
+- [[concepts/充電基礎建設]] — 歐洲 V2G 商業化（BMW×E.ON）；Tesla Basecharger 125kW；Rocsys M1 機器人充電；Moto UK £5 億擴建；河內 1,000 BSS。
+- [[concepts/儲能市場]] — Q1 2026 全球 195.5 GWh（+78%）；LGES +253%；家用 ESS +209%；AI 資料中心+能源危機雙引擎。
+- [[concepts/車用半導體供應鏈]] — 中國廠商引入歐洲技術（英飛凌SONOS），布局車用供應鏈。
 
 ---
 
