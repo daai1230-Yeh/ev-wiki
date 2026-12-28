@@ -3368,3 +3368,20 @@ Pages 375 → 406，Sources 315 → 346
 - [[countries/韓國]]：坡道與市場換 Model Y 降價 28.2%；「產業」補 Posco Future M
 - [[countries/日本]]：三點全換（原卡停在 11-18）為油電加碼與 Racco／補助停收與歐盟門檻／EVMJ 與 Archion
 - [[countries/加拿大]]：坡道與市場換配額用掉四成；「政策」換補助產地條件
+
+## [2026-12-28] ingest | EV News 2026-12-25～28 CnEVPost＋中文綜合＋Digitimes＋electrive（13篇原文，3個來源摘要頁）
+- Summary pages: [[sources/ev-news-2026-12-28-cn-misc]], [[sources/ev-news-2026-12-28-digitimes]], [[sources/ev-news-2026-12-28-electrive-en]]
+- Raw assets: 13 篇（raw/assets/2026-12-25-*、2026-12-27-*、2026-12-28-*；清單見 tools/ingest/out/new.json）
+- Pages updated: [[concepts/ADAS智駕系統]], [[concepts/車用半導體供應鏈]], [[concepts/充電基礎建設]], [[concepts/Robotaxi自動計程車]], [[concepts/電動巴士市場]], [[concepts/台灣EV市場]], [[concepts/電動卡車市場]], [[concepts/台灣電動車供應鏈廠商]], [[entities/比亞迪]], [[entities/地平線]], [[entities/蔚來]], [[entities/小米汽車]], [[entities/Cybercab]], [[entities/Solaris]], [[entities/鴻海]]
+- Countries updated: [[countries/台灣]], [[countries/韓國]]
+- New pages created: [[entities/鴻華先進]]
+- Key additions: 比亞迪城市領航免費推送 300 萬用戶；認購地平線 0.71%；高速閃充站 3,000 座；Cybercab 設計定案與私人車主合約限制；基隆 30 輛 MODEL T 啟用
+- 同一事件：比亞迪×地平線（CnEVPost 與經濟日報併寫）；首輛私人 Cybercab（見 12-24 insideevs、12-25 cn-misc）；格丁尼亞 Solaris（見 12-23 sustainablebus）
+- 性質註記：electrive 年度熱門文章為回顧稿，未用來更新 concept 數字；Cybercab 供應鏈說法來自未具名業者；韓國電動重卡為單一車輛案例
+- 待核對（新增2）：Cybercab 每英里成本目標（0.3 vs 0.2 美元，口徑差異）；Kia EV3 台灣售價（待官方確認）
+- 備註：dedupe 86 篇重複未 ingest；被覆寫的舊 raw 檔未 stage；台灣供應鏈頁更新鴻華先進一列；ADAS 卡片「L3」一點補上 2028 年掛牌時程
+- 坡道: 比亞迪 12 月 27 日起，免費替 300 萬名車主加裝城市領航輔助駕駛。最便宜的適用車款海鷗，起價只要 65,900 元人民幣。業界朋友要重算智駕選配還能收多少錢；新朋友先記住，這套系統仍屬輔助駕駛，開車的人要負責。
+- 發現: 比亞迪花約 3.9 億港元認購地平線 0.71% 股權，權證全數行使後約 7.8 億港元。地平線供應比亞迪入門智駕晶片，雙方已量產逾 30 款車。小米 12 月也把中創新航持股從 1.78% 提高到 5.71%。車廠先買電池廠股份，現在買到晶片廠，沒有入股的車廠要提早談產能。
+- 發現: 台系零件業者說 Tesla Cybercab 設計已定案，每輛車採用的零件金額高於 Model 3 和 Model Y。業者期待百萬輛規模，高盛估 2030 年全球商用無人計程車合計約 100 萬輛。這個期待偏高，廠商擴產前要先看美國監管機關怎麼認定無方向盤車輛。
+- 發現: 基隆 12 月 24 日啟用 30 輛鴻華 MODEL T 電動公車，2 月簽約、11 月交完。鴻華電巴累計 252 輛，華德已逾千輛。基隆多坡又有鹽害，鴻華可以拿這裡的妥善率去談日本訂單。
+- 甜點: 台灣廠商要搶在車廠設計階段進場，Cybercab 的零件名單定了，後來的人很難補位。電巴業者可以把基隆的爬坡能耗和妥善率整理成外銷資料。接下來追三件事：12 月 29 日騰勢 Z 定價、2027 年 2 月底比亞迪推送進度、2027 年 7 月 1 日中國自動駕駛安全要求生效。

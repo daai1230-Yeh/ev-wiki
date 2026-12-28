@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs, ev-news-2026-12-25-cn-misc]
-updated: 2026-12-25
+sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs, ev-news-2026-12-25-cn-misc, ev-news-2026-12-28-digitimes]
+updated: 2026-12-28
 ---
 
 # Cybercab
@@ -142,6 +142,20 @@ updated: 2026-12-25
 **觀察**：下一批個人交車（評測者 Marques Brownlee 預計年底前後）；NHTSA 結論。
 
 - 參見：[[sources/ev-news-2026-12-25-cn-misc]] | [[entities/NHTSA]] | [[sources/ev-news-2026-12-24-insideevs]]
+
+### 設計定案、供應商提前綁定；私人車主受合約限制（2026-12）
+
+> **結論**：台系零件業者稱 Cybercab 設計已定案，單車採用金額高於 Model 3/Y；首波私人車主買到所有權，但不能自由轉售，也不能載客營利。
+
+**主因**：
+- 供應鏈：供應商從設計階段參與，可打入的零件較多，Tesla 靠製造效率降本（業者說法，未具名、無金額）→ 設計定案後，新供應商切入的空間變小。
+- 規模：業者看好百萬輛起跳，等於高盛預估 2030 年全球商用無人計程車總量約 100 萬輛 → 這個預期偏樂觀，不宜當成訂單依據。
+- 合約：未經同意轉售至少罰 5 萬美元，約為車價 1.7 倍；Tesla 可依自行認定的市價回購 → 二手市場由 Tesla 控制。
+- 充電：沒有車載充電器，只能用直流快充 → 私人車主依賴公共或 Tesla 快充站。
+
+**觀察**：NHTSA 對約 1,000 輛自我認證的審查結論；12-15 奧斯汀護欄事故原因；2027 年第 2 季是否開放私人車輛載客。
+
+- 參見：[[sources/ev-news-2026-12-28-digitimes]] | [[entities/Tesla]] | [[entities/NHTSA]] | [[concepts/Robotaxi自動計程車]]
 
 ## Related
 - [[entities/Tesla]]

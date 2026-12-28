@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [ev-news-2026-11-24-electrive-en, ev-news-ebus-2026-06-17-30, ev-news-2026-09-01-electrive-en, ev-news-2026-09-02-electrive-en, ebus-global-jun2026, ev-news-2026-10-01-30-sustainablebus, ev-news-2026-11-02-24-sustainablebus, ev-news-2026-11-26-sustainablebus, sustainable-bus-magazine-2026-11]
-updated: 2026-11-30
+sources: [ev-news-2026-11-24-electrive-en, ev-news-ebus-2026-06-17-30, ev-news-2026-09-01-electrive-en, ev-news-2026-09-02-electrive-en, ebus-global-jun2026, ev-news-2026-10-01-30-sustainablebus, ev-news-2026-11-02-24-sustainablebus, ev-news-2026-11-26-sustainablebus, sustainable-bus-magazine-2026-11, ev-news-2026-12-28-electrive-en]
+updated: 2026-12-28
 ---
 
 # Solaris
@@ -68,6 +68,22 @@ updated: 2026-11-30
 **觀察**：Altoona 測試認證時程；Elmira 首台美國製車。
 
 - 參見：[[sources/sustainable-bus-magazine-2026-11]] | [[concepts/電動巴士市場]] | [[countries/美國]]
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 格丁尼亞 20 輛純電公車（2026-12）
+
+> **結論**：Solaris 取得波蘭格丁尼亞 20 輛純電公車，簽約後一年內交付，採購以補助到位為前提。
+
+**主因**：
+- 車型：10.5 m 4 輛、12 m 9 輛、18 m 7 輛；18 m 款電池最高 800 kWh、最多載客 145 人 → 一張訂單涵蓋三種車長，考驗混線排程。
+- 客戶關係：該市已用逾 110 輛 Trollino 無軌電車，另有 16 輛柴油公車待交 → 既有車隊有利 Solaris 續單，營運商也還沒停購柴油車。
+
+**觀察**：補助結果；第二批 20 輛是否啟動。
+
+- 參見：[[sources/ev-news-2026-12-28-electrive-en]] | [[sources/ev-news-2026-12-23-sustainablebus]] | [[concepts/電動巴士市場]]
 
 ## Related
 - [[concepts/電動巴士市場]]

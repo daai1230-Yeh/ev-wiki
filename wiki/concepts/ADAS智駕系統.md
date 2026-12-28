@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en, ev-news-2026-12-25-digitimes]
-updated: 2026-12-25
+sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en, ev-news-2026-12-25-digitimes, ev-news-2026-12-28-cn-misc]
+updated: 2026-12-28
 ---
 
 # ADAS 智駕系統（Advanced Driver Assistance System）
@@ -28,9 +28,9 @@ Tesla 的輔助駕駛 12 月 28 日起在台灣道路實測，40 個場景、4 �
 
 #### 二、中國以 L3 搶責任轉移先機
 
-比亞迪、享界、長安深藍等已以 120 km/h 進入 L3 公路測試；上汽奧迪 E7X 用 Momenta 的 R7 世界模型取得上海 L3 路測牌照，是奧迪品牌第一款 L3 測試車。外資品牌的追趕路線分成兩條：直接採用中國方案，或像現代汽車一樣承認落後、自研追趕。
+比亞迪、享界、長安深藍等已以 120 km/h 進入 L3 公路測試；上汽奧迪 E7X 用 Momenta 的 R7 世界模型取得上海 L3 路測牌照，是奧迪品牌第一款 L3 測試車。不過比亞迪自己估計，消費者買得到的 L3 車要到 2028 年才可望掛牌，現在賣的「L3 架構」車也不能靠 OTA 升級（2026-12-28 更新）。外資品牌的追趕路線分成兩條：直接採用中國方案，或像現代汽車一樣承認落後、自研追趕。
 
-- 建議圖表：中國 L3 路測車廠與時速一覽表｜來源：[[sources/ev-news-2026-12-07-electrive-en]]、[[sources/ev-news-2026-12-08-cn-misc]]、[[sources/ev-news-2026-12-08-digitimes]]
+- 建議圖表：中國 L3 路測車廠與時速一覽表｜來源：[[sources/ev-news-2026-12-07-electrive-en]]、[[sources/ev-news-2026-12-08-cn-misc]]、[[sources/ev-news-2026-12-08-digitimes]]、[[sources/ev-news-2026-12-28-cn-misc]]
 
 #### 三、晶片：車廠想自己掌握設計
 
@@ -746,6 +746,20 @@ Tesla計畫與FSD v15同步上線自研AI地圖；NVIDIA Hyperion／Alpamayo夥�
 **觀察**：2027 年第 1 季送審結果；台灣是否把駕駛行為指標變成其他車廠 L2 上市的共同要求。
 
 - 參見：[[sources/ev-news-2026-12-25-digitimes]] | [[countries/台灣]] | [[entities/Tesla]] | [[concepts/自動駕駛安全監管]]
+
+### 比亞迪把城市領航下放到 6.59 萬元車款（2026-12）
+
+> **結論**：比亞迪 12-27 起對 300 萬名天神之眼 C 用戶免費推送城市領航，最低價車款是 65,900 元人民幣的海鷗；同時公司把消費者 L3 掛牌時間估在 2028 年。
+
+**主因**：
+- 普及：輔助駕駛車型累計逾 441 萬輛，這次涵蓋其中約三分之二 → 城市領航由高階選配變成入門車免費功能，其他車廠更難單獨收費。
+- 硬體：C 版 100 TOPS、無光達，A 版為 600 TOPS、3 顆光達 → 入門市場靠純視覺與壓縮後的模型，光達需求留在中高階。
+- 責任：一年安全兜底只給 A、B 版 → 功能下放，但車廠沒有同步承擔 C 版的事故責任。
+- L3：安全要求 2027-07-01 生效後才能啟動合規測試，現售「L3 架構」車款不能靠 OTA 升級 → 目前的 L3 宣傳與可掛牌產品之間，至少還有一年以上落差。
+
+**觀察**：2027 年 2 月底三批推送是否完成；C 版的使用率與事故數據；7-01 後首批送測車款。
+
+- 參見：[[sources/ev-news-2026-12-28-cn-misc]] | [[entities/比亞迪]] | [[entities/地平線]]
 
 ## Related
 - [[concepts/SDV軟體定義汽車]]

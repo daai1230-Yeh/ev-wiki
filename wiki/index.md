@@ -1,12 +1,15 @@
 # Wiki Index
 
-Last updated: 2026-12-25 | Pages: 668 | Sources: 734
+Last updated: 2026-12-28 | Pages: 672 | Sources: 737
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-28-cn-misc]] — CnEVPost 4篇＋中文5篇：比亞迪城市領航下放300萬用戶、增持地平線、高速閃充站3,000座；蔚來ES9達5萬輛；基隆30輛鴻華電巴啟用（累計252輛）；Kia EV3台灣重置價114.9萬元起；韓國電動重卡滿一年。(2026-12-28)
+- [[sources/ev-news-2026-12-28-digitimes]] — Digitimes 2篇：Cybercab設計定案、單車採用金額高於Model 3/Y；私人車主轉售受限、無車載充電器。(2026-12-28)
+- [[sources/ev-news-2026-12-28-electrive-en]] — electrive 2篇：Solaris格丁尼亞20輛電巴待補助；2026年熱門文章回顧。(2026-12-28)
 - [[sources/ev-news-2026-12-25-cn-misc]] — CnEVPost 7篇＋中文2篇：比亞迪T5輕卡閃充10–70% 8分鐘；方程豹累計破70萬輛；小米增持中創新航至5.71%；蔚能REIT擴募5.58億元；理想進科威特、黎巴嫩；極氪001預售；首輛個人Cybercab。(2026-12-25)
 - [[sources/ev-news-2026-12-25-digitimes]] — Digitimes 2篇：Tesla FSD在台改稱TAD、12-28啟動道路測試；加拿大中國製電動車配額已用19,767輛。(2026-12-25)
 - [[sources/ev-news-2026-12-25-electrive-en]] — electrive 1篇：Verne×小馬智行×Uber柏林測試範圍，車型未定。(2026-12-25)
@@ -863,6 +866,7 @@ Last updated: 2026-12-25 | Pages: 668 | Sources: 734
 - [[entities/鈴木]] — 日本小型車廠，2026年度上半年全球182萬輛居日本第二（印度約六成）；Ignis純電2027夏登歐、2029年日本自製LFP。
 - [[entities/華為]] — 引望（乾崑ADS、星馳L2）智駕平台，搭載車輛逾200萬輛、合作26品牌62款車。
 - [[entities/江淮汽車]] — 華為尊界代工方、福斯合資上汽安徽；尊界2026-12召回25,321輛，並代工瑪莎拉蒂中國車款（2028）。
+- [[entities/鴻華先進]] — 鴻海與裕隆合作的電動車公司（上市 2258），Foxtron 乘用車、MODEL T 電巴累計 252 輛、代工三菱 ASX VR-e 出口澳紐。
 - [[entities/鴻海]] — 台灣製造巨頭，與三菱FUSO合作電動巴士，目標外銷東南亞；Cavira 乘用車 2026 年上市。
 - [[entities/三菱FUSO]] — 日本商用車廠，與鴻海各 50% 合資開發電動大巴。
 - [[entities/三一]] — 中國工程機械與重卡廠，印度重型電動卡車銷量居首（五個月722輛），並進軍歐洲。

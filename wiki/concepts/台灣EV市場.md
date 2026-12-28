@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-digitimes]
-updated: 2026-12-25
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-digitimes, ev-news-2026-12-28-cn-misc]
+updated: 2026-12-28
 ---
 
 # 台灣 EV 市場
@@ -307,6 +307,18 @@ Gogoro 前 11 月賣 30,530 輛，年增近 20%，已超過去年全年，今年
 **觀察**：桃園 2027 年汰換輛數；立凱電台南廠 2027 上半年良率（目標 99%）。
 
 - 參見：[[sources/ev-news-2026-12-22-cn-misc]] | [[sources/ev-news-2026-12-22-digitimes]] | [[entities/立凱電]]
+
+### Kia EV3 重置價 114.9 萬元起，壓在 Bria 高階（2026-12）
+
+> **結論**：保發中心登錄 Kia EV3 三車型重置價 114.9 萬～149.9 萬元，入門版與 Foxtron Bria 四驅最高階同價；這是保險計費價，實際售價未公布。
+
+**主因**：
+- 價格帶：Bria 為 89.9 萬～114.9 萬元 → 若售價接近重置價，EV3 會落在 Bria 之上，主要對手是 Cavira（123.9 萬與 138.9 萬元）。
+- 時點：小客車購車補助 2027 年目標由 3,610 輛降到 285 輛 → 新車更要靠定價，不能靠補助。
+
+**觀察**：台灣森那美起亞公布的售價、上市日與電池規格。
+
+- 參見：[[sources/ev-news-2026-12-28-cn-misc]] | [[sources/ev-news-2026-11-04-digitimes]] | [[entities/鴻華先進]]
 
 ## Related
 - [[entities/Tesla]]
