@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en, ev-news-2026-12-25-digitimes, ev-news-2026-12-28-cn-misc]
-updated: 2026-12-28
+sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en, ev-news-2026-12-25-digitimes, ev-news-2026-12-28-cn-misc, ev-news-2026-12-29-cn-misc]
+updated: 2026-12-29
 ---
 
 # ADAS 智駕系統（Advanced Driver Assistance System）
@@ -760,6 +760,19 @@ Tesla計畫與FSD v15同步上線自研AI地圖；NVIDIA Hyperion／Alpamayo夥�
 **觀察**：2027 年 2 月底三批推送是否完成；C 版的使用率與事故數據；7-01 後首批送測車款。
 
 - 參見：[[sources/ev-news-2026-12-28-cn-misc]] | [[entities/比亞迪]] | [[entities/地平線]]
+
+### 蔚來 NWM 3.0 一次覆蓋新舊兩種晶片平台（2026-12）
+
+> **結論**：NWM 3.0 由 11 月發表走到 12-28 推送，逾 80 萬名用戶同步更新，舊車不再被排除在新一代智駕之外。
+
+**主因**：
+- 涵蓋：輝達 Orin X 與自研神璣 NX9031 同步發布 → 對照比亞迪向 300 萬名平價車用戶推城市領航，中國車廠同時往低價車與舊車擴散。
+- 使用：11 月城區里程為 1 月的 5 倍，複雜場景介入率較前版減 40%（公司說法） → 使用率上升後，責任歸屬與訂閱收費會更受關注。
+- 台灣：Tesla TAD 測試里程補充為至少 5,600 公里，車安中心不主動認定系統等級 → 等級由業者宣告、功能由主管機關驗證。
+
+**觀察**：NWM 3.0 實際接管數據；台灣 2027 年第 1 季測試結果。
+
+- 參見：[[sources/ev-news-2026-12-29-cn-misc]] | [[entities/蔚來]] | [[sources/ev-news-2026-12-25-digitimes]]
 
 ## Related
 - [[concepts/SDV軟體定義汽車]]

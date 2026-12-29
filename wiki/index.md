@@ -1,12 +1,16 @@
 # Wiki Index
 
-Last updated: 2026-12-28 | Pages: 672 | Sources: 737
+Last updated: 2026-12-29 | Pages: 678 | Sources: 741
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-29-cn-misc]] — CnEVPost 8篇＋中文2篇：零跑年銷破100萬輛、2027年目標140萬；零跑傳談巧克力換電；李想1.03億股選擇權綁市值；小鵬Xenith晶片外供；蔚來NWM 3.0推送80萬用戶；蔚能ABS 13.7億元；寧德時代鈉電儲能進法國；新石器延攬郎咸朋。(2026-12-29)
+- [[sources/ev-news-2026-12-29-digitimes]] — Digitimes 4篇：日產傳同時與本田、豐田談合作；剛果收緊鈷出口、興能高毛利率降至10.8%；富智康CES展L4用TCU；豐田元町工廠2029–2033停線翻修。(2026-12-29)
+- [[sources/ev-news-2026-12-29-insideevs]] — InsideEVs 4篇：2027年美國約20款新電動車；BMW iX5官網續航456英里；比亞迪李柯談赴美設廠；吉利招待試駕稿。(2026-12-29)
+- [[sources/ev-news-2026-12-29-research]] — 智庫5篇：ICCT中國重卡13種應用（中長途占51%、滲透率多數≤1%）、印度公路評論；Benchmark摘要：Volvo根特廠75%售吉利、黑粉出口管制、馬達磁石回收缺口。(2026-12-29)
 - [[sources/ev-news-2026-12-28-cn-misc]] — CnEVPost 4篇＋中文5篇：比亞迪城市領航下放300萬用戶、增持地平線、高速閃充站3,000座；蔚來ES9達5萬輛；基隆30輛鴻華電巴啟用（累計252輛）；Kia EV3台灣重置價114.9萬元起；韓國電動重卡滿一年。(2026-12-28)
 - [[sources/ev-news-2026-12-28-digitimes]] — Digitimes 2篇：Cybercab設計定案、單車採用金額高於Model 3/Y；私人車主轉售受限、無車載充電器。(2026-12-28)
 - [[sources/ev-news-2026-12-28-electrive-en]] — electrive 2篇：Solaris格丁尼亞20輛電巴待補助；2026年熱門文章回顧。(2026-12-28)
@@ -766,6 +770,8 @@ Last updated: 2026-12-28 | Pages: 672 | Sources: 737
 ---
 
 ## Entities（實體）
+- [[entities/Volvo Cars]] — 吉利控股旗下瑞典豪華車廠；2026-12將根特廠75%與成都廠售予吉利，第三季營業虧損56億克朗。
+- [[entities/蔚能]] — 蔚來、寧德時代等合資的電池資產公司，管理逾67 GWh租賃電池，以REIT與ABS籌資。
 - [[entities/Verkor]] — 法國電池新創，Renault持股約12%；敦克爾克廠揭幕一年仍未量產（2026-12）。
 - [[entities/Cellcentric]] — 重型燃料電池系統廠，豐田、Daimler Truck、Volvo各持三分之一，2026-12獲歐盟核准。
 - [[entities/方程豹]] — 比亞迪個性化越野品牌，2026年1–11月379,566輛、年增106.55%，累計破70萬輛。
