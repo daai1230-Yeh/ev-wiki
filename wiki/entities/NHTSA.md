@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [tesla-ass-nhtsa-probe-closed, ev-news-2026-10-06-digest, ev-news-2026-11-02-cn-misc]
-updated: 2026-11-02
+sources: [tesla-ass-nhtsa-probe-closed, ev-news-2026-10-06-digest, ev-news-2026-11-02-cn-misc, ev-news-2026-12-30-digitimes, ev-news-2026-12-30-insideevs]
+updated: 2026-12-30
 ---
 
 # NHTSA（美國國家公路交通安全管理局）
@@ -22,7 +22,24 @@ NHTSA 是電動車自動駕駛功能在美國市場上市的關鍵監管關卡�
 
 | 時間 | 對象 | 功能 | 結果 |
 |------|------|------|------|
+| 2025-09 起 | Tesla | 電子門把（約 370 萬輛） | 2026-12-28 升級為工程分析，未結案 |
 | 2025 初 | Tesla | Actual Smart Summon（ASS） | 2026-04 結案，不採取行動 |
+
+## 2026-12 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### Tesla 門把調查升級為工程分析（2026-12）
+
+> **結論**：NHTSA 12-28 將 2025-09 啟動的門把調查升級，車數由 17.43 萬輛增到約 370 萬輛，並承諾制定逃生機制規則。
+
+**主因**：
+- 程序：初步調查 → 工程分析 → 要求召回或結案；這一階段可做實體測試、調閱原廠資料並與他廠比較。
+- 事證：34 起投訴、29 起受困 → Tesla 提交的資料顯示實際數量更多。
+
+**觀察**：是否要求召回；規則制定公告。
+
+- 參見：[[sources/ev-news-2026-12-30-digitimes]] | [[sources/ev-news-2026-12-30-insideevs]] | [[entities/Tesla]] | [[countries/美國]]
 
 ## Related
 - [[entities/Tesla]]

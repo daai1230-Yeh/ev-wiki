@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-electrive-en, ev-news-2026-12-23-electrive-en]
-updated: 2026-12-23
+sources: [renault-flexis-acquisition-2026, ev-news-2026-06-27-29-en, ev-news-2026-07-09, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-electrive-en, ev-news-2026-09-29-electrive-en, ev-news-2026-10-05-electrive-en, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-15-electrive-en, ev-news-2026-10-20-digest, ev-news-2026-11-11-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-12-17-electrive-en, ev-news-2026-12-18-electrive-en, ev-news-2026-12-23-electrive-en, ev-news-2026-12-30-electrive-en]
+updated: 2026-12-30
 ---
 
 # Renault（雷諾）
@@ -201,6 +201,18 @@ Renault集團與EDF明年夏季在法國推出雙向充電套裝（車＋壁掛�
 **觀察**：Verkor 樣品驗證結果。
 
 - 參見：[[sources/ev-news-2026-12-23-electrive-en]] | [[entities/Verkor]] | [[entities/LGES]]
+
+### Alpine A390 立即禁駛（2026-12）
+
+> **結論**：Renault 旗下 Alpine 12-24 要求 A390 車主立即停駛，原因是後軸逆變器零件可能過熱起火；媒體報導約 2,200 輛。
+
+**主因**：
+- 範圍：法國 1,783 輛、已交付 1,152 輛 → 約三分之一尚未交到客戶手上，可在交車前處理。
+- 處置：原廠拖運、免費檢修並提供代步車；截至 12-26 沒有起火案例 → 6 月才因前保險桿焊縫召回，半年內第二次，對新品牌口碑不利。
+
+**觀察**：德國 KBA 公告；逆變器供應商與維修完成時間。
+
+- 參見：[[sources/ev-news-2026-12-30-electrive-en]] | [[countries/歐洲]]
 
 ## Related
 - [[entities/Volkswagen]]
