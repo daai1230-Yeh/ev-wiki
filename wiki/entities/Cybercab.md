@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs, ev-news-2026-12-25-cn-misc, ev-news-2026-12-28-digitimes]
-updated: 2026-12-28
+sources: [tesla-cybercab-specs-2026, tesla-robotaxi-texas-reality-2026, av-physical-ai-trends-2026, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-27-29-electrive-en, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-07-08-digest, ev-news-2026-09-09-electrive-en, ev-news-2026-09-22-electrive-en, ev-news-2026-10-06-digest, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-11-02-cn-misc, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-18-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-12-24-insideevs, ev-news-2026-12-25-cn-misc, ev-news-2026-12-28-digitimes, ev-news-2026-12-31-insideevs]
+updated: 2026-12-31
 ---
 
 # Cybercab
@@ -45,7 +45,7 @@ updated: 2026-12-28
 **金句**：Cybercab 賣的不是一台車，而是 Tesla 車隊裡的一個座位。
 
 **Q&A 預備**
-- **問：**Cybercab 續航多少？ **答：**EPA 調整後約 472 公里；網路上的 673 公里是實驗室值直接換算，口徑不同，已列待核對。
+- **問：**Cybercab 續航多少？ **答：**車主公布的窗標 EPA 為 279 英里，約 449 公里；先前依文件推算約 472 公里；網路上的 673 公里是實驗室值直接換算，口徑不同，已列待核對。
 - **問：**台灣買得到嗎？ **答：**目前只在美國德州等服務區開放受邀客戶購買，日本、中國只展示不銷售。
 
 **名詞速懂（給新人）**
@@ -62,7 +62,7 @@ updated: 2026-12-28
 | 車重 | 3,113 磅（約 1,412 kg） | 比最輕 Model 3 輕約 317 kg |
 | 驅動 | 前置單馬達 163 kW（169 hp），Tesla 首款前驅 | 新驅動單元宣稱完全不含稀土 |
 | 電池 | 146 Ah × 326 V ≈ 48 kWh | |
-| 續航 | EPA 實驗室 418 英里；×0.7 ≈ 293 英里（約 472 km） | 另有報導寫 673 km（實驗室值直接換算），**口徑差異，見待核對** |
+| 續航 | 窗標 EPA 279 英里（約 449 km，車主轉述，[[sources/ev-news-2026-12-31-insideevs]]）；先前文件：實驗室 418 英里×0.7 ≈ 293 英里（約 472 km） | 另有報導寫 673 km（實驗室值直接換算），**口徑差異，見待核對** |
 | 感測 | 純視覺 8 鏡頭（500 萬畫素） | Waymo 公開質疑純視覺路線 |
 | 連網 | 整合 Starlink | |
 | 營運成本目標 | 每英里 < 0.2 美元 | 原廠目標 |
@@ -156,6 +156,18 @@ updated: 2026-12-28
 **觀察**：NHTSA 對約 1,000 輛自我認證的審查結論；12-15 奧斯汀護欄事故原因；2027 年第 2 季是否開放私人車輛載客。
 
 - 參見：[[sources/ev-news-2026-12-28-digitimes]] | [[entities/Tesla]] | [[entities/NHTSA]] | [[concepts/Robotaxi自動計程車]]
+
+### 第三位私人車主揭露限速與天候限制（2026-12）
+
+> **結論**：Cybercab 限速 50 英里、不走高速公路、大雨或低於攝氏 -2 度不行駛，EPA 窗標續航 279 英里。
+
+**主因**：
+- 續航：279 英里（約 449 公里）比先前推估的 293 英里少約 5% → 引用續航時改以窗標為準，並註明由車主轉述。
+- 用途：三城圍欄加上限速 → 車主買到的是特定城市的市區接駁工具。
+
+**觀察**：Tesla 是否公布官方規格頁；限制放寬時程。
+
+- 參見：[[sources/ev-news-2026-12-31-insideevs]] | [[concepts/Robotaxi自動計程車]]
 
 ## Related
 - [[entities/Tesla]]

@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes, ev-news-2026-12-21-digitimes]
-updated: 2026-12-21
+sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes, ev-news-2026-12-21-digitimes, ev-news-2026-12-31-insideevs]
+updated: 2026-12-31
 ---
 
 # 三星 SDI（Samsung SDI）
@@ -239,6 +239,18 @@ Mercedes今年4月與三星SDI簽首份長期電池供應合約，並同步引�
 **觀察**：CES 2027 官方公布的電池配置；50U 良率改善。
 
 - 參見：[[sources/ev-news-2026-12-21-digitimes]]
+
+### 收購 Stellantis 持股，StarPlus 轉為全資（2026-12）
+
+> **結論**：三星 SDI 買下 StarPlus 49% 股權，印第安納三座廠最高 103 GWh 產能將全由自己決定用途。
+
+**主因**：
+- 彈性：4 條線先前已有 3 條轉儲能 → 全資後不必再與車廠協商產線。
+- 負擔：車廠不再共同出資 → 資本支出與折舊由三星 SDI 承擔。
+
+**觀察**：收購金額；Synergy Cells 量產時程（InsideEVs 稱 2027 年，先前資料為 2028 下半年起，見待核對清單）。
+
+- 參見：[[sources/ev-news-2026-12-31-insideevs]] | [[entities/Stellantis]] | [[concepts/儲能市場]]
 
 ## Related
 - [[entities/LGES]]

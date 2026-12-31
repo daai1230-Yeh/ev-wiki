@@ -1,12 +1,15 @@
 # Wiki Index
 
-Last updated: 2026-12-30 | Pages: 686 | Sources: 745
+Last updated: 2026-12-31 | Pages: 690 | Sources: 748
 
 ---
 
 ## Sources（來源摘要）
 
 ### 電動乘用車
+- [[sources/ev-news-2026-12-31-cn-misc]] — CnEVPost 10篇＋中文4篇：中國12月1–27日NEV零售年減6%；工信部查核5家付款帳期；零跑×國軒三年100 GWh；Tesla上海廠年產首破百萬輛；小鵬海外破10萬輛；理想晶片外部資金更正；東風擬在泰設廠。(2026-12-31)
+- [[sources/ev-news-2026-12-31-insideevs]] — InsideEVs 4篇：Stellantis賣出StarPlus 49%給三星SDI；AMG GT SUV實測737 kW；私人Cybercab限速50英里、EPA 279英里；2026電池趨勢回顧。(2026-12-31)
+- [[sources/ev-news-2026-12-31-digitimes]] — Digitimes 2篇：台灣純電全年預估拚5萬輛、Tesla過半；日產全球銷量下修至最多300萬輛。(2026-12-31)
 - [[sources/ev-news-2026-12-30-cn-misc]] — CnEVPost 5篇＋中文5篇：中國2027年補貼恢復直接購車、排除燃油車；崔東樹估滲透率約75%；騰勢Z 53.99萬元起；阿維塔T09首搭第三代麒麟；東元、台塑新智能進氫能巴士；鴻華電巴年產能500輛；美國中國車禁令待簽署。(2026-12-30)
 - [[sources/ev-news-2026-12-30-electrive-en]] — electrive 7篇：比亞迪T5輕卡閃充補充、加拿大10億加幣零排放公車補助、Alpine A390禁駛約2,200輛、福斯ID. Up定名、賓士純電C-Class冬季實測。(2026-12-30)
 - [[sources/ev-news-2026-12-30-insideevs]] — InsideEVs 4篇：NHTSA門把調查擴至370萬輛Tesla；Cybercab奧斯汀搭乘體驗；ID. Up採Rivian軟體；零跑百萬輛。(2026-12-30)
@@ -812,6 +815,7 @@ Last updated: 2026-12-30 | Pages: 686 | Sources: 745
 - [[entities/Cylib]] — 德國亞琛電池回收新創，水基製程回收約 90%，2026-11 收購 BASF 歐美回收業務。
 
 ### 電動乘用車廠
+- [[entities/東風汽車]] — 中國國有車廠，旗下嵐圖、猛士、Forthing；與日產、本田合資，布局法國、加拿大，擬在泰國設組裝廠。
 - [[entities/阿維塔]] — 長安、華為、寧德時代支持的高階品牌，2026-11交車7,137輛，T09首搭第三代麒麟電池。
 - [[entities/Audi]] — 奧迪中國「兩品牌、兩夥伴」重組（上汽專攻AUDI、一汽承接四環）與美國Q4 e-tron召回9,048輛。
 - [[entities/長城汽車]] — 長城（GWM）首座歐洲廠落腳保加利亞Bahovitsa，年產5萬輛，目標2029年歐洲30萬輛。
@@ -822,7 +826,7 @@ Last updated: 2026-12-30 | Pages: 686 | Sources: 745
 - [[entities/蔚來]] — 中國高端 EV 品牌，自研晶片 55 萬顆出貨，推動去 NVIDIA 化垂直整合。
 - [[entities/吉利汽車]] — 中國第三大車廠，i-HEV 平台 2.22 L/100km 超越豐田 Prius，2025 年全球第 8。
 - [[entities/VinFast]] — 越南「Tesla」，印度投資 $15 億美元，東南亞 EV 擴張加速。
-- [[entities/小鵬汽車]] — 中國 EV 新創，800V/5C 超快充平台，已進入全球 60 國，墨西哥為拉丁美洲布局點。
+- [[entities/小鵬汽車]] — 中國 EV 新創，800V/5C 超快充平台，已進入 85 國、2026年海外銷量首破10萬輛，墨西哥為拉丁美洲布局點。
 - [[entities/文遠知行]] — 中國 L4 自動駕駛公司，新加坡 × Grab 啟動商業化試驗，繞開國內法規限制。
 - [[entities/小馬智行]] — 中國 L4 自動駕駛公司，透過歐洲 Verne 切入 Robotaxi 市場，也在中東（杜拜）推進。
 - [[entities/本田]] — 日本第二大車廠，2026 年大幅修正 EV 策略，取消多個北美電動車計畫。

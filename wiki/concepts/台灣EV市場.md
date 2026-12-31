@@ -1,14 +1,14 @@
 ---
 tags: [concept]
-sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-digitimes, ev-news-2026-12-28-cn-misc]
-updated: 2026-12-28
+sources: [tesla-taiwan-march-2026, taiwan-ev-charging-strategy, taiwan-ev-charging-upower, taiwan-evalue-640kw-charger, taiwan-ev-electrification-progress-2026, ev-news-2026-10-27-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-26-cn-misc, ev-news-2026-12-14-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-digitimes, ev-news-2026-12-21-cn-misc, ev-news-2026-12-22-cn-misc, ev-news-2026-12-22-digitimes, ev-news-2026-12-28-cn-misc, ev-news-2026-12-31-digitimes]
+updated: 2026-12-31
 ---
 
 # 台灣 EV 市場
 
 台灣2026年1~9月電動車掛牌31,923輛、占新車10.4%，已越過2025年10%的政策目標；市場仍由 Tesla 主導（1~10月電動車累計市占約54%），但月度排名受 Tesla 船期左右，Foxtron 等國產品牌在空窗月崛起。產業面，台灣開始以 CDMS 模式整車出口純電車（鴻華先進×三菱 ASX VR-e），電動大客車普及率逼近五成；落後的是電動機車（7% vs 目標20%）與社區充電法規。
 
-## 簡報三段式（更新：2026-12-25）
+## 簡報三段式（更新：2026-12-31）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
@@ -40,7 +40,7 @@ Gogoro 前 11 月賣 30,530 輛，年增近 20%，已超過去年全年，今年
 
 ### 甜點（結尾：留下什麼）
 
-小客車補助縮手，機車和物流車接棒，Tesla 則帶來輔助駕駛審查的新題目。台廠可以留意兩個需求：商用車場站充電，以及 L2 測試與駕駛監控。接下來看：全年純電掛牌能否破 4 萬輛、2027 年首季補助縮減後的銷量、TAD 第一季測試結果。
+小客車補助縮手，機車和物流車接棒，Tesla 則帶來輔助駕駛審查的新題目。台廠可以留意兩個需求：商用車場站充電，以及 L2 測試與駕駛監控。接下來看：1 月公布的全年純電掛牌數、2027 年首季補助縮減後的銷量、TAD 第一季測試結果。
 
 **金句**：補助決定你買不買得起第一輛，服務決定你要不要買第二輛。
 
@@ -319,6 +319,19 @@ Gogoro 前 11 月賣 30,530 輛，年增近 20%，已超過去年全年，今年
 **觀察**：台灣森那美起亞公布的售價、上市日與電池規格。
 
 - 參見：[[sources/ev-news-2026-12-28-cn-misc]] | [[sources/ev-news-2026-11-04-digitimes]] | [[entities/鴻華先進]]
+
+### 全年純電拚 5 萬輛，Tesla 12 月衝量（2026-12）
+
+> **結論**：Digitimes 綜合公開資料與車媒預估，台灣 2026 年純電可望破 5 萬輛、滲透率逼近 10%；先前設定的 4 萬輛觀察門檻，估計 12 月 25 日前已越過。
+
+**主因**：
+- 12 月到港：前 11 月逾 3.8 萬輛，到 12-25 估逾 4.5 萬輛 → 一個月增加約 7,000 輛，主要來自 Tesla 季末交車。
+- 集中度：Tesla 全年估逾 2.65 萬輛，占 5 萬輛的 53% → 市場總量仍跟著單一品牌船期起伏。
+- 口徑：12 月與全年均為預估，待 1 月官方掛牌數核實。
+
+**觀察**：1 月公布的全年掛牌數；2027 年第一季補助縮減後能否維持，市場預估 2027 年挑戰 6 萬輛。
+
+- 參見：[[sources/ev-news-2026-12-31-digitimes]] | [[entities/Tesla]] | [[countries/台灣]] | [[entities/鴻華先進]]
 
 ## Related
 - [[entities/Tesla]]
