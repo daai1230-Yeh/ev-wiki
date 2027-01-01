@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes, ev-news-2026-12-21-digitimes, ev-news-2026-12-31-insideevs]
-updated: 2026-12-31
+sources: [samsung-sdi-mercedes-battery-deal, samsung-sdi-mercedes-confirmed-deal, samsung-sdi-solid-state-production-2026, ev-news-2026-07-03-08, ev-news-2026-07-14-16-digitimes, ev-news-2026-09-04-digitimes, ev-news-2026-09-24-digitimes, ev-news-2026-10-02-digitimes, ev-news-2026-10-05-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-15-digitimes, ev-news-2026-10-27-digitimes, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-digitimes, ev-news-2026-11-11-digitimes, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-digitimes, ev-news-2026-11-17-digitimes, ev-news-2026-11-23-digitimes, ev-news-2026-11-30-digitimes, ev-news-2026-12-03-digitimes, ev-news-2026-12-21-digitimes, ev-news-2026-12-31-insideevs, ev-news-2027-01-01-cn-misc]
+updated: 2027-01-01
 ---
 
 # 三星 SDI（Samsung SDI）
@@ -251,6 +251,21 @@ Mercedes今年4月與三星SDI簽首份長期電池供應合約，並同步引�
 **觀察**：收購金額；Synergy Cells 量產時程（InsideEVs 稱 2027 年，先前資料為 2028 下半年起，見待核對清單）。
 
 - 參見：[[sources/ev-news-2026-12-31-insideevs]] | [[entities/Stellantis]] | [[concepts/儲能市場]]
+
+## 2027-01 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 收購 StarPlus 49% 的價格：8.12 億美元（2027-01）
+
+> **結論**：三星 SDI 付 8.12 億美元取得 StarPlus 全部股權，預計 2027 年完成，仍需美國能源部等核准。
+
+**主因**：
+- 用途：科科莫廠 2026 年 12 月已出貨固定式儲能系統 → 收購後可直接拉高儲能占比。
+
+**觀察**：核准時點；2027 年儲能稼動率。
+
+- 參見：[[sources/ev-news-2027-01-01-cn-misc]] | [[concepts/儲能市場]]
 
 ## Related
 - [[entities/LGES]]

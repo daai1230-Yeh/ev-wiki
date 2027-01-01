@@ -1,7 +1,7 @@
 ---
 tags: [entity]
-sources: [stellantis-leapmotor-canada-rejected, us-ev-battery-demand-mismatch, europe-battery-capacity-cuts, stellantis-opel-leapmotor-suv, opel-peugeot-long-range-delay, ev-news-2026-10-02-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-11-digitimes, ev-news-2026-12-31-insideevs]
-updated: 2026-12-31
+sources: [stellantis-leapmotor-canada-rejected, us-ev-battery-demand-mismatch, europe-battery-capacity-cuts, stellantis-opel-leapmotor-suv, opel-peugeot-long-range-delay, ev-news-2026-10-02-digitimes, ev-news-2026-10-08-digitimes, ev-news-2026-10-15-electrive-en, ev-news-2026-10-16-electrive-en, ev-news-2026-10-19-electrive-en, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-29-electrive-en, ev-news-2026-11-24b-electrive-en, ev-news-2026-12-10-research, ev-news-2026-12-10-electrive-en, ev-news-2026-12-10-cn-misc, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-11-digitimes, ev-news-2026-12-31-insideevs, ev-news-2027-01-01-cn-misc]
+updated: 2027-01-01
 ---
 
 # 斯特蘭蒂斯（Stellantis）
@@ -154,6 +154,21 @@ Bolt與Pony.ai及Stellantis合作；CAM創新排名第10。
 **觀察**：成交金額與認列損益；北美純電車款電芯來源。
 
 - 參見：[[sources/ev-news-2026-12-31-insideevs]] | [[entities/三星SDI]]
+
+## 2027-01 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### StarPlus 售價 8.12 億美元（2027-01）
+
+> **結論**：Stellantis 以現金 8.12 億美元賣出 StarPlus 49%，2027 年完成；2026 年 2 月賣 NextStar 49% 只收 100 美元，這次有收回部分資金。
+
+**主因**：
+- 估值：原規劃兩廠投資逾 63 億美元、67 GWh → 產線可轉儲能，買方願意付價。
+
+**觀察**：美國能源部核准；是否再認列損失。
+
+- 參見：[[sources/ev-news-2027-01-01-cn-misc]]
 
 ## Related
 - [[entities/零跑汽車]]

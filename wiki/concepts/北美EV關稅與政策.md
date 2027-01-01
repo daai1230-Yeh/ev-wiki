@@ -1,7 +1,7 @@
 ---
 tags: [concept]
-sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, ev-news-2026-12-08-digitimes, ev-news-2026-12-10-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-digitimes, ev-news-2026-12-22-cn-misc, ev-news-2026-12-30-cn-misc]
-updated: 2026-12-30
+sources: [tesla-canada-model3-2026, nissan-mississippi-ev-abandonment, china-evs-canada-chery-geely-2026, ford-catl-michigan-factory-2026, china-ev-us-market-2026, nissan-canada-dongfeng-ev-quota-2026, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-09-electrive-en, ev-news-2026-09-14-digest, ev-news-2026-09-11-digitimes, ev-news-2026-09-14-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-digest, ev-news-2026-09-17-electrive-en, ev-news-2026-09-20-digest, ev-news-2026-09-18-digest, ev-news-2026-09-25-digest, ev-news-2026-09-28-digest, ev-news-2026-09-30-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-02-digitimes, ev-news-2026-10-04-digest, ev-news-2026-10-09-electrive-en, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-27-digest, ev-news-2026-11-19-cn-misc, ev-news-2026-11-23-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, ev-news-2026-12-08-digitimes, ev-news-2026-12-10-digitimes, ev-news-2026-12-11-electrive-en, ev-news-2026-12-11-cn-misc, ev-news-2026-12-11-insideevs, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-digitimes, ev-news-2026-12-22-cn-misc, ev-news-2026-12-30-cn-misc, ev-news-2027-01-01-cn-misc]
+updated: 2027-01-01
 ---
 
 # 北美 EV 關稅與政策
@@ -433,6 +433,23 @@ Polestar自6月遭商務部聯網車規定禁售（申請豁免遭拒，Volvo獲
 **觀察**：2027-01-02 前後白宮動作；商務部例外許可的細則。
 
 - 參見：[[sources/ev-news-2026-12-30-cn-misc]] | [[countries/美國]] | [[entities/比亞迪]]
+
+## 2027-01 動態彙整
+
+> 本月逐批新增的動態；月底合併為一節 RRC 並更新頁首摘要與「簡報三段式」。
+
+### 中國車禁令生效：川普 12-30 簽署（2027-01）
+
+> **結論**：川普 2026-12-30 簽署《聯網車輛安全法》，中國車至少到 2042 年不能在美進口、製造或銷售；原本可由行政命令調整的限制變成法律。
+
+**主因**：
+- 範圍：原有逾 100% 關稅與聯網車規定，加上股權門檻 25%，2030 年起 20% → 在美設廠也無法繞過。
+- 商用車：中國重型卡車與巴士禁令延至 2032 年 → 電動巴士標案少了中國競爭者，美國車隊的選擇也變少。
+- 反應：中國外交部表達強烈不滿，尚未宣布反制；美中貿易休戰再延 6 個月 → 短期衝突受控，GM 等在華車廠仍是風險所在，美系車前 11 月在中國市佔只剩 5.2%（2022 年近 9%）。
+
+**觀察**：商務部施行細則；中國是否反制美系車廠；加拿大配額車能否維持與美國規則脫鉤。
+
+- 參見：[[sources/ev-news-2027-01-01-cn-misc]] | [[countries/美國]]
 
 ## Related
 - [[concepts/美國EV市場與政策]]
