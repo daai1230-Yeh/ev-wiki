@@ -1,57 +1,57 @@
 ---
 tags: [concept]
 sources: [robotaxi-market-2026, china-autonomous-driving-overseas, europe-robotaxi-verne-ponyai, waymo-miami-orlando-expansion, taiwan-av-special-scenes, japan-2030-autonomous-ai-strategy, ratp-karsan-autonomous-bus-paris, av-physical-ai-trends-2026, tesla-fsd-eu-expansion-2026, tesla-robotaxi-texas-reality-2026, uber-robotaxi-europe-expansion-2026, waymo-battery-secondlife-colorado-recycling-2026, toyota-tier-iv-l4-investment-2026, waymo-arizona-expansion-2026, tesla-cybercab-specs-2026, mobileye-robotaxi-2026, tesla-fsd-netherlands-2026, ev-news-2026-06-22, ev-news-2026-07-13-digitimes, ev-news-2026-07-14-16-electrive, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-24-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-07-28-digitimes, ev-news-2026-07-28-30-electrive-en, ev-news-2026-08-01-03-en, ev-news-2026-08-04-06-digitimes, ev-news-2026-08-03-06-electrive-en, ev-news-2026-08-06-07-electrive-en, ev-news-2026-08-07-10-electrive-en, ev-news-2026-08-17-18-electrive-en, ev-news-2026-08-20-digitimes, ev-news-2026-08-19-20-cn-misc, ev-news-2026-08-21-23-electrive-en, ev-news-2026-08-21-22-electrive-en, ev-news-2026-08-26-27-electrive-en, ev-news-2026-08-28-digitimes, ev-news-2026-09-04-electrive-en, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-07-08-electrive-en, ev-news-2026-09-08-electrive-en, ev-news-2026-09-16-digitimes, ev-news-2026-09-17-digitimes, ev-news-2026-09-17-electrive-en, ev-news-2026-09-19-electrive-en, ev-news-2026-09-18-electrive-en, ev-news-2026-09-18-digitimes, ev-news-2026-09-21-electrive-en, ev-news-2026-09-18-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-24-digitimes, ev-news-2026-10-06-digest, ev-news-2026-10-06-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-07-digitimes, ev-news-2026-10-16-electrive-en, ev-news-2026-10-15-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-bus-digest, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-29-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-02-cn-misc, ev-news-2026-11-04-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-06-electrive-en, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-cn-misc, ev-news-2026-11-11b-insideevs, ev-news-2026-11-12-electrive-en, ev-news-2026-11-12-cn-misc, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-25-cn-misc, sustainable-bus-magazine-2026-09, sustainable-bus-magazine-2026-05, ev-news-2026-12-02-digitimes, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07b-digitimes, ev-news-2026-12-10-insideevs, ev-news-2026-12-10-sustainablebus, ev-news-2026-12-10-electrive-en, ev-news-2026-12-14-digitimes, ev-news-2026-12-14-cn-misc, ev-news-2026-12-17-insideevs, ev-news-2026-12-17-electrive-en, ev-news-2026-12-17-cn-misc, ev-news-2026-12-18-cn-misc, ev-news-2026-12-18-electrive-en, ev-news-2026-12-18-digitimes, ev-news-2026-12-22-sustainablebus, ev-news-2026-12-23-cn-misc, ev-news-2026-12-23-digitimes, ev-news-2026-12-23-electrive-en, ev-news-2026-12-24-cn-misc, ev-news-2026-12-24-insideevs, ev-news-2026-12-28-digitimes, ev-news-2026-12-30-insideevs, ev-news-2026-12-31-insideevs]
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Robotaxi（自動計程車）
 
 無人駕駛計程車服務，2026 年技術瓶頸已解除，核心挑戰轉為法規合規與商業獲利能力。
 
-## 簡報三段式（更新：2026-12-25）
+## 簡報三段式（更新：2027-01-01）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-Waymo 年初只在 5 座城市營運，現在是 15 座，車隊超過 7,000 輛，每週載客接近 100 萬趟。月初 DIGITIMES 估美國全年 5,950 輛，Waymo 一家就超過了。對業界朋友，車隊規模已經大到會帶動零件和場站訂單；對新人，先記住 Robotaxi 有三個角色：做自駕系統的、管車隊的、提供叫車平台的。
+奧斯汀有媒體實際去搭 Tesla 的 Cybercab，15 分鐘車程 7 美元，比 Uber 和 Lyft 便宜約 2 美元。同一位記者跑長途，Lyft 45 分鐘會到，Cybercab 要 1 小時 15 分鐘，因為它不上高速公路。無人計程車已經能收錢載客，路網限制也很明顯。業界朋友可以拿這個落差估市場大小；新朋友先記住，能跑的範圍和車子的價格一樣重要。
 
-**一句話主題**：Robotaxi 開始放量，系統商、車隊營運商、平台分工，零件和場站先接到訂單。
+**一句話主題**：Robotaxi 車隊放大得很快，能跑的範圍和法規決定它多快變成零件訂單。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、規模：美國車隊跑得比預估快
+#### 一、規模：Waymo 先跑，高盛估五年放大逾百倍
 
-DIGITIMES 預估 Robotaxi 市場 2026 年 8.69 億美元、2027 年 17.55 億美元，等於一年翻倍。Waymo 逾 7,000 輛，也超過同份報告估的中國 6,700 輛，不過中國年底實際數字還沒出來。車資差距很大：北美每趟 18 到 20 美元，中國 3 到 4 美元。中國業者想賺更高的車資，就得往海外走。
+Waymo 車隊逾 7,000 輛，在 15 座城市營運，單週付費逾 92.5 萬趟。中國的小馬智行 9 月底有 2,768 輛，文遠知行 10 月底逾 2,300 輛，兩家仍在虧損。高盛估全球商用車隊會由 2025 年約 7,000 輛，增到 2030 年約 100 萬輛。這是預測，能不能達到要看各國放行速度和營運商的虧損能撐多久。
 
-- 建議圖表：Waymo 城市數與車隊成長、美中車資對照｜來源：[[sources/ev-news-2026-12-02-digitimes]]、[[sources/ev-news-2026-12-24-insideevs]]
+- 建議圖表：主要業者車隊規模＋高盛 2025–2035 預測｜來源：[[sources/ev-news-2026-12-28-digitimes]]、[[sources/ev-news-2026-12-24-insideevs]]
 
-#### 二、出海：中國技術搭配在地營運商進歐洲
+#### 二、產品：Cybercab 目前是低速市區車
 
-小馬智行、Verne 和 Uber 計畫 2027 年在柏林測試，歐洲布局增為 5 國。三方分工很清楚：小馬出自駕系統，Verne 拿德國全國 L4 測試許可並管車隊，Uber 帶乘客。Verne 還要在柏林自建維修和充電場站。目前車型、車隊規模和是否配安全員都沒公布，離收費載客還有一段路。漢堡的 ahoi 計畫則因供應商交不出 20 輛車而終止，提醒大家交車能力要先查。
+第三位私人車主轉述，Cybercab 最高時速 50 英里，大雨或低於攝氏零下 2 度就不行駛，而且只能在奧斯汀、達拉斯、邁阿密的圍欄內跑。交到個人手上的車累計才 3 輛，首波合約也禁止車主拿去載客。樣本還很少，但足以說明它現在適合溫暖城市的短程需求，寒冷地區和機場路線要等限制放寬。
 
-- 建議圖表：小馬智行歐洲 5 國布局與三方分工｜來源：[[sources/ev-news-2026-12-24-cn-misc]]、[[sources/ev-news-2026-12-25-electrive-en]]、[[sources/ev-news-2026-12-22-sustainablebus]]
+- 建議圖表：Cybercab 使用限制一覽（速度、天候、城市）｜來源：[[sources/ev-news-2026-12-31-insideevs]]、[[sources/ev-news-2026-12-30-insideevs]]、[[sources/ev-news-2026-12-28-digitimes]]
 
-#### 三、供應鏈：零件和場站先拿到訂單
+#### 三、供應鏈：同款車愈多，零件愈集中
 
-台廠恒耀的越南廠每天供應美系客戶約 50 到 100 輛無人計程車所需零件，零件滲透率 65%，房車只有 45%。場站也在長：Voltera 今年為叫車與 Robotaxi 車隊新增 45 MW，全美逾 86 MW。台灣的勤崴走封閉場域，前三季自駕營運營收 7,343.5 萬元，年增 133.2%。
+台廠恒耀的越南廠每天供應美系客戶約 50 到 100 輛無人計程車所需零件，零件滲透率 65%，房車只有 45%。營運商傾向在同一座城市使用同一款車，方便管理和清潔，所以供應商名單會比一般車款更集中。Cybercab 的零件在設計階段就綁定，還沒進名單的台廠，要把力氣放在下一款車或其他車隊。
 
-- 建議圖表：恒耀零件滲透率與 Voltera 容量｜來源：[[sources/ev-news-2026-12-23-digitimes]]、[[sources/ev-news-2026-12-18-electrive-en]]、[[sources/ev-news-2026-12-18-digitimes]]
+- 建議圖表：恒耀零件滲透率：無人計程車 vs 房車｜來源：[[sources/ev-news-2026-12-23-digitimes]]、[[sources/ev-news-2026-12-28-digitimes]]、[[sources/ev-news-2026-12-28-cn-misc]]
 
 ### 甜點（結尾：留下什麼）
 
-Robotaxi 已經從測試走到擴車。台灣拿得到的機會在零件、場站設備和封閉場域服務，恒耀和勤崴是兩個現成案例。接下來追三件事：美國 NHTSA 對約 1,000 輛 Cybercab 的調查結論、小馬智行年底能否到 3,500 輛、柏林 2027 年何時真正開測。
+車隊在變大，使用範圍還很窄。台灣廠商現在能做的，是搶下一款車的設計階段，或跟勤崴一樣先做封閉場域服務。接下來追三件事：美國 NHTSA 對 Cybercab 自我認證的調查結論、Tesla 2027 年是否開放私人車加入車隊、小馬智行公布的年底車隊數。
 
-**金句**：車隊每多一輛，就多一份零件、一個充電位和一組維修人力。
+**金句**：無人計程車的市場有多大，先看它能開到哪裡。
 
 **Q&A 預備**
 - **問：**台灣什麼時候會有 Robotaxi？ **答：**業界評估東京、新加坡、香港約 2027 年近商轉，台灣因機車密度高、監管未定會更晚；比較近的是自駕巴士與場域接駁，勤崴已在台積電廠區商轉。
-- **問：**美中誰領先？ **答：**營收是美國領先，DIGITIMES 估為中國的四倍多；車隊方面，Waymo 一家逾 7,000 輛，已超過同一份報告估的中國 6,700 輛，中國年底實際數字待確認；中國的優勢是單車成本低（約 3–4 萬美元）。
+- **問：**Tesla 和 Waymo 誰領先？ **答：**看得到數字的部分是 Waymo，逾 7,000 輛、單週逾 92.5 萬趟。Tesla 沒有公布車隊和趟次，外部統計彼此差很多，現在無法用同一把尺比較。
 
 **名詞速懂（給新人）**
 - **L4**：特定區域內系統可完全自行駕駛、不需人接手的自駕等級。
 - **Robotaxi**：無人駕駛計程車服務。
-- **KBA**：德國聯邦機動車運輸管理局，負責車輛認證與自駕測試許可。
+- **地理圍欄**：系統允許車輛行駛的地圖範圍，出了這個範圍就不能使用。
 - **零件滲透率**：供應商在單一車款可供應零件中實際拿到的比例。
 
 ## 現況

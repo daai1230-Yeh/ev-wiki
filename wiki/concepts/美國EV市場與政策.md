@@ -1,58 +1,58 @@
 ---
 tags: [concept]
 sources: [gm-ford-q1-2026-sales, us-ev-battery-demand-mismatch, rivian-r2-range-specs, vw-id4-chattanooga-stop, tesla-25k-ev-us-price-parity, slate-auto-ev-pickup, ford-ev-restructure-doug-field, vw-id4-us-writedown, tesla-q1-2026-earnings, gm-ev-delay-detroit-three, nissan-mississippi-ev-abandonment, honda-canada-ev-freeze-2026, tesla-model-s-final-production, mazda-ev-delay-2029, ford-catl-michigan-factory-2026, honda-9b-loss-hybrid-pivot-2026, tesla-model-y-price-bump-2026, congress-ev-annual-fee-2026, rivian-r2-deliveries-2026, chevy-bolt-2027-review, 駐外新聞-美國-2025, ev-news-2026-09-18-digest, ev-news-2026-09-20-digest, ev-news-2026-09-22-electrive-en, ev-news-2026-09-26-electrive-en, ev-news-2026-09-28-digest, ev-news-2026-10-05-digitimes, ev-news-2026-10-07-electrive-en, ev-news-2026-10-22-insideevs, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-electrive-en, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-insideevs, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-insideevs, ev-news-2026-11-02-electrive-en, ev-news-2026-11-02-digitimes, ev-news-2026-11-04-insideevs, ev-news-2026-11-04-digitimes, ev-news-2026-11-06-insideevs, ev-news-2026-11-06-digitimes, ev-news-2026-11-09-cn-misc, ev-news-2026-11-11-electrive-en, ev-news-2026-11-11-digitimes, ev-news-2026-11-11-insideevs, ev-news-2026-11-11b-insideevs, ev-news-2026-11-11b-digitimes, ev-news-2026-11-12-digitimes, ev-news-2026-11-16-digitimes, ev-news-2026-11-16-cn-misc, ev-news-2026-11-17-electrive-en, ev-news-2026-11-17-digitimes, ev-news-2026-11-19b-insideevs, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-19-digitimes, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-25-insideevs, ev-news-2026-11-29-cn-misc, ev-news-2026-11-26-benchmark, cier-2026-05-14-netzero-policy, ev-news-2026-12-23-insideevs, ev-news-2026-12-29-insideevs, ev-news-2026-12-30-digitimes, ev-news-2026-12-30-insideevs, ev-news-2026-12-31-insideevs]
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 美國 EV 市場與政策
 
 美國 EV 市場在 Trump 2.0 政策下成長放緩，補貼縮減、傳統車廠下修投資，但豐田等品牌逆勢成長。EV 均價持續下滑，車商自行填補補貼缺口。
 
-## 簡報三段式（更新：2026-11-18）
+## 簡報三段式（更新：2027-01-01）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-美國取消電動車稅額抵免之後，消費者並沒有回去買燃油車，而是轉去買油電車：油電車市佔創下 16.3% 的新高，本田甚至宣布下一代 CR-V 不再賣純汽油版。對已經在業界的朋友來說，美國的重心正從純電轉向混動，但在地製造和「非中國供應鏈」的要求是確定的。對剛入行的新人來說，先分清楚三種車：純電（BEV）、插電混合（PHEV）和一般油電（HEV），美國現在成長最快的是最後一種。
+美國 2026 年新電動車估賣 97.1 萬輛，年減 24%。但看第四季，銷量已經轉為年增 4.7%，而且這一季沒有聯邦稅額抵免可以領。這是 Cox 的估計，全年確數 1 月才會公布。業界朋友可以把每季 24 萬到 25 萬輛當成沒有補助時的需求底部；新朋友先記住，美國 2025 年 9 月底停掉最高 7,500 美元的抵免，2026 年的年減有一部分來自 2025 年搶買。
 
-**一句話主題**：美國不是不電動化，而是改走「混動先行、純電等待政策」的路。
+**一句話主題**：美國電動車沒有補助也守住底部，平價新車要等到 2027 年底，電池廠先轉去做儲能。
 
 ### 發現（主體：三個核心觀點）
 
-#### 一、混動接手純電退潮
+#### 一、市場：第四季止跌，二手車接住平價需求
 
-油電車市佔在 2026 年第二季末達到 16.3%，前一年是 13%；Hyundai 10 月的混動占比 29%；工研院預估混動在美國電動車（含油電）銷量中的占比，會從去年的 57% 升到約 70%。另一邊，福斯第三季在美國只賣了 1,421 輛電動車，年減 90%。本田花 30 億美元在俄亥俄蓋新廠，主力是油電，但廠房預留了將來改產電動車的空間——車廠用彈性產線對沖政策不確定性。
+Cox 估第四季電動車占新車 6.2%，2025 年同期 5.8%。Tesla 前 11 月銷量約減 11%，市佔卻由約 45% 升到逾 54%，因為其他車廠退得更快。二手電動車全年約 47.3 萬輛，年增 26%，已經接近新車的一半。想買便宜電動車的人往二手市場走，電池檢測、維修和公共充電會先受惠。
 
-- 建議圖表：美國動力系統市佔堆疊圖｜來源：[[sources/ev-news-2026-11-16-cn-misc]]、[[sources/ev-news-2026-11-11b-digitimes]]
+- 建議圖表：2026 年新車 vs 二手電動車銷量＋第四季市佔｜來源：[[sources/ev-news-2026-12-23-insideevs]]
 
-#### 二、新車型與新創撐住純電
+#### 二、新車：2027 年約 20 款，便宜的排在最後
 
-純電市場靠少數新車型撐著。Rivian 第三季營收 21.55 億美元、年增 38%，交車 19,248 輛、年增 46%；Ford Fathom 已經完成約 90% 驗證。Lucid 則靠沙烏地主權基金續命：第三季自由現金流流出比第二季少 30%，降到 10.4 億美元，加上 PIF 追加的貸款後流動性有 37.5 億美元，中型車延到 2027 年下半年。新創仍然高度依賴資金。
+2027 年美國約有 20 款新電動車，3 萬美元級只有 Ford Fathom，起價 28,350 美元，第四季才上市。Lucid Cosmos 約 5 萬美元，BMW iX4 則由 67,695 美元起。補助沒了，車廠先賣毛利高的車。Lucid 為了清庫存，對年底前交車的 Gravity Touring 折 16,000 美元。平價車要帶動銷量，大概得等到 2028 年。
 
-- 建議圖表：美國純電新車型上市時程｜來源：[[sources/ev-news-2026-11-02-electrive-en]]、[[sources/ev-news-2026-11-17-electrive-en]]
+- 建議圖表：2027 年美國新電動車上市季度與起價｜來源：[[sources/ev-news-2026-12-29-insideevs]]
 
-#### 三、在地製造持續落地，政策可能反轉
+#### 三、製造與安全：車廠退出電池廠，主管機關盯門把
 
-工廠還是照蓋：BMW 南卡 Woodruff 電池組裝廠投產、福斯 Scout 開始試產（投資超過 20 億美元）、三星SDI 印第安納的 LFP 產線拿下 16 GWh 儲能訂單。政治面也在變，期中選舉後民主黨拿下參眾兩院多數，可能推動恢復 7,500 美元的稅額抵免，但要面對總統的否決權。在地供應鏈的需求是確定的，產品別的需求則不確定。
+Stellantis 把印第安納 StarPlus 49% 股權賣給三星 SDI，兩座廠原本規劃 67 GWh、投資逾 63 億美元，專供它的北美電動車。GM 2026 年也退出同州的合資案。安全方面，NHTSA 把 Tesla 電子門把調查由 17.43 萬輛擴大到約 370 萬輛，34 起投訴中有 29 起稱人員受困。做電池模組的廠商要改看儲能客戶，做門鎖的廠商可以準備機械備援設計。
 
-- 建議圖表：美國新建 EV／電池廠地圖｜來源：[[sources/ev-news-2026-11-06-electrive-en]]、[[sources/ev-news-2026-11-17-electrive-en]]、[[sources/ev-news-2026-11-17-digitimes]]
+- 建議圖表：StarPlus 產能去向＋NHTSA 調查範圍前後對照｜來源：[[sources/ev-news-2026-12-31-insideevs]]、[[sources/ev-news-2026-12-30-insideevs]]、[[sources/ev-news-2026-12-30-digitimes]]
 
 ### 甜點（結尾：留下什麼）
 
-美國的電動化沒有停，只是換了一條比較慢、比較混的路。接下來要看：國會會不會推動恢復稅額抵免、2027 年 CR-V 油電版的銷量，以及 Lucid、Rivian 中型車的量產。
+美國市場守住了底部，成長要等便宜的新車。台廠短期可以看三個方向：混動和純電共用的電控與熱管理、儲能的電源轉換與電池管理、有機械備援的門把與門鎖。接下來看：1 月 Cox 公布 2026 年確數、2027 年第一季能否延續年增、NHTSA 工程分析會不會走到召回。
 
-**金句**：「美國的電動化沒有停，只是換了一條比較慢、比較混的路。」
+**金句**：沒有補助還留下來的買家，才是美國電動車真正的底。
 
 **Q&A 預備**
-- **問：**美國純電市場會崩嗎？ **答：**北美 10 月年增 24%，是 2026 年第一次年增，但主要是去年基期低；真正回溫要看新車型和政策。
+- **問：**美國純電市場會崩嗎？ **答：**目前看起來不會。第四季年增 4.7%，每季約有 24 萬到 25 萬輛。不過 2025 年底基期偏低，要看 2027 年第一季才知道回溫是不是真的。
 - **問：**台廠該怎麼看？ **答：**混動和純電共用的電控、熱管理和電池模組需求比較穩，赴美要特別注意非中國供應鏈的合規要求。
 
 **名詞速懂（給新人）**
 - **BEV／PHEV／HEV**：純電動車／插電式混合動力車（可插電）／油電混合車（不可插電）。
 - **稅額抵免**：美國原本提供購買電動車最高 7,500 美元的稅額抵免，2025 年 9 月底到期。
-- **CAFE**：美國企業平均燃油經濟性標準，未達標的車廠要繳罰款。
-- **期中選舉**：美國總統任期中間的國會選舉，結果會影響政策方向。
+- **工程分析**：NHTSA 缺陷調查的第二階段，通常是決定是否尋求召回前的最後一步，也可能直接結案。
+- **二手電動車**：租約到期或車主換購後再出售的車；售價低於新車，買家會特別在意電池健康度。
 
 ## 政策環境（2025–2026）
 

@@ -1,58 +1,58 @@
 ---
 tags: [concept]
 sources: [byd-dipilot-adas-2026, robotaxi-market-2026, toyota-adas-vs-fsd-subscription, hyundai-pleos-sdv-os, in-cabin-ai-sensing-2026, l2plus-adas-adoption-2026, rivian-lidar-china-partner-2026, hyundai-kia-atria-ai-gwangju-2026, hesai-color-lidar-2026, ev-news-digest-jun1-10-2026, ev-news-2026-06-27-29-en, ev-news-2026-06-30-07-01, ev-news-2026-06-29-zh, ev-news-2026-07-02, ev-news-2026-07-03-08, ev-news-2026-07-09, ev-news-2026-07-21-22-digitimes, ev-news-2026-07-22-23-electrive-en, ev-news-2026-08-24-digitimes, ev-news-2026-08-27-digitimes, ev-news-2026-08-28-digitimes, ev-news-2026-08-30-31-cn-misc, ev-news-2026-09-07-08-digitimes, ev-news-2026-09-08-electrive-en, ev-news-2026-09-09-digitimes, ev-news-2026-09-11-digitimes, ev-news-2026-09-15-digitimes, ev-news-2026-09-16-digitimes, ev-news-2026-09-18-digest, ev-news-2026-09-19-digest, ev-news-2026-09-18-electrive-en, ev-news-2026-09-22-digest, ev-news-2026-09-23-electrive-en, ev-news-2026-10-01-digitimes, ev-news-2026-10-01-electrive-en, ev-news-2026-10-05-digitimes, ev-news-2026-10-12-digitimes, ev-news-2026-10-16-digitimes, ev-news-2026-10-19-digest, ev-news-2026-10-20-digitimes, ev-news-2026-10-20-insideevs, ev-news-2026-10-22-digitimes, ev-news-2026-10-27-digitimes-tesla, ev-news-2026-10-27-digitimes, ev-news-2026-10-27-insideevs, ev-news-2026-10-29-electrive-en, ev-news-2026-10-29-insideevs, ev-news-2026-10-29-digitimes, ev-news-2026-10-30-electrive-en, ev-news-2026-10-30-digitimes, ev-news-2026-11-17-insideevs, ev-news-2026-11-17-digitimes, ev-news-2026-11-17-electrive-en, ev-news-2026-11-19-electrive-en, ev-news-2026-11-19-digitimes, ev-news-2026-11-19b-cn-misc, ev-news-2026-11-23b-cn-misc, ev-news-2026-11-23-digitimes, ev-news-2026-11-24-electrive-en, ev-news-2026-11-24-insideevs, ev-news-2026-11-24-digitimes, ev-news-2026-11-25-cn-misc, ev-news-2026-11-26-cn-misc, ev-news-2026-12-07-electrive-en, ev-news-2026-12-07-cn-misc, ev-news-2026-12-07-insideevs, ev-news-2026-12-07b-digitimes, ev-news-2026-12-08-cn-misc, ev-news-2026-12-08-digitimes, ev-news-2026-12-11-technews, ev-news-2026-12-17-digitimes, ev-news-2026-12-17-cn-misc, ev-news-2026-12-24-digitimes, ev-news-2026-12-24-electrive-en, ev-news-2026-12-25-digitimes, ev-news-2026-12-28-cn-misc, ev-news-2026-12-29-cn-misc]
-updated: 2026-12-29
+updated: 2027-01-01
 ---
 
 # ADAS 智駕系統（Advanced Driver Assistance System）
 
 先進駕駛輔助系統是 EV 差異化競爭的核心戰場，2026 年競爭重心從硬體部署轉向軟體能力與數據迭代效率。
 
-## 簡報三段式（更新：2026-12-25）
+## 簡報三段式（更新：2027-01-01）
 
 > 演講或簡報前的備課卡，依《高效演講》的「坡道—發現—甜點」結構，以可直接講出口的段落寫成；講稿口吻依 [[templates/逐字稿專家口吻指南]]。數字引用前請查 [[待核對清單]]。
 
 ### 坡道（開場：為什麼聽眾要在乎）
 
-Tesla 的輔助駕駛 12 月 28 日起在台灣道路實測，40 個場景、4 條路線，2027 年第一季測完再送最後審查。它在台灣不叫 FSD，改稱「TESLA智慧輔助駕駛」，簡稱 TAD。對業界朋友，這會是台灣審查 L2 系統的重要案例；對新人，先分清楚 L2 和 L3：L2 出事由駕駛負責，L3 在系統主導時，責任可以轉給車廠。
+比亞迪 12 月 27 日起，把城市領航功能免費推給 300 萬名車主，最便宜的車是 65,900 元人民幣的海鷗。這個功能以前是高價車的賣點，現在連入門小車都有。業界朋友要重新想一想，輔助駕駛還能不能單獨收費；新朋友先分清楚 L2 和 L3：L2 出事由駕駛負責，L3 在系統主導時，責任可以轉給車廠。
 
-**一句話主題**：智駕的門檻由硬體規格移到認證路徑、責任歸屬與晶片自主。
+**一句話主題**：智駕功能下放到平價車，接下來比的是認證路徑、責任歸屬和晶片供應。
 
 ### 發現（主體：三個核心觀點）
 
 #### 一、法規路徑：Tesla 走豁免，德系走國際標準
 
-歐盟成員國 12 月 15 日支持 Tesla TAD 全歐認證，德國 12 月 22 日起承認。條件是改掉 Full Self-Driving 的名稱，速度容許值上限由 50% 降到 10%。賓士和 BMW 選 UN R171，一張認證可用在 60 國，但要定期輕觸方向盤。台灣採和歐盟相似的框架，仍要自己驗證汽機車混流。同樣是 L2，走哪條路會決定上市速度和可賣的國家。
+歐盟成員國 12 月 15 日支持 Tesla 輔助駕駛在全歐認證，條件是改掉 Full Self-Driving 的名稱，速度容許值上限由 50% 降到 10%。賓士和 BMW 選 UN R171，一張認證可用在 60 國，但要定期輕觸方向盤。台灣採和歐盟相似的框架，仍要在地測試至少 5,600 公里，驗證汽機車混流。同樣是 L2，走哪條路會決定上市速度和可賣的國家。
 
-- 建議圖表：Tesla 豁免 vs UN R171 對照表（適用國家、脫手條件、收費）｜來源：[[sources/ev-news-2026-12-24-digitimes]]、[[sources/ev-news-2026-12-24-electrive-en]]、[[sources/ev-news-2026-12-25-digitimes]]
+- 建議圖表：Tesla 豁免 vs UN R171 對照表（適用國家、脫手條件、收費）｜來源：[[sources/ev-news-2026-12-24-digitimes]]、[[sources/ev-news-2026-12-24-electrive-en]]、[[sources/ev-news-2026-12-25-digitimes]]、[[sources/ev-news-2026-12-29-cn-misc]]
 
-#### 二、中國以 L3 搶責任轉移先機
+#### 二、中國：功能下放很快，責任沒有跟著下放
 
-比亞迪、享界、長安深藍等已以 120 km/h 進入 L3 公路測試；上汽奧迪 E7X 用 Momenta 的 R7 世界模型取得上海 L3 路測牌照，是奧迪品牌第一款 L3 測試車。不過比亞迪自己估計，消費者買得到的 L3 車要到 2028 年才可望掛牌，現在賣的「L3 架構」車也不能靠 OTA 升級（2026-12-28 更新）。外資品牌的追趕路線分成兩條：直接採用中國方案，或像現代汽車一樣承認落後、自研追趕。
+比亞迪這次更新的 C 版系統有 100 TOPS 算力、沒有光達，高階 A 版是 600 TOPS、3 顆光達。一年的安全兜底只給 A、B 版，C 版車主沒有。蔚來也把 NWM 3.0 推給逾 80 萬名用戶，新舊兩種晶片的車都能更新。至於 L3，比亞迪自己估計消費者買得到的車要到 2028 年才可望掛牌。現在看到「L3 架構」的廣告，要再問一句能不能掛牌。
 
-- 建議圖表：中國 L3 路測車廠與時速一覽表｜來源：[[sources/ev-news-2026-12-07-electrive-en]]、[[sources/ev-news-2026-12-08-cn-misc]]、[[sources/ev-news-2026-12-08-digitimes]]、[[sources/ev-news-2026-12-28-cn-misc]]
+- 建議圖表：比亞迪天神之眼 A、B、C 版硬體與責任對照｜來源：[[sources/ev-news-2026-12-28-cn-misc]]、[[sources/ev-news-2026-12-29-cn-misc]]
 
-#### 三、晶片：車廠想自己掌握設計
+#### 三、晶片：車廠想握住供應和設計
 
-理想自研的馬赫 M100 上車已逾 25 萬顆。福斯也在開發 Lambda 51° SoC，首批車要到 2030 年代前半。中國自駕晶片國產化率約 35%，智慧座艙約 15%，美國出口審查改為逐產品核定，每一代新晶片都要重新過關。台灣 IC 設計和代工廠的客戶名單，正從晶片公司擴到車廠本身。
+比亞迪以約 3.9 億港元認購地平線 0.71%，換五年合作和產能保障，雙方已有逾 30 款車量產。理想自研的馬赫 M100 上車逾 25 萬顆。福斯也在開發 Lambda 51° 晶片，首批車要到 2030 年代前半。中國自駕晶片國產化率約 35%，美國出口審查又改為逐產品核定。台灣 IC 設計和代工廠的客戶，正從晶片公司擴到車廠。
 
-- 建議圖表：中國車用晶片國產化率與車廠自研 SoC 時程｜來源：[[sources/ev-news-2026-12-10-cn-misc]]、[[sources/ev-news-2026-12-14-digitimes]]、[[sources/ev-news-2026-12-14-electrive-en]]
+- 建議圖表：車廠晶片策略：入股、自研與量產時程｜來源：[[sources/ev-news-2026-12-28-cn-misc]]、[[sources/ev-news-2026-12-10-cn-misc]]、[[sources/ev-news-2026-12-14-electrive-en]]
 
 ### 甜點（結尾：留下什麼）
 
-智駕的勝負要看三件事：認證走哪條路、責任誰扛、晶片誰設計。台灣這次測試還會觀察駕駛人開啟系統後的行為，如果變成審查慣例，其他車廠的 L2 也得準備同樣的資料，駕駛監控鏡頭與測試服務會有需求。接下來看：2027 年第一季台灣測試結果、賓士 MB.Drive Assist Pro 上半年上市、中國第二批 L3 准入名單。
+智駕功能愈來愈便宜，責任和認證卻沒有變簡單。台灣這次測試還會觀察駕駛人開啟系統後的行為，駕駛監控鏡頭和測試服務會有需求。接下來看：比亞迪三批推送能否在 2 月底前完成、台灣第一季測試結果、中國 L3 安全要求 7 月 1 日生效後的首批送測車款。
 
-**金句**：系統會不會開車是一題，駕駛會不會過度相信它是另一題。
+**金句**：功能可以免費送，事故責任沒有人免費扛。
 
 **Q&A 預備**
 - **問：**Tesla 車主什麼時候能在台灣用 TAD？ **答：**還沒有日期。測試預計 2027 年第一季完成，之後要送主管機關最後審查，現在車主不能使用。
-- **問：**L3 上路後，出事真的由車廠負責嗎？ **答：**在系統主導、駕駛依規定接手的範圍內，責任可轉移給車廠，細節依各國法規而定。
+- **問：**便宜車也有城市領航，光達是不是沒人要了？ **答：**入門車先不用光達，中高階仍然需要。比亞迪 A 版就裝了 3 顆。光達廠的機會在中高階車款和 L3 以上的系統。
 
 **名詞速懂（給新人）**
 - **L2／L3**：L2 是輔助駕駛、駕駛負全責；L3 是有條件自駕、系統主導時責任可轉移。
 - **TAD**：Tesla 輔助駕駛在歐洲與台灣使用的名稱，屬 L2。
 - **UN R171**：聯合國駕駛控制輔助系統法規，通過後可在 60 國通行。
-- **SoC**：系統單晶片，把運算、影像處理等功能整合在一顆晶片。
+- **城市領航**：在市區道路輔助轉彎、變換車道和過路口的 L2 功能，駕駛仍須監看並負責。
 
 ## 技術路線
 | 路線 | 代表 | 特徵 |
